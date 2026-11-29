@@ -966,6 +966,25 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Feria de Empleo de Magic Shoes en San Pedro Sula",
+  "organizador": "Magic Shoes",
+  "categoria": "Ferias de empleo",
+  "ciudad": "San Pedro Sula",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-11-24",
+  "fecha_fin": "2026-11-30",
+  "hora": "10:00 a. m. a 4:00 p. m.",
+  "lugar": "Magic Shoes City, San Pedro Sula",
+  "descripcion": "Feria de empleo con plazas disponibles en Ventas y Auxiliar de Bodega. Requisitos: secundaria completa, experiencia en servicio al cliente, ser mayor de edad, disponibilidad de tiempo y residir en el casco urbano de San Pedro Sula.",
+  "informacion_participacion": "Presentarse en el lugar y horario anunciados. También puedes enviar tu CV a reclutamientogbtgu@gmail.com, comunicarte al 9454-2536 o escanear el código QR del anuncio para postularte.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifGcgfE5e32KsSnk9w5YJ_y04HzYWDaJwUl3iRUarPTdnLn7ECud8ZtKdVPvCnxrdhqD7cppK7aNNbW7U3Oo3WCi50U3N4MMy3qd5Sr_LHvUXuUqKGi0hb_GyGd0ssj0jo1u2WAR5utA1UuxLv448fEza9bW_ctgCaxBxyuW9K5qMQDIxN7S4Ed8wyUrU/s1337/1001621447.jpg",
+  "enlace": "",
+  "whatsapp": "50494542536",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
