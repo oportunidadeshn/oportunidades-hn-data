@@ -2,6 +2,40 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261130-031",
+  "titulo": "Técnico en Refrigeración y Climatización",
+  "empresa": "HD International Steel",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Instalar, mantener y reparar equipos y sistemas de refrigeración y climatización (HVAC), asegurando su correcto funcionamiento.",
+  "requisitos": [
+    "Técnico en Refrigeración y Aire Acondicionado o formación equivalente.",
+    "Experiencia en instalación y mantenimiento de sistemas HVAC.",
+    "Conocimiento de minisplits, sistemas centrales y distribución de aire.",
+    "Manejo de herramientas e instrumentos de medición de refrigeración.",
+    "Conocimientos de electricidad, controles y manipulación de refrigerantes."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o de WhatsApp.",
+  "fecha_publicacion": "2026-11-30",
+  "fecha_vencimiento": "2026-12-10",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50488106974",
+  "telefono": "",
+  "correo": "eorellana@hdisteel.com",
+  "whatsapps": ["50488106974", "50488435204"],
+  "telefonos": [],
+  "correos": ["eorellana@hdisteel.com", "ejecutivo.th@hdisteel.com"],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261130-021",
   "titulo": "Asesor de Ventas",
   "empresa": "La Mundial",
