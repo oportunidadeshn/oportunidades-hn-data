@@ -2,6 +2,42 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261201-005",
+  "titulo": "Asesor(a) de Ventas",
+  "empresa": "SLS Móvil",
+  "ciudad": "Catacamas",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "SLS Móvil busca asesores(as) de ventas para trabajar en kioscos de centros comerciales en Catacamas.",
+  "requisitos": [
+    "Educación secundaria completa.",
+    "Ser mayor de edad.",
+    "Sexo femenino.",
+    "Responsabilidad, honestidad y puntualidad.",
+    "Disponibilidad inmediata para laborar en kioscos de centros comerciales.",
+    "Mínimo 6 meses de experiencia en ventas.",
+    "Habilidad para trabajar bajo presión."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-01",
+  "fecha_vencimiento": "2026-12-11",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432445823",
+  "telefono": "",
+  "correo": "rrhh.slsmovil@gmail.com",
+  "whatsapps": ["50432445823"],
+  "telefonos": [],
+  "correos": ["rrhh.slsmovil@gmail.com"],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261201-001",
   "titulo": "Asistente de Compras",
   "empresa": "Droguería Guardado",
