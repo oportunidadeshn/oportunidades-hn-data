@@ -2,6 +2,78 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261130-032",
+  "titulo": "Supervisor de Canales Especializados",
+  "empresa": "Pinturas Americanas",
+  "ciudad": "Comayagua, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pinturas Americanas busca Supervisor de Canales Especializados para Comayagua y Tegucigalpa.",
+  "requisitos": [
+    "Licenciatura en Mercadotecnia, Administración de Empresas o Negocios.",
+    "Experiencia en supervisión de equipos de ventas y gestión comercial.",
+    "Experiencia en ferretería, sector automotriz y retail.",
+    "Conocimiento de estrategias comerciales, cobertura de mercado y desarrollo de canales de venta.",
+    "Disponibilidad de vehículo propio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-11-30",
+  "fecha_vencimiento": "2026-12-10",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "maria.meza@pinturasamericanas.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "maria.meza@pinturasamericanas.com",
+    "monica.lopez@pinturasamericanas.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261130-033",
+  "titulo": "Asesor de Canales Especializados",
+  "empresa": "Pinturas Americanas",
+  "ciudad": "San Pedro Sula, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pinturas Americanas busca Asesor de Canales Especializados para San Pedro Sula y Tegucigalpa.",
+  "requisitos": [
+    "Bachillerato completo o estudios universitarios en Mercadotecnia, Administración o Negocios.",
+    "Experiencia en ferretería, sector automotriz, retail, prospección, captación y seguimiento de clientes.",
+    "Conocimiento de técnicas de negociación y cierre de ventas.",
+    "Licencia de conducir vigente y disponibilidad para movilizarse."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-11-30",
+  "fecha_vencimiento": "2026-12-10",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "maria.meza@pinturasamericanas.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "maria.meza@pinturasamericanas.com",
+    "monica.lopez@pinturasamericanas.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261129-112415-117",
   "titulo": "Gerente Senior de Marketing (Remoto)",
   "empresa": "Verdica (Kasha Nutrition Inc.)",
