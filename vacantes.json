@@ -2,6 +2,44 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261130-151503-121",
+  "titulo": "Técnico Biomédico",
+  "empresa": "Nipro Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Monitoreo y vigilancia de equipos \nMantenimiento preventivo, correctivo y productivo de los equipos \nAtención técnica",
+  "requisitos": [
+    "Carreras técnicas mecatronica, electrónica, biomedica",
+    "Experiencia 1 año",
+    "Manejo de office"
+  ],
+  "beneficios": [
+    "Beneficios de ley + beneficios otorgados por la empresa"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nColocar nombre de la plaza",
+  "fecha_publicacion": "2026-11-30",
+  "fecha_vencimiento": "2026-12-11",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432783344",
+  "telefono": "",
+  "correo": "vacanteshonduras@nipromed.com",
+  "whatsapps": [
+    "50432783344"
+  ],
+  "telefonos": [],
+  "correos": [
+    "vacanteshonduras@nipromed.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261130-150039-120",
   "titulo": "Ejecutivo de ventas",
   "empresa": "Empresa confidencial",
