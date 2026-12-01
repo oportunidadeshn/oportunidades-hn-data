@@ -2,6 +2,25 @@
   "actualizado": "2026-10-31",
   "eventos": [
 {
+  "titulo": "Feria de Empleo de Grupo El Compadre en La Entrada",
+  "organizador": "Grupo El Compadre",
+  "categoria": "Ferias de empleo",
+  "ciudad": "La Entrada",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-11-30",
+  "fecha_fin": "2026-12-05",
+  "hora": "No especificado",
+  "lugar": "AEC La Entrada, barrio El Progreso, frente al Mercado Municipal, La Entrada, Copán.",
+  "descripcion": "Grupo El Compadre realizará una feria de empleo con plazas disponibles para auxiliares de servicio al cliente, cajeros, surtidores, comodines y auxiliares de seguridad.",
+  "informacion_participacion": "Presentarse en la sucursal con la hoja de vida. Para más información, comunicarse a los teléfonos 3190-7852 o 3175-8785. También puedes enviar tu CV al correo reclutamiento@elcompadrehn.com.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIAnMUe0EH7328qk7JZmQUS5tTigsh4aVjtjsmpe5aKtVYh0QjVYUfVTDOHLTs7OpwndHPhBO0AN5CraiX-gPxm3Z32ofnrYDmK1zmPImLp_nIIBF5Djcfyg9Dxx_h9Lp_vdCu09x2eoL3AQyg8iGYJLFA4DcfNSl-TeN3nePMCag4y1gVLh2clzTkL1s/s1080/1001625421.jpg",
+  "enlace": "",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
+},
+    
+    {
   "id": "ohn-20261111-28",
   "titulo": "Feria de Empleo en Tocoa",
   "empresa": "El Palacio de los Niños",
