@@ -2,6 +2,50 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261130-152641-122",
+  "titulo": "Gestor de Cobros",
+  "empresa": "GHC TALENT",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestor de cobranzas",
+  "requisitos": [
+    "Requisitos:",
+    "Bachillerato en Contaduría o afines",
+    "Experiencia en cobros 1 a 3 años",
+    "Manejo de excel y sistema de gestión de cobranza",
+    "Habilidades de negociación y comunicación",
+    "Monitoreo y control de cuentas por cobrar"
+  ],
+  "beneficios": [
+    "Ofrecemos:",
+    "Salario L.13,500.00 + bono fijo de L. 2,000.00 por  transporte",
+    "Beneficios de ley",
+    "Buen ambiente laboral"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-11-30",
+  "fecha_vencimiento": "2026-12-30",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494612726",
+  "telefono": "",
+  "correo": "ghctalent1.hn@gmail.com",
+  "whatsapps": [
+    "50494612726"
+  ],
+  "telefonos": [],
+  "correos": [
+    "ghctalent1.hn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261130-151503-121",
   "titulo": "Técnico Biomédico",
   "empresa": "Nipro Honduras",
