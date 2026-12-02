@@ -2,6 +2,44 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-015",
+  "titulo": "Recepcionista Temporal",
+  "empresa": "Gamundi",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Atender llamadas y mensajes de clientes, recibir y orientar a visitantes, agendar visitas y apoyar en la coordinación. También controlar la correspondencia, el archivo y la agenda.",
+  "requisitos": [
+    "Bachillerato completo; estudios universitarios deseables.",
+    "Mínimo un año de experiencia en recepción o servicio al cliente.",
+    "Excelente trato, ortografía y presentación.",
+    "Manejo básico de Microsoft Office y Excel.",
+    "Inglés deseable."
+  ],
+  "beneficios": [
+    "Prestaciones de ley."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo. Asunto: Recepcionista Temporal.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "gamundi@grupogamundi.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "gamundi@grupogamundi.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261202-103843-126",
   "titulo": "Marketing y ventas globales (equipo dirigido con IA)",
   "empresa": "circuscompany",
