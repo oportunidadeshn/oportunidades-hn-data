@@ -2,6 +2,43 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-001",
+  "titulo": "Auxiliar de Bodega de Artículos Promocionales",
+  "empresa": "Fundación Hondureña para el Niño con Cáncer",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Responsable de recibir, almacenar y despachar artículos promocionales; registrar entradas y salidas de productos en el sistema institucional; preparar pedidos para kioscos, eventos, tienda en línea y filiales; controlar devoluciones de mercadería; elaborar inventarios físicos y reportes de existencias; y mantener el orden y la organización de la bodega.",
+  "requisitos": [
+    "Graduado de educación media. Preferiblemente Perito Mercantil, Bachiller en Administración de Empresas o carrera afín.",
+    "Experiencia mínima de un año en manejo de bodegas o inventarios.",
+    "Conocimientos de Microsoft Excel.",
+    "Se valorarán conocimientos de sistemas de inventario, preferiblemente Odoo.",
+    "Persona responsable, honesta, organizada y proactiva.",
+    "Disponibilidad inmediata."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "administracion@salvamivida.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "administracion@salvamivida.org"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261201-172538-125",
   "titulo": "Auxiliar de Informática",
   "empresa": "Hondubet",
