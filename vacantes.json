@@ -2,6 +2,77 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261201-172538-125",
+  "titulo": "Auxiliar de Informática",
+  "empresa": "Hondubet",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar asistencia tecnológica.",
+  "requisitos": [
+    "Conocimientos básicos de informática.",
+    "Disposición para adaptarse.",
+    "Proactividad."
+  ],
+  "beneficios": [
+    "Beneficios de ley y corporativos."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-01",
+  "fecha_vencimiento": "2026-12-08",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "sguerra@reddeservicios.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "sguerra@reddeservicios.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261201-172214-124",
+  "titulo": "Asesor Comercial Operativo",
+  "empresa": "Hondubet",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar atención personalizada y soporte operativo a los aliados comerciales de Hondubet, incluidos concesionarios, agentes operadores y puntos de venta. Atender consultas por teléfono y canales digitales, capacitar a los aliados en el uso de la plataforma y dar seguimiento a sus solicitudes y necesidades operativas. Se requiere disponibilidad para trabajar en turnos rotativos de 8 horas (A/B), programados dentro del horario de atención de 8:00 a. m. a 10:00 p. m., incluidos los fines de semana. Rango salarial: L 17,000.00 a L 18,000.00.",
+  "requisitos": [
+    "Disponibilidad de horario.",
+    "Experiencia en servicio al cliente.",
+    "Habilidades de comunicación y organización."
+  ],
+  "beneficios": [
+    "Beneficios de ley y corporativos."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-01",
+  "fecha_vencimiento": "2026-12-08",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "sguerra@reddeservicios.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "sguerra@reddeservicios.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261201-160544-123",
   "titulo": "Instructor(a) de Iniciación Gimnástica Infantil",
   "empresa": "Empresa Mekadesh",
