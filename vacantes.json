@@ -2,6 +2,50 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-007",
+  "titulo": "Gerente Regional",
+  "empresa": "Hábitat para la Humanidad Honduras",
+  "ciudad": "La Ceiba",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir la Oficina Regional en La Ceiba y contribuir al desarrollo de iniciativas que mejoren las condiciones de vivienda de las familias hondureñas.",
+  "requisitos": [
+    "Título universitario en Administración de Empresas, Negocios o carreras afines.",
+    "Mínimo cinco años de experiencia en coordinación de proyectos de desarrollo social; requisito indispensable.",
+    "Habilidad para establecer relaciones con municipalidades, organizaciones, comunidades rurales y otros actores.",
+    "Experiencia en planificación, organización, evaluación y capacitación.",
+    "Conocimientos comprobables en colocación de créditos.",
+    "Capacidad de dirección, liderazgo y toma de decisiones.",
+    "Experiencia en gestión y supervisión de personal.",
+    "Habilidad para conducir vehículos de transmisión manual.",
+    "Identificación con la labor social y los principios cristianos.",
+    "Residir en La Ceiba."
+  ],
+  "beneficios": [
+    "Beneficios de ley.",
+    "Seguro médico y de vida.",
+    "Salario competitivo.",
+    "Buen ambiente de trabajo."
+  ],
+  "como_aplicar": "Completa el formulario de postulación e indica el nombre de la plaza a la que aplicas.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://ee.kobotoolbox.org/x/BQR1lcpp"
+},
+    
+    {
   "id": "ohn-20261202-002",
   "titulo": "Auditor",
   "empresa": "Pinturas Americanas",
