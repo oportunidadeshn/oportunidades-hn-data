@@ -2,6 +2,43 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261201-160544-123",
+  "titulo": "Instructor(a) de Iniciación Gimnástica Infantil",
+  "empresa": "Empresa Mekadesh",
+  "ciudad": "Choluteca",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Por horas",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "ATLANTIS Academia de Gimnasia busca integrar a su equipo un(a) instructor(a) para la apertura de su programa de iniciación gimnástica infantil en Choluteca. La jornada es parcial, con horarios vespertinos entre semana y los sábados. Los honorarios son negociables según la formación y experiencia.",
+  "requisitos": [
+    "Formación en Educación Física, Deportes o carrera afín.",
+    "Experiencia comprobable impartiendo clases de gimnasia o actividades gimnásticas infantiles.",
+    "Conocimientos sobre desarrollo de capacidades coordinativas, expresión corporal y fundamentos gimnásticos y artísticos.",
+    "Se valorará especialmente la formación o experiencia en gimnasia rítmica.",
+    "Conocimientos de primeros auxilios y RCP.",
+    "Vocación, paciencia, creatividad y responsabilidad para trabajar con niños."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-01",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empresamekadesh.honduras@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empresamekadesh.honduras@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261201-006",
   "titulo": "Asesor Foráneo de Ventas - Línea Comercial",
   "empresa": "BOMOHSA",
