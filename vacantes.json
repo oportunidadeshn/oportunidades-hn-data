@@ -2,6 +2,85 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-008",
+  "titulo": "Asistente Administrativa",
+  "empresa": "TACT 504",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Oportunidad en el área administrativa, ubicada en el edificio COISA, Tegucigalpa. Contrato por tiempo indefinido. Salario base de L 16,000.00. Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m. y sábados de 8:00 a. m. a 12:00 p. m.",
+  "requisitos": [
+    "Formación académica a nivel secundario o universitario.",
+    "Experiencia en funciones administrativas.",
+    "Habilidades de organización, comunicación y atención al detalle.",
+    "Capacidad para trabajar en equipo y gestionar múltiples tareas.",
+    "Manejo de herramientas de Microsoft Office."
+  ],
+  "beneficios": [
+    "Aguinaldo y catorceavo proporcional.",
+    "IHSS y RAP.",
+    "Asistencia médica privada."
+  ],
+  "como_aplicar": "Envía tu hoja de vida actualizada por correo. Asunto: Asistente Administrativa – Tegucigalpa.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "tact.rrhh@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "tact.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261202-009",
+  "titulo": "Asistente de Operaciones",
+  "empresa": "Rivera Fiallos Cargo",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante para Asistente de Operaciones en San Pedro Sula y alrededores, orientada a apoyar la eficiencia de los procesos logísticos y la coordinación con clientes y colaboradores.",
+  "requisitos": [
+    "Conocimientos en operaciones logísticas y gestión de operaciones para asegurar la eficiencia de los procesos.",
+    "Capacidad analítica para resolver problemas y tomar decisiones basadas en datos precisos.",
+    "Habilidades de comunicación para coordinar con diferentes áreas y atender de manera eficiente a clientes y colaboradores.",
+    "Experiencia en atención al cliente y disposición para brindar un excelente servicio.",
+    "Se valorarán la capacidad para trabajar en equipo, la organización, la proactividad y la adaptabilidad."
+  ],
+  "beneficios": [
+    "Salario competitivo acorde con la experiencia.",
+    "Estabilidad laboral y excelente ambiente de trabajo.",
+    "Oportunidades de crecimiento dentro de una empresa líder en logística."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@riverafiallos.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@riverafiallos.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261202-007",
   "titulo": "Gerente Regional",
   "empresa": "Hábitat para la Humanidad Honduras",
