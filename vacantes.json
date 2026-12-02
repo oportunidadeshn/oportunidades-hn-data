@@ -2,6 +2,69 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-01",
+  "titulo": "Auxiliar de Enfermería",
+  "empresa": "Diálisis de Honduras S.A.",
+  "ciudad": "Juticalpa, Comayagua, Santa Bárbara, San Lorenzo, Puerto Cortés, Choloma, La Ceiba",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Diálisis de Honduras S.A. busca Auxiliares de Enfermería para brindar atención y contribuir al bienestar de sus pacientes. Se requiere título o diploma avalado, disponibilidad para rotar turnos y disponibilidad inmediata.",
+  "requisitos": [
+    "Título o diploma de Auxiliar de Enfermería avalado.",
+    "Disponibilidad para rotar turnos.",
+    "Disponibilidad inmediata."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Todos los derechos de ley.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Envía tu hoja de vida actualizada a empleos.grupodialisishn@gmail.com o reclutamientosps2020@gmail.com.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos.grupodialisishn@gmail.com, reclutamientosps2020@gmail.com",
+  "url_aplicar": ""
+},
+    {
+  "id": "ohn-20261202-02",
+  "titulo": "Licenciada en Enfermería",
+  "empresa": "Diálisis de Honduras S.A.",
+  "ciudad": "Juticalpa, Comayagua, Santa Bárbara, San Lorenzo, Puerto Cortés, Choloma, La Ceiba",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Diálisis de Honduras S.A. busca Licenciadas en Enfermería para brindar atención y contribuir al bienestar de sus pacientes. Se requiere título universitario, colegiación vigente y solvencia en el Colegio Profesional de Enfermería de Honduras (CPEH), además de disponibilidad de horarios.",
+  "requisitos": [
+    "Título universitario de Licenciatura en Enfermería.",
+    "Colegiación vigente y solvencia en el CPEH, indispensable.",
+    "Disponibilidad de horarios."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Todos los derechos de ley.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Envía tu hoja de vida actualizada a empleos.grupodialisishn@gmail.com o reclutamientosps2020@gmail.com.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos.grupodialisishn@gmail.com, reclutamientosps2020@gmail.com",
+  "url_aplicar": ""
+    },
+    
+    {
   "id": "ohn-20261202-008",
   "titulo": "Asistente Administrativa",
   "empresa": "TACT 504",
