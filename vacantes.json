@@ -2,6 +2,198 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-015",
+  "titulo": "Supervisor(a) del Departamento Técnico",
+  "empresa": "Compair",
+  "ciudad": "Choloma",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Supervisar el departamento técnico y dar seguimiento administrativo a sus actividades.",
+  "requisitos": [
+    "Bachiller en Administración de Empresas o carrera afín.",
+    "Experiencia mínima de 3 años en puestos similares.",
+    "Habilidades de organización, planificación y supervisión.",
+    "Capacidad de liderazgo y trabajo en equipo.",
+    "Excelentes habilidades de comunicación y seguimiento administrativo."
+  ],
+  "beneficios": [
+    "Derechos y beneficios establecidos por ley.",
+    "Estabilidad laboral.",
+    "Línea telefónica corporativa.",
+    "Excelente ambiente de trabajo."
+  ],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9889-5430",
+  "telefono": "",
+  "correo": "recursos.humanos@compairservice.com",
+  "whatsapps": [
+    "+504 9889-5430"
+  ],
+  "telefonos": [],
+  "correos": [
+    "recursos.humanos@compairservice.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-016",
+  "titulo": "Ingeniero de Mantenimiento",
+  "empresa": "ALPHA",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Ejecutar planes de mantenimiento preventivo, correctivo y de mejora en áreas comunes, sistemas técnicos e infraestructura general del condominio. También deberá atender incidencias, realizar inspecciones y presentar informes.",
+  "requisitos": [
+    "Título de Ingeniería Civil, Ingeniería Industrial o carrera afín.",
+    "Mínimo 3 años de experiencia en mantenimiento de edificios, propiedades residenciales o comerciales, como torres y condominios.",
+    "Conocimientos de sistemas hidráulicos y de bombeo de agua, sistemas eléctricos y sistemas contra incendios.",
+    "Experiencia en supervisión de personal.",
+    "Habilidades de organización, responsabilidad y buena comunicación."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "talentohumano@grupoalphahn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "talentohumano@grupoalphahn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-017",
+  "titulo": "Ejecutivo de Ventas Institucional",
+  "empresa": "Van Heusen",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar carteras de clientes corporativos e institucionales y realizar trabajo de campo en la zona norte y el litoral.",
+  "requisitos": [
+    "Licenciatura en Mercadeo, Gerencia de Negocios, Ingeniería Industrial o carrera afín.",
+    "Experiencia comprobable mínima de 3 años en posiciones similares; preferiblemente en el rubro textil.",
+    "Conocimiento en manejo de carteras de clientes corporativos o institucionales.",
+    "Poseer vehículo y licencia vigente.",
+    "Disponibilidad para realizar trabajo de campo en la zona norte y el litoral.",
+    "Residir en el casco urbano de San Pedro Sula."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 3202-6091",
+  "telefono": "",
+  "correo": "reclutamientovh@kattangroup.com",
+  "whatsapps": [
+    "+504 3202-6091"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamientovh@kattangroup.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-018",
+  "titulo": "Cajero Administrador",
+  "empresa": "Ferromax",
+  "ciudad": "Nacaome, Valle",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto de cajero administrador en Nacaome, Valle.",
+  "requisitos": [
+    "Título universitario.",
+    "Ser mayor de 28 años.",
+    "Experiencia en el área de caja.",
+    "Género masculino."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Sueldo base más comisiones.",
+    "Crecimiento profesional.",
+    "Horarios familiares."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 3310-8709",
+  "telefono": "",
+  "correo": "lesbia.maradiaga@grupoferromax.com",
+  "whatsapps": [
+    "+504 3310-8709"
+  ],
+  "telefonos": [],
+  "correos": [
+    "lesbia.maradiaga@grupoferromax.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-019",
+  "titulo": "Especialista en Visual Merchandising",
+  "empresa": "Larach & Cía.",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Ejecutar promociones, optimizar exhibiciones y asegurar que los precios y la señalización sean correctos en las tiendas. El puesto requiere disponibilidad para viajar a San Pedro Sula y Choluteca.",
+  "requisitos": [
+    "Formación profesional en Mercadeo, Administración, Diseño Comercial o carreras afines.",
+    "Experiencia deseable de 3 años en visual merchandising, trade marketing o ejecución comercial en retail.",
+    "Manejo de planogramas, exhibiciones y material POP.",
+    "Organización, atención al detalle y coordinación entre áreas.",
+    "Disponibilidad para viajar a San Pedro Sula y Choluteca."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "bolsaempleolye@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "bolsaempleolye@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-005",
   "titulo": "Vendedor de Zona",
   "empresa": "Moto Repuestos",
