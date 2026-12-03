@@ -2,6 +2,47 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-029",
+  "titulo": "Especialista IT",
+  "empresa": "iQtek - Consultora de Tecnología",
+  "ciudad": "A nivel nacional",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Hibrido",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Implementar y brindar soporte a soluciones tecnológicas de conectividad, redes, centros de datos, almacenamiento y seguridad informática, asegurando su ejecución, calidad y disponibilidad en proyectos regionales. El trabajo se realiza principalmente en las instalaciones de clientes y puede ser presencial o remoto según el proyecto, con participación en proyectos de distintos países.",
+  "requisitos": [
+    "Experiencia en redes, infraestructura tecnológica y seguridad informática.",
+    "Conocimientos en redes, centros de datos, almacenamiento y seguridad informática.",
+    "Experiencia en implementación de tecnologías, preferiblemente con soluciones Cisco o Fortinet.",
+    "Se valoran las certificaciones CCNA y Fortinet NSE4.",
+    "Grado técnico en Sistemas, Informática, Telemática o áreas afines, y/o certificaciones básicas pertinentes.",
+    "Se considerarán perfiles sin el nivel académico indicado cuando su experiencia cumpla o supere lo requerido.",
+    "Dominio del inglés a nivel técnico.",
+    "Comunicación efectiva, planificación, organización, trabajo en equipos multiculturales, orientación al servicio y disposición para aprender."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "829 452-2972",
+  "telefono": "",
+  "correo": "vacantes@iqteksolutions.com",
+  "whatsapps": [
+    "829 452-2972"
+  ],
+  "telefonos": [],
+  "correos": [
+    "vacantes@iqteksolutions.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-023",
   "titulo": "Jefe de Compras",
   "empresa": "CONCASA",
