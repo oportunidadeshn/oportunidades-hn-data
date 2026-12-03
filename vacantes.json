@@ -2395,7 +2395,7 @@
   "fecha_vencimiento": "2026-12-12",
   "destacada": false,
   "destacada_hasta": "",
-  "activa": true,
+  "activa": false,
   "whatsapp": "",
   "telefono": "",
   "correo": "tact.rrhh@gmail.com",
