@@ -2,6 +2,47 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-058",
+  "titulo": "Guardia de Seguridad",
+  "empresa": "Agroindustrias Del Corral",
+  "ciudad": "Siguatepeque",
+  "categoria": "Seguridad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Agroindustrias Del Corral busca un Guardia de Seguridad para realizar tareas de seguridad interna, control de accesos, rondas e inspecciones, registro de entradas y salidas, prevención de riesgos y atención de incidentes. El horario es rotativo.",
+  "requisitos": [
+    "Tener 18 años o más.",
+    "Educación media completa (secundaria).",
+    "Contar con constancia de baja militar.",
+    "Experiencia en seguridad privada y protección ejecutiva.",
+    "Manejo defensivo y licencia de conducir vigente.",
+    "Disponibilidad de horario.",
+    "Alto nivel de discreción, responsabilidad y compromiso.",
+    "Capacidad para trabajar bajo presión y tomar decisiones oportunas."
+  ],
+  "beneficios": [
+    "Ambiente de trabajo colaborativo.",
+    "Oportunidades de crecimiento.",
+    "Beneficios que impulsan el desarrollo profesional."
+  ],
+  "como_aplicar": "Postúlate mediante el botón «Aplicar para este empleo» en la página de la vacante.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://tech.performia.com/jobs/55225.13.66562"
+},
+    
+    {
   "id": "ohn-20261203-049",
   "titulo": "Ejecutivo de Ventas Industrial",
   "empresa": "PlastiNova Industrial / Inflex",
