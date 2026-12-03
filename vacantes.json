@@ -2,6 +2,45 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-031",
+  "titulo": "Técnico o Ingeniero Biomédico / Ingeniero en Electrónica",
+  "empresa": "Diálisis de Honduras S.A.",
+  "ciudad": "San Pedro Sula, Comayagua, El Progreso, San Lorenzo, Danlí, Juticalpa, Santa Rosa de Copán, Santa Bárbara",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Diálisis de Honduras S.A. busca personal técnico o profesional para realizar mantenimiento preventivo y correctivo de equipos médicos. Se requiere disponibilidad inmediata.",
+  "requisitos": [
+    "Título o certificado de Técnico en Ingeniería Biomédica, Ingeniería Biomédica o Ingeniería en Electrónica.",
+    "Conocimientos en mantenimiento preventivo y correctivo de equipos médicos.",
+    "Se prefiere género masculino."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Derechos y beneficios de ley.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Envía tu hoja de vida actualizada mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos.grupodialisishn@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos.grupodialisishn@gmail.com",
+    "reclutamientosps2020@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-030",
   "titulo": "Coordinador Académico de Gastronomía",
   "empresa": "UNITEC - CEUTEC HN",
