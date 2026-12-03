@@ -2,6 +2,118 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-002",
+  "titulo": "Ejecutiva en Ventas",
+  "empresa": "Ericka's",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de ventas que también requiere experiencia en creación de contenido y manejo de redes sociales.",
+  "requisitos": [
+    "Género femenino.",
+    "Edad de 23 a 35 años.",
+    "Experiencia mínima de 2 años en ventas, preferiblemente en joyería.",
+    "Experiencia en creación de contenido y buen manejo de redes sociales.",
+    "Conocimientos básicos de Microsoft Office.",
+    "Excelente presentación.",
+    "Iniciativa y responsabilidad.",
+    "Residir en el casco urbano de Tegucigalpa."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9307-2950",
+  "telefono": "",
+  "correo": "erickasjewelryhn@gmail.com",
+  "whatsapps": [
+    "+504 9307-2950"
+  ],
+  "telefonos": [],
+  "correos": [
+    "erickasjewelryhn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-003",
+  "titulo": "Digitadora",
+  "empresa": "Imagen Beauty Supply",
+  "ciudad": "Tegucigalpa, San Pedro Sula",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto de digitación de facturas e ingreso de datos, con atención al cliente y seguimiento de televentas.",
+  "requisitos": [
+    "Bachillerato completo, preferiblemente en Informática.",
+    "Manejo de Microsoft Office, especialmente Excel y Word.",
+    "Experiencia en digitación de facturas o ingreso de datos (deseable).",
+    "Excelente ortografía y rapidez para digitar.",
+    "Facilidad de comunicación y atención al cliente.",
+    "Habilidad para televentas y seguimiento a clientes.",
+    "Enfoque en el cumplimiento de metas.",
+    "Actitud proactiva y responsable.",
+    "Capacidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de WhatsApp e indica la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9372-4401",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "+504 9372-4401"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-004",
+  "titulo": "Operarios",
+  "empresa": "Strippers",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacantes para operarios en un restaurante ubicado en Plaza La Loma.",
+  "requisitos": [],
+  "beneficios": [],
+  "como_aplicar": "Lleva tu hoja de vida al restaurante ubicado en Plaza La Loma o envíala mediante los botones de correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9460-7761",
+  "telefono": "",
+  "correo": "inversionessyg.hn@gmail.com",
+  "whatsapps": [
+    "+504 9460-7761"
+  ],
+  "telefonos": [],
+  "correos": [
+    "inversionessyg.hn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
 "id": "ohn-20261203-001",
 "titulo": "Recepcionista",
 "empresa": "Inversiones Encino",
