@@ -29,12 +29,10 @@
   "destacada": false,
   "destacada_hasta": "",
   "activa": true,
-  "whatsapp": "829 452-2972",
+  "whatsapp": "",
   "telefono": "",
   "correo": "vacantes@iqteksolutions.com",
-  "whatsapps": [
-    "829 452-2972"
-  ],
+  "whatsapps": [],
   "telefonos": [],
   "correos": [
     "vacantes@iqteksolutions.com"
