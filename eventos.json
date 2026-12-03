@@ -1041,6 +1041,25 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Feria de Empleo CCICH – Del Mar Apparel en Choloma",
+  "organizador": "Cámara de Comercio e Industrias de Choloma (CCICH) y Del Mar Apparel",
+  "categoria": "Ferias de empleo",
+  "ciudad": "Choloma",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-03",
+  "fecha_fin": "2026-12-03",
+  "hora": "8:00 a. m. a 1:00 p. m.",
+  "lugar": "Auditorio CCICH, Mall Las Américas, Choloma.",
+  "descripcion": "Feria de empleo con oportunidades para operarios de camiseta básica en las operaciones de cerrar costado con manga, cerrar costado, ruedo de falda, pegar manga abierta y cerrada, pegar cinta, ruedo de manga automático y manual, pegar cuello, cerrar manga y unir hombro. También hay plazas para operarios con experiencia en sudadera, mecánicos y supervisores de producción. Beneficios anunciados: transporte gratuito, seguro de vida, seguro privado y bono de hasta L 1,400.00.",
+  "informacion_participacion": "Presentarse con la hoja de vida. Para más información, comunicarse por WhatsApp al 9439-6960 o al correo asesorlaboral@ccich.org.",
+  "imagen": "https://media.licdn.com/dms/image/v2/D4E22AQEiXLoV3C6Aog/feedshare-shrink_800/B4EaIyVRkFIgAg-/0/1796140767816?e=1798070400&v=beta&t=Jy_yJQDujST_vDm0lNljcJOpZRrlPyDJwFHuq1ZcwAg",
+  "enlace": "",
+  "whatsapp": "50494396960",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
