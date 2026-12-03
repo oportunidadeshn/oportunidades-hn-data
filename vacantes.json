@@ -2,6 +2,47 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-059",
+  "titulo": "Analista de Cuenta",
+  "empresa": "Grupo GREC",
+  "ciudad": "Choluteca",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Grupo GREC busca un Analista de Cuenta para su equipo en Choluteca.",
+  "requisitos": [
+    "Licenciatura en Contaduría y Finanzas, Perito Mercantil o carreras afines.",
+    "Aproximadamente 2 años de experiencia en el área bancaria o en puestos similares.",
+    "Conocimiento en cierres contables.",
+    "Conocimiento de software contable.",
+    "Tener entre 22 y 36 años.",
+    "Residir en Choluteca.",
+    "Disponibilidad de tiempo.",
+    "El anuncio indica que la plaza está dirigida a candidatos del sexo masculino."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o WhatsApp, o postúlate mediante la plataforma Emplea+.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50489287216",
+  "telefono": "",
+  "correo": "talentos@grupogrec.hn",
+  "whatsapps": [
+    "50489287216"
+  ],
+  "telefonos": [],
+  "correos": [
+    "talentos@grupogrec.hn"
+  ],
+  "url_aplicar": "https://app.fedecamarahn.org/offers_public_details/08df5088-57ed-4b1e-8490-c8fbf4cf549f"
+},
+    
+    {
   "id": "ohn-20261203-058",
   "titulo": "Guardia de Seguridad",
   "empresa": "Agroindustrias Del Corral",
