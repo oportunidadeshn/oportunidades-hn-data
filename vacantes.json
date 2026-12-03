@@ -2,6 +2,45 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261202-016",
+  "titulo": "Analista Administrativo Financiero",
+  "empresa": "Penta Marketing Agency",
+  "ciudad": "A nivel nacional",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Remoto",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Profesional responsable de contribuir al control y seguimiento de las operaciones de Penta mediante la gestión administrativa, contable y financiera. Se requiere capacidad analítica y atención al detalle.",
+  "requisitos": [
+    "Licenciatura en Contaduría Pública, Finanzas, Economía o Administración de Empresas.",
+    "Experiencia mínima de 5 años en áreas administrativas y financieras.",
+    "Experiencia en presupuestos y control presupuestal.",
+    "Experiencia en procesos de facturación.",
+    "Manejo de conciliaciones bancarias.",
+    "Manejo intermedio o avanzado de Excel, incluidas tablas dinámicas, fórmulas y análisis de información.",
+    "Conocimiento de Power BI (deseable).",
+    "Habilidades de organización, análisis, comunicación y atención al detalle."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo. Asunto: Analista Administrativo Financiero | Honduras.",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "hrusa@pentapro.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "hrusa@pentapro.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261202-015",
   "titulo": "Recepcionista Temporal",
   "empresa": "Gamundi",
@@ -27,7 +66,7 @@
   "fecha_vencimiento": "2026-12-12",
   "destacada": false,
   "destacada_hasta": "",
-  "activa": true,
+  "activa": false,
   "whatsapp": "",
   "telefono": "",
   "correo": "gamundi@grupogamundi.com",
