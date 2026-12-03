@@ -2,6 +2,53 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+"id": "ohn-20261203-001",
+"titulo": "Recepcionista",
+"empresa": "Inversiones Encino",
+"ciudad": "Tegucigalpa",
+"categoria": "Administración y Oficina",
+"modalidad": "Presencial",
+"tipo_empleo": "Tiempo completo",
+"sin_experiencia": false,
+"pasantia": false,
+"descripcion": "Recepcionista para brindar atención a clientes y pacientes, apoyar en tareas administrativas y contribuir a una atención organizada y cordial.",
+"requisitos": [
+"Vacante abierta a personas de ambos sexos.",
+"Experiencia en recepción y atención al cliente; de preferencia, en clínicas o en el área de salud.",
+"Conocimientos básicos de administración.",
+"Manejo de Microsoft Office.",
+"Conocimientos o habilidades en ventas.",
+"Excelente trato a pacientes y habilidades de comunicación.",
+"Persona organizada, responsable, proactiva y con iniciativa.",
+"Buena actitud, disposición para trabajar y capacidad para trabajar en equipo.",
+"Buena presentación personal.",
+"Título universitario en Mercadotecnia o Enfermería."
+ ],
+"beneficios": [
+"Oportunidad de crecimiento.",
+"Estabilidad laboral."
+ ],
+"como_aplicar": "Envía tu CV mediante el botón de correo.",
+"fecha_publicacion": "2026-12-03",
+"fecha_vencimiento": "2026-12-13",
+"destacada": false,
+"destacada_hasta": "",
+"activa": true,
+"whatsapp": "+504 3333-0850",
+"telefono": "",
+"correo": "kim@encinohn.com",
+"whatsapps": [
+"+504 3333-0850"
+ ],
+"telefonos": [],
+"correos": [
+"kim@encinohn.com"
+ ],
+"url_aplicar": ""
+}
+,
+    
+    {
   "id": "ohn-20261202-016",
   "titulo": "Analista Administrativo Financiero",
   "empresa": "Penta Marketing Agency",
