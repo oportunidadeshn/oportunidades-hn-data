@@ -2,6 +2,127 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-020",
+  "titulo": "Vendedor del Canal de Mayoreo y Proyectos",
+  "empresa": "FM SUPPLY",
+  "ciudad": "La Entrada, Santa Rosa de Copán, La Ceiba, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "FM SUPPLY busca una persona proactiva, organizada y orientada a resultados para integrarse al equipo de ventas del canal de mayoreo y proyectos. El puesto contempla trabajo de campo, apertura de nuevos clientes y atención a los sectores de construcción y ferretería. Se requiere disponibilidad para viajar y vehículo propio.",
+  "requisitos": [
+    "Formación en Ingeniería Industrial, Administración de Empresas o carreras afines; también se considera pasante universitario de Ingeniería Civil o Arquitectura.",
+    "Experiencia y conocimientos en ventas del canal de mayoreo y proyectos.",
+    "Experiencia en trabajo de campo y apertura de nuevos clientes.",
+    "Conocimiento de los rubros de construcción y ferretería.",
+    "Manejo avanzado de Microsoft Office.",
+    "Conocimiento y cumplimiento de metas.",
+    "Proactividad, organización y orientación a resultados y al servicio.",
+    "Disponibilidad para viajar.",
+    "Poseer vehículo propio.",
+    "Disponibilidad inmediata."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Beneficios de ley.",
+    "Estabilidad laboral.",
+    "Oportunidades de crecimiento y desarrollo."
+  ],
+  "como_aplicar": "Envía tu CV e indica el nombre del puesto y la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9740-7420",
+  "telefono": "",
+  "correo": "talento.humano@fmsupplyhn.com",
+  "whatsapps": [
+    "+504 9740-7420"
+  ],
+  "telefonos": [],
+  "correos": [
+    "talento.humano@fmsupplyhn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-021",
+  "titulo": "Vendedor de Pintura Automotriz",
+  "empresa": "SUR",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Oportunidad para promover e incrementar las ventas de la línea de pintura automotriz mediante estrategias comerciales y atención a clientes del sector automotriz y talleres.",
+  "requisitos": [
+    "Bachillerato en BPT o ser pasante universitario de carreras comerciales.",
+    "Experiencia en ventas de campo.",
+    "Experiencia en manejo y negociación con clientes del sector automotriz y talleres.",
+    "Disposición para el servicio al cliente, habilidades de comunicación y facilidad para relacionarse.",
+    "Poseer motocicleta con documentación en regla."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV e indica el nombre del puesto y la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rlacayov@gruposur.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rlacayov@gruposur.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-022",
+  "titulo": "Ejecutivo de Reclutamiento Masivo",
+  "empresa": "CRC Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Recursos Humanos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Proyecto temporal para gestionar procesos de reclutamiento y selección de personal, preferiblemente de forma masiva. Incluye publicación de vacantes, preselección, entrevistas, evaluaciones, referencias, preparación de expedientes y seguimiento a candidatos.",
+  "requisitos": [
+    "Mínimo un año de experiencia en puestos de reclutamiento y selección, preferiblemente a nivel masivo.",
+    "Conocimiento de fuentes de reclutamiento y plataformas digitales.",
+    "Conocimiento de evaluaciones psicométricas y elaboración de informes de cumplimiento.",
+    "Experiencia en el ciclo completo de reclutamiento y selección.",
+    "Se valora experiencia en reclutamiento masivo para supermercados o áreas similares.",
+    "Organización, sentido de urgencia y capacidad para trabajar con fechas límite y metas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 3310-9883",
+  "telefono": "",
+  "correo": "info@crc-hn.com",
+  "whatsapps": [
+    "+504 3310-9883"
+  ],
+  "telefonos": [],
+  "correos": [
+    "info@crc-hn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-015",
   "titulo": "Supervisor(a) del Departamento Técnico",
   "empresa": "Compair",
