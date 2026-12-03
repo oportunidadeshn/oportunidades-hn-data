@@ -1004,6 +1004,25 @@
   "whatsapp": "50494542536",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Feria Honduras Produce en Tegucigalpa",
+  "organizador": "SENPRENDE",
+  "categoria": "Emprendimiento/Negocios",
+  "ciudad": "Tegucigalpa",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-07",
+  "fecha_fin": "2026-12-08",
+  "hora": "8:00 a. m. a 4:00 p. m.",
+  "lugar": "Plaza de las Etnias, Centro Cívico Gubernamental, Tegucigalpa.",
+  "descripcion": "Feria de emprendedores hondureños con una variedad de productos para realizar compras navideñas y apoyar a las familias y negocios locales.",
+  "informacion_participacion": "Visita la feria los días 7 y 8 de diciembre. Los emprendedores interesados en participar como expositores pueden solicitar su inscripción mediante el Sistema Integral de Servicios de SENPRENDE; la solicitud está sujeta a aprobación del equipo de Mercados.",
+  "imagen": "",
+  "enlace": "https://senprende.hn/ferias/bef2ae2f-cf12-4c2c-82e2-245d9675adc8",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
