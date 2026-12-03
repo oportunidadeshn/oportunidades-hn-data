@@ -1060,6 +1060,25 @@
   "whatsapp": "50494396960",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Feria de Empleo CCICH – PACASA en Choloma",
+  "organizador": "Cámara de Comercio e Industria de Choloma (CCICH) y PACASA",
+  "categoria": "Ferias de empleo",
+  "ciudad": "Choloma",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-08",
+  "fecha_fin": "2026-12-08",
+  "hora": "8:00 a. m. a 12:00 p. m.",
+  "lugar": "Auditorio CCICH, Mall Las Américas, Choloma.",
+  "descripcion": "Feria de empleo con 100 plazas disponibles en PACASA para ejecutivos de tienda y ayudantes de bodega. Para ejecutivo de tienda se solicita bachillerato completo, excelente servicio al cliente y facilidad de comunicación y ventas. Para ayudante de bodega se requiere secundaria completa, un año de experiencia en logística o almacén y realizar carga y descarga de productos.",
+  "informacion_participacion": "Presentarse con la hoja de vida. Para más información, comunicarse por WhatsApp al 9439-6960 o al correo asesorlaboral@ccich.org.",
+  "imagen": "https://scontent.ftgu3-3.fna.fbcdn.net/v/t39.99422-6/938625533_1625121812750820_1644558061933440870_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFfLe2I1Tnlnwl7uLyVQYZx7XqQSQoMls7tepBJCgyWzkQRTHEC822cRgO86kNN2obNfR9mPn60fcTIp9O5xG-r&_nc_ohc=pC-f6b1wFoMQ7kNvwFZDodm&_nc_oc=AdrV8skloyU6qHS1sXQy6ojzQ7lBnrr0ugLvr3JXvpPswAjGe-d1RMny8oX11h0OZUaMDoTzqjEhWBtfo7k48xtJ&_nc_zt=14&_nc_ht=scontent.ftgu3-3.fna&_nc_gid=le13ZNyZ_uBezgdJX3U1rg&_nc_ss=7b3a8&oh=00_AQUgXXj5wu3_v_ZQrCj4VKWJk3ko6zlyhbi0M1bhv9fMXw&oe=6B178DDB",
+  "enlace": "",
+  "whatsapp": "50494396960",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
