@@ -2,6 +2,199 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261203-060",
+  "titulo": "Motorista",
+  "empresa": "Full Products Centro América",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Full Products busca un Motorista con licencia pesada vigente y conocimiento de las zonas del país.",
+  "requisitos": [
+    "Licencia pesada vigente.",
+    "Conocer las zonas a nivel nacional.",
+    "Tener los documentos en regla.",
+    "Tener entre 30 y 40 años."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "contabilidad2@fullproducts.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "contabilidad2@fullproducts.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-061",
+  "titulo": "Administrador de Centro de Distribución",
+  "empresa": "Calzados de Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Administrar el centro de distribución, coordinar el almacén y su personal, controlar inventarios y apoyar actividades de logística, ventas, cotizaciones y facturación.",
+  "requisitos": [
+    "Ingeniería Industrial, Logística, Mercadeo o carrera afín.",
+    "De 2 a 4 años de experiencia en manejo de centros de distribución.",
+    "Experiencia en control de inventarios.",
+    "Conocimientos de servicio al cliente, logística, ventas, cotizaciones y facturación.",
+    "Manejo de ERP.",
+    "Experiencia en coordinación de almacén y manejo de personal.",
+    "Residir en San Pedro Sula.",
+    "Tener los documentos en regla.",
+    "Disponibilidad para realizar giras."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Beneficios de ley.",
+    "Contrato permanente."
+  ],
+  "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431970283",
+  "telefono": "",
+  "correo": "rh@calzadosdehonduras.com",
+  "whatsapps": [
+    "50431970283"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rh@calzadosdehonduras.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-062",
+  "titulo": "Asistente de Ventas",
+  "empresa": "Farmacias del Ahorro",
+  "ciudad": "Comayagua",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar atención al cliente e incrementar las ventas, dando a conocer la gama de productos disponibles en la farmacia.",
+  "requisitos": [
+    "Bachillerato completo, indispensable.",
+    "Experiencia en farmacia deseable, pero no indispensable.",
+    "Mínimo 6 meses de experiencia en ventas.",
+    "Comunicación asertiva.",
+    "Conocimientos en ventas.",
+    "Manejo básico de Microsoft Office."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae e indica en el asunto: «AV - COMAYAGUA».",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "vacanteshn@farmavalue.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "vacanteshn@farmavalue.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-063",
+  "titulo": "Oficial QHSE (Seguridad, Calidad y Ambiente)",
+  "empresa": "ICCE",
+  "ciudad": "Choloma",
+  "categoria": "Seguridad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "ICCE busca un Oficial QHSE para temas de seguridad, calidad y ambiente en Choloma.",
+  "requisitos": [
+    "Ser pasante universitario de Ingeniería Industrial o carrera afín.",
+    "Certificación OSHA de 30 horas deseable.",
+    "Experiencia en elaboración de planes de emergencia, simulacros y matrices de riesgo.",
+    "Residir en Choloma o alrededores."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494177160",
+  "telefono": "",
+  "correo": "reclutamiento@icceconsul.com",
+  "whatsapps": [
+    "50494177160"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@icceconsul.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261203-064",
+  "titulo": "Asistente Editorial",
+  "empresa": "Ediciones Ramsés",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar labores de diseño y producción editorial, aplicando principios de diagramación, jerarquía visual, tipografía y teoría del color. También se valoran conocimientos de comunicación digital y planificación de contenido.",
+  "requisitos": [
+    "Licenciatura en Diseño Gráfico.",
+    "Mínimo 2 años de experiencia en diseño y producción editorial.",
+    "Dominio de Adobe InDesign, Illustrator y Photoshop.",
+    "Excelente redacción, ortografía y dominio de las normas gramaticales y sintácticas del español.",
+    "Capacidad para integrarse a equipos multidisciplinarios.",
+    "Interés o experiencia en comunicación digital y desarrollo de contenido, deseable.",
+    "Criterio para desarrollar estrategias de comunicación visual y posicionamiento de marca, deseable.",
+    "Conocimiento básico de planificación de contenidos digitales, deseable.",
+    "Disponibilidad inmediata."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae y portafolio por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-03",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50497853399",
+  "telefono": "",
+  "correo": "talentohumano@edicionesramses.hn",
+  "whatsapps": [
+    "50497853399"
+  ],
+  "telefonos": [],
+  "correos": [
+    "talentohumano@edicionesramses.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-059",
   "titulo": "Analista de Cuenta",
   "empresa": "Grupo GREC",
