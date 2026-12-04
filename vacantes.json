@@ -2,6 +2,83 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-001",
+  "titulo": "Cajero(a)",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante promovida por el Servicio Integral de Empleo de la Secretaría de Trabajo. La persona seleccionada procesará depósitos, retiros, cambios, abonos a préstamos y pagos de servicios; custodiará y cuadrará el efectivo, verificará identidades y documentos, y atenderá consultas de clientes.",
+  "requisitos": [
+    "Experiencia en operaciones de caja.",
+    "Honestidad y responsabilidad.",
+    "Cortesía y paciencia en la atención al cliente.",
+    "Rapidez para trabajar durante horas pico.",
+    "Capacidad para evitar diferencias de caja."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida al Servicio Integral de Empleo de la Secretaría de Trabajo por correo electrónico o comunícate con el servicio para recibir atención.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495884558",
+  "telefono": "",
+  "correo": "senaehteg@trabajo.gob.hn",
+  "whatsapps": [
+    "50495884558",
+    "50488006794"
+  ],
+  "telefonos": [],
+  "correos": [
+    "senaehteg@trabajo.gob.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-002",
+  "titulo": "Agente de Call Center",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante promovida por el Servicio Integral de Empleo de la Secretaría de Trabajo. La persona atenderá llamadas entrantes y salientes, resolverá consultas y quejas, brindará información sobre productos o servicios y registrará las interacciones en la base de datos.",
+  "requisitos": [
+    "Fuertes habilidades de comunicación verbal.",
+    "Capacidad para escuchar y responder de manera efectiva.",
+    "Resistencia y habilidad para manejar situaciones estresantes o clientes difíciles.",
+    "Buen manejo de sistemas informáticos y bases de datos.",
+    "Capacidad para trabajar en un entorno rápido y bajo presión."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida al Servicio Integral de Empleo de la Secretaría de Trabajo por correo electrónico o comunícate con el servicio para recibir atención.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495884558",
+  "telefono": "",
+  "correo": "senaehteg@trabajo.gob.hn",
+  "whatsapps": [
+    "50495884558",
+    "50488006794"
+  ],
+  "telefonos": [],
+  "correos": [
+    "senaehteg@trabajo.gob.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261203-060",
   "titulo": "Motorista",
   "empresa": "Full Products Centro América",
