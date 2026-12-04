@@ -2,6 +2,120 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-038",
+  "titulo": "Contador",
+  "empresa": "Mega Fardos",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar registros contables y elaborar estados financieros para Mega Fardos.",
+  "requisitos": [
+    "Licenciatura en Contaduría Pública y Finanzas.",
+    "Experiencia mínima de 2 años en puestos similares.",
+    "Conocimiento de normas contables y fiscales.",
+    "Manejo de registros contables y elaboración de estados financieros.",
+    "Conocimiento de conciliaciones bancarias.",
+    "Manejo avanzado de Excel.",
+    "Conocimiento de sistemas contables.",
+    "Capacidad de análisis y atención al detalle.",
+    "Disponibilidad de horario.",
+    "Capacidad para trabajar bajo presión."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493581833",
+  "telefono": "",
+  "correo": "rrhhzcentro@megafardos.net",
+  "whatsapps": [
+    "50493581833"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhhzcentro@megafardos.net"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-039",
+  "titulo": "Motorista",
+  "empresa": "Agroindustrial San Antonio",
+  "ciudad": "Comayagua",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar traslados y apoyar las operaciones de transporte en fincas, según las necesidades de la empresa.",
+  "requisitos": [
+    "Educación primaria completa.",
+    "Licencia de conducir vigente tipo pesada.",
+    "Experiencia mínima de 2 años como motorista.",
+    "Disponibilidad para laborar en fincas y realizar traslados según las necesidades operativas.",
+    "Residir en Comayagua o alrededores."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493487460",
+  "telefono": "",
+  "correo": "rrhh@ulloayasociados.com",
+  "whatsapps": [
+    "50493487460"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhh@ulloayasociados.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-040",
+  "titulo": "Personal de Cocina",
+  "empresa": "Lo de Kerpo Asados y Más",
+  "ciudad": "Comayagua",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Integrarse al equipo de cocina de un restaurante y bar en Comayagua.",
+  "requisitos": [
+    "Experiencia en cocina.",
+    "Compromiso y capacidad para trabajar en equipo.",
+    "Disponibilidad de horarios.",
+    "Interés por la gastronomía, responsabilidad y ganas de crecer con el equipo."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493108240",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50493108240"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261204-036",
   "titulo": "Junior Data Engineer",
   "empresa": "Loto Honduras",
