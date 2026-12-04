@@ -1079,6 +1079,25 @@
   "whatsapp": "50494396960",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Gran Jornada de Reclutamiento de PACASA en Villanueva",
+  "organizador": "CDE MIPYME Región Valle de Sula, Municipalidad de Villanueva y PACASA",
+  "categoria": "Ferias de empleo",
+  "ciudad": "Villanueva",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-10",
+  "fecha_fin": "2026-12-10",
+  "hora": "9:00 a. m. a 2:00 p. m.",
+  "lugar": "Terraza Municipal de Villanueva, Cortés.",
+  "descripcion": "Jornada de reclutamiento de PACASA con más de 100 puestos disponibles para ejecutivos de tienda y ayudantes de bodega. Para ejecutivo de tienda se solicita excelente servicio al cliente, facilidad de comunicación y ventas, disponibilidad para trabajar en horarios de centro comercial, proactividad y trabajo en equipo. Para ayudante de bodega se requiere secundaria completa, un año de experiencia en logística o almacén, carga y descarga de productos, conocimiento de sistemas de logística y disponibilidad de horarios.",
+  "informacion_participacion": "Acudir a la Terraza Municipal de Villanueva en la fecha y horario indicados. Documentos requeridos e inscripción previa: No especificado.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOEfHkXJcZqWV4mtEoVChHq0qFaTHciAIck78eiz73ubT8QVlLIjAVEoD5M8IP1_4MHHAjYLYLe0JSFgPeYF7pW-TMPD7VyZVFhFnZfvLRHjqJoUVq4Rxe46Vy-BeMuj4M0cFYvlm4aLGhHiMNoyOBpNL3YgF4MurAsBjWZiQJnJsLmoepj4MEJCdEU1w/s1350/1001631026.jpg",
+  "enlace": "",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
