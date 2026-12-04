@@ -2,6 +2,132 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-023",
+  "titulo": "Motorista",
+  "empresa": "Textiles Gilton",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Textiles Gilton busca motorista para trabajar en la ciudad de Tegucigalpa.",
+  "requisitos": [
+    "Licencia de conducir pesada no articulada.",
+    "Documentos en regla.",
+    "Persona de buenas costumbres y responsable.",
+    "Experiencia comprobable."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432026099",
+  "telefono": "",
+  "correo": "gerenciahonduras@giltontextiles.com",
+  "whatsapps": [
+    "50432026099"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gerenciahonduras@giltontextiles.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-024",
+  "titulo": "Gerente de Recursos Humanos Finsol",
+  "empresa": "Finsol",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Recursos Humanos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar el área de Recursos Humanos de Finsol y sus procesos estratégicos y operativos.",
+  "requisitos": [
+    "Licenciatura en Administración de Empresas, Recursos Humanos o carrera afín; maestría deseable.",
+    "De 3 a 5 años de experiencia en posiciones de liderazgo en Recursos Humanos, preferiblemente en instituciones del sector financiero.",
+    "Conocimientos en atracción de talento, capacitación y desarrollo organizacional.",
+    "Experiencia en diseño e implementación de políticas y estrategias de Recursos Humanos.",
+    "Conocimientos en gestión del desempeño, compensación y beneficios.",
+    "Conocimiento de legislación laboral y cumplimiento normativo.",
+    "Experiencia en clima laboral, relaciones laborales y seguridad ocupacional.",
+    "Manejo y control de presupuestos del área.",
+    "Experiencia liderando equipos y proyectos de transformación digital en Recursos Humanos.",
+    "Dominio de Microsoft Office."
+  ],
+  "beneficios": [
+    "Salario competitivo acorde al mercado.",
+    "Beneficios de ley.",
+    "Oportunidades de crecimiento y desarrollo profesional.",
+    "Seguro médico y de vida.",
+    "Línea corporativa.",
+    "Beneficios internos adicionales."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@grupoemco.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@grupoemco.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-025",
+  "titulo": "Operador de Montacargas",
+  "empresa": "Almacenadora Atlántida",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Almacenadora Atlántida busca operador de montacargas para su sede en Tegucigalpa, MDC.",
+  "requisitos": [
+    "Experiencia comprobable como operador de montacargas.",
+    "Licencia de conducir vigente (pesada o de montacarguista).",
+    "Conocimiento de normas de seguridad industrial.",
+    "Certificación para operar montacargas.",
+    "Responsabilidad, proactividad y disponibilidad de horarios."
+  ],
+  "beneficios": [
+    "Salario competitivo y beneficios de ley.",
+    "Estabilidad y crecimiento.",
+    "Ambiente laboral seguro.",
+    "Capacitación constante."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499876543",
+  "telefono": "",
+  "correo": "iveliz@almacenadoraatlantida.hn",
+  "whatsapps": [
+    "50499876543"
+  ],
+  "telefonos": [],
+  "correos": [
+    "iveliz@almacenadoraatlantida.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261204-018",
   "titulo": "Motorista",
   "empresa": "Comercial La Roca",
