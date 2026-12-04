@@ -2,6 +2,241 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-026",
+  "titulo": "Gerente de Mercadeo",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar la estrategia de marca y mercadeo de proyectos residenciales, incluyendo campañas, pauta digital, redes sociales, CRM, materiales de venta, eventos y análisis de resultados.",
+  "requisitos": [
+    "Licenciatura en Mercadotecnia, Ciencias de la Comunicación, Publicidad, Diseño Gráfico o carreras afines.",
+    "De 3 a 4 años de experiencia en posiciones de gerencia o coordinación de mercadeo, preferiblemente en los sectores inmobiliario o comercial, o en agencias de publicidad.",
+    "Manejo avanzado de pauta digital (Meta Ads y Google Ads) y analítica de datos.",
+    "Experiencia con herramientas CRM y automatización de mercadeo.",
+    "Experiencia en producción gráfica, edición o revisión de artes y herramientas de diseño.",
+    "Experiencia en negociación y gestión de proveedores de medios, imprentas y eventos.",
+    "Visión estratégica, creatividad orientada a resultados, capacidad analítica, organización y excelentes habilidades de comunicación interpersonal."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+{
+  "id": "ohn-20261204-027",
+  "titulo": "Gerente de Proyecto",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Planificar y controlar proyectos de construcción, gestionar sus aspectos financieros y contractuales, supervisar la ejecución en sitio y coordinar contratistas, suministros y partes interesadas hasta la entrega final.",
+  "requisitos": [
+    "Ingeniería Civil con especialización en Gestión de Proyectos.",
+    "De 5 a 7 años de experiencia liderando proyectos de construcción en el rubro inmobiliario.",
+    "Conocimientos de control presupuestario, gestión contractual y seguridad en obra.",
+    "Habilidades de liderazgo, negociación, resolución de problemas y toma de decisiones estratégicas.",
+    "Proactividad, resolución de conflictos y enfoque en resultados."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+{
+  "id": "ohn-20261204-028",
+  "titulo": "Encargado de Bodega",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Controlar y resguardar los insumos de obra, gestionar la recepción, inventario y despacho de materiales, y dar seguimiento al uso de equipos y herramientas asignados al personal.",
+  "requisitos": [
+    "Pasante universitario, formación en Administración de Empresas, Perito Mercantil o educación secundaria completa.",
+    "De 2 a 3 años de experiencia como encargado o auxiliar de bodega o almacén, preferiblemente en construcción.",
+    "Manejo de sistemas de inventario y control de entradas y salidas.",
+    "Manejo de herramientas de oficina, especialmente Excel.",
+    "Conocimiento de materiales de construcción.",
+    "Organización, manejo de inventario, dominio de Excel y SAP."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+{
+  "id": "ohn-20261204-029",
+  "titulo": "Auxiliar de Bodega",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar las tareas operativas de bodega en obra, incluyendo la recepción, organización, despacho y cuidado de materiales, herramientas y equipos.",
+  "requisitos": [
+    "Secundaria completa o bachillerato técnico.",
+    "Un año de experiencia en tareas operativas de bodega, almacén o despacho, preferiblemente en construcción o ferretería.",
+    "Manejo básico de inventarios y conocimiento general de materiales y herramientas de construcción.",
+    "Proactividad, puntualidad y capacidad para trabajar en equipo."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+{
+  "id": "ohn-20261204-030",
+  "titulo": "Motorista",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Trasladar materiales, insumos y documentos entre bodegas, proyectos y proveedores, y apoyar la logística de materiales y las diligencias operativas de la empresa.",
+  "requisitos": [
+    "Educación secundaria completa o ciclo básico aprobado.",
+    "Licencia pesada vigente categoría C o C1.",
+    "De 2 a 3 años de experiencia comprobable conduciendo vehículos de carga pesada, preferiblemente en construcción, ferretería, logística o distribución.",
+    "Conocimiento de la Ley de Tránsito vigente, rutas locales e interurbanas, manejo defensivo, aseguramiento de carga y mecánica automotriz básica."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+{
+  "id": "ohn-20261204-031",
+  "titulo": "Asesor(a) de Ventas",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Atender y asesorar a clientes sobre proyectos habitacionales, dar seguimiento al proceso de venta y acompañarles durante la compra hasta el cierre y la escrituración.",
+  "requisitos": [
+    "Egresado(a) o graduado(a) de Administración de Empresas, Mercadeo o carreras afines.",
+    "Excelente presentación y habilidades de comunicación.",
+    "Experiencia en ventas o asesoría comercial de bienes raíces.",
+    "Orientación al logro de metas y cierre de ventas."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Desarrollo profesional.",
+    "Oportunidades de crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o postúlate en el sitio web de Avance.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/"
+},
+    
+    {
   "id": "ohn-20261204-023",
   "titulo": "Motorista",
   "empresa": "Textiles Gilton",
