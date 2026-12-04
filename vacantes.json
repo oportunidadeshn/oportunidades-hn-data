@@ -2,6 +2,83 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-036",
+  "titulo": "Junior Data Engineer",
+  "empresa": "Loto Honduras",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar el desarrollo, mantenimiento y optimización de canales y modelos de datos con Microsoft Azure, procurando la calidad, integración y disponibilidad de los datos para análisis y operaciones del negocio.",
+  "requisitos": [
+    "Estudiante universitario avanzado o graduado en Ingeniería en Sistemas, Ciencias de la Computación, Tecnologías de la Información o áreas afines.",
+    "Al menos 2 años de experiencia en Ingeniería de Datos, Analítica de Datos, Inteligencia de Negocios o campos relacionados.",
+    "Conocimientos de Microsoft Azure Data Services: ADF, Synapse y Databricks.",
+    "Manejo de SQL, Python/PySpark y procesos ETL/ELT.",
+    "Conocimientos de modelado de datos y validación de calidad de datos.",
+    "Manejo de Power BI, Git y Azure DevOps.",
+    "Dominio avanzado del inglés.",
+    "Perfil analítico, capacidad para resolver problemas, trabajar en equipo, organizarse y aprender continuamente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@loto.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@loto.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-037",
+  "titulo": "Especialista de Investigación de Mercado",
+  "empresa": "Loto Honduras",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Investigar y analizar consumidores, tendencias de mercado y competidores para generar información estratégica que apoye la toma de decisiones y el crecimiento del negocio.",
+  "requisitos": [
+    "Licenciatura en Mercadeo, Estadística, Administración de Empresas, Psicología o áreas afines.",
+    "De 2 a 3 años de experiencia en investigación de mercado, análisis de datos o puestos similares.",
+    "Conocimientos de investigación cualitativa y cuantitativa.",
+    "Experiencia en análisis estadístico y manejo de herramientas estadísticas.",
+    "Experiencia con Power BI, Tableau, SPSS y Qualtrics.",
+    "Conocimiento de metodologías ágiles.",
+    "Dominio avanzado del inglés.",
+    "Perfil orientado a la investigación, con capacidad para identificar oportunidades de mercado, analizar datos y generar información útil para el crecimiento del negocio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@loto.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@loto.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261204-032",
   "titulo": "Médico General",
   "empresa": "FADESSA",
