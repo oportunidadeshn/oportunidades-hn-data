@@ -1,7 +1,9 @@
 {
   "actualizado": "2026-11-17",
   "vacantes": [
-{
+{ "id": "ohn-20261204-041", "titulo": "Administrador de Tela", "empresa": "ASIDE", "ciudad": "Tela", "categoria": "Administración y Oficina", "modalidad": "Presencial", "tipo_empleo": "Tiempo completo", "sin_experiencia": false, "pasantia": false, "descripcion": "ASIDE busca Administrador de Tela. La vacante requiere experiencia en áreas administrativas, ventas y cobranzas, además de residencia en Tela, Atlántida.", "requisitos": [ "Género indistinto.", "Graduado universitario o pasante de carreras administrativas.", "Experiencia en áreas administrativas, de ventas y de cobranzas.", "Conocimiento de paquetes de Office.", "Poseer motocicleta y licencia vigente.", "Residir en Tela, Atlántida.", "Espíritu de trabajo en equipo." ], "beneficios": [], "como_aplicar": "Envía tu CV mediante el botón de correo.", "fecha_publicacion": "2026-12-04", "fecha_vencimiento": "2026-12-14", "destacada": false, "destacada_hasta": "", "activa": true, "whatsapp": "", "telefono": "", "correo": "recursoshumanos@asidehonduras.org", "whatsapps": [], "telefonos": [], "correos": [ "recursoshumanos@asidehonduras.org" ], "url_aplicar": "" },
+    
+    {
   "id": "ohn-20261204-038",
   "titulo": "Contador",
   "empresa": "Mega Fardos",
