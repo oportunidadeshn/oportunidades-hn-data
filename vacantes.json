@@ -2,6 +2,153 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-032",
+  "titulo": "Médico General",
+  "empresa": "FADESSA",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar consulta de medicina general al personal y apoyar la atención de emergencias, los programas de prevención y salud ocupacional, y el seguimiento de incapacidades y casos IHSS.",
+  "requisitos": [
+    "Doctor(a) en Medicina y Cirugía.",
+    "Colegiación vigente en el Colegio Médico de Honduras.",
+    "De 2 a 3 años de experiencia, preferiblemente en empresa.",
+    "Experiencia en salud ocupacional.",
+    "Disponibilidad para viajar a la planta de San Pedro Sula una vez al mes."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo con el asunto «Médico General» o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496368965",
+  "telefono": "",
+  "correo": "reclutamientofacencohn@gmail.com",
+  "whatsapps": [
+    "50496368965"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamientofacencohn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261204-033",
+  "titulo": "Auxiliar Administrativo Contable",
+  "empresa": "Aldeas Infantiles SOS",
+  "ciudad": "Tela, Santa Rosa de Copán, Choluteca",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar tareas administrativas y contables, incluyendo pagos a proveedores, manejo de caja chica e inventarios.",
+  "requisitos": [
+    "Pasante universitario o licenciado(a) en áreas administrativas, contables o financieras.",
+    "Dos años de experiencia en tareas administrativas, como pagos a proveedores, manejo de caja chica, inventarios y actividades relacionadas.",
+    "Conocimientos básicos de contabilidad, impuestos, auditorías y finanzas.",
+    "Residir en las ciudades de las sedes: Tela, Santa Rosa de Copán o Choluteca."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o escribe por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431418850",
+  "telefono": "",
+  "correo": "cvsos@aldeassoshon.org",
+  "whatsapps": [
+    "50431418850"
+  ],
+  "telefonos": [],
+  "correos": [
+    "cvsos@aldeassoshon.org"
+  ],
+  "url_aplicar": "https://www.aldeasinfantiles.org.hn/"
+},
+{
+  "id": "ohn-20261204-034",
+  "titulo": "Tía de Apoyo / Cuidadora Infantil",
+  "empresa": "Aldeas Infantiles SOS",
+  "ciudad": "Santa Rosa de Copán, Tela",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar cuidado y atención a niños, niñas, adolescentes y jóvenes, acompañando su desarrollo de manera integral dentro del programa de Aldeas Infantiles SOS.",
+  "requisitos": [
+    "Secundaria completa.",
+    "Un año mínimo de experiencia en cargos de cuidado y atención a niños, niñas, adolescentes y jóvenes.",
+    "Habilidad para acompañar de manera integral el desarrollo de niños, niñas, adolescentes y jóvenes.",
+    "Vivir dentro del programa Aldeas Infantiles SOS en Santa Rosa de Copán o Tela."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o escribe por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431418850",
+  "telefono": "",
+  "correo": "cvsos@aldeassoshon.org",
+  "whatsapps": [
+    "50431418850"
+  ],
+  "telefonos": [],
+  "correos": [
+    "cvsos@aldeassoshon.org"
+  ],
+  "url_aplicar": "https://www.aldeasinfantiles.org.hn/"
+},
+{
+  "id": "ohn-20261204-035",
+  "titulo": "Motorista",
+  "empresa": "Calzados de Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Conducir para la empresa en San Pedro Sula.",
+  "requisitos": [
+    "Edad: 30 años.",
+    "Licencia pesada no articulada tipo C.",
+    "Experiencia mínima de 3 años.",
+    "Vivir en San Pedro Sula.",
+    "Documentación en regla."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431970283",
+  "telefono": "",
+  "correo": "rh@calzadosdehonduras.com",
+  "whatsapps": [
+    "50431970283"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rh@calzadosdehonduras.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261204-026",
   "titulo": "Gerente de Mercadeo",
   "empresa": "Avance",
