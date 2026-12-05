@@ -2,6 +2,42 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261204-058",
+  "titulo": "Especialista en Planificación y Monitoreo de Gestión",
+  "empresa": "Comisión Reguladora de Energía Eléctrica (CREE)",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar apoyo técnico en los procesos de planificación institucional, seguimiento y evaluación de la gestión. Contribuir a la formulación, monitoreo y actualización de instrumentos de planificación mediante el análisis de información, elaboración de reportes y seguimiento a indicadores institucionales, para apoyar la mejora de la gestión.",
+  "requisitos": [
+    "Licenciatura en Economía, Administración Pública, Administración de Empresas u otras carreras afines.",
+    "Mínimo 2 años de experiencia en el sector público o privado.",
+    "Capacidad de análisis, manejo de indicadores e interpretación de datos.",
+    "Conocimientos de gestión por procesos y gestión de riesgos.",
+    "Conocimiento de la normativa del sector público hondureño.",
+    "Conocimiento de lineamientos de planificación con presupuesto público.",
+    "Manejo de MS Office 365, Teams y OneDrive."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Consulta las convocatorias disponibles, accede al enlace correspondiente a esta vacante y adjunta en formato PDF tu hoja de vida con detalle de experiencia laboral y periodos, respaldos académicos, DNI y demás información requerida.",
+  "fecha_publicacion": "2026-12-04",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": false,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://empleos.cree.gob.hn/convocatorias"
+},
+    
+    {
   "id": "ohn-20261204-054",
   "titulo": "Diseñador(a) Gráfico e Interiorismo",
   "empresa": "Grupo El Compadre",
