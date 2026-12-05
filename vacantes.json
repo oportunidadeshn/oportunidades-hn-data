@@ -27,7 +27,7 @@
   "fecha_vencimiento": "2026-12-14",
   "destacada": false,
   "destacada_hasta": "",
-  "activa": false,
+  "activa": true,
   "whatsapp": "",
   "telefono": "",
   "correo": "",
