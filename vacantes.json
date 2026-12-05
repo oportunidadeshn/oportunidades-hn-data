@@ -2,6 +2,50 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-015",
+  "titulo": "Vendedor(a) de Repuestos Mayorista",
+  "empresa": "Grupo MOVESA",
+  "ciudad": "Choluteca",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Promover la venta mayorista de repuestos y brindar atención a clientes en Choluteca.",
+  "requisitos": [
+    "Experiencia en ventas de campo.",
+    "Vocación de servicio al cliente.",
+    "Orientación al logro de metas y proactividad.",
+    "Contar con transporte propio.",
+    "Disponibilidad para viajar.",
+    "Sexo masculino."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Convenios con bancos y cooperativas.",
+    "Seguro médico y de vida.",
+    "Comisiones por ventas."
+  ],
+  "como_aplicar": "Enviar la hoja de vida actualizada por correo o WhatsApp. Indicar en el asunto: Vendedor Mayorista Choluteca.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432929542",
+  "telefono": "",
+  "correo": "empleos@grupomovesa.com",
+  "whatsapps": [
+    "50432929542"
+  ],
+  "telefonos": [],
+  "correos": [
+    "empleos@grupomovesa.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-014",
   "titulo": "Analista SAP/ABAP y Aplicaciones de Negocio",
   "empresa": "CISA",
