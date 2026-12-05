@@ -2,6 +2,109 @@
   "actualizado": "2026-11-17",
   "vacantes": [
 {
+  "id": "ohn-20261205-001",
+  "titulo": "Gerente de Ventas",
+  "empresa": "Empresa confidencial",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante para profesional de Ingeniería Industrial con experiencia en ventas de productos industriales, como bombas, válvulas, motores y equipos eléctricos, así como atención al sector ferretero.",
+  "requisitos": [
+    "Ingeniería Industrial.",
+    "Experiencia en venta de productos industriales, como bombas, válvulas y motores.",
+    "Experiencia relacionada con equipos eléctricos y ferreterías."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433965152",
+  "telefono": "",
+  "correo": "recursoshumanos@metalinoxhn.com",
+  "whatsapps": [
+    "50433965152"
+  ],
+  "telefonos": [],
+  "correos": [
+    "recursoshumanos@metalinoxhn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-002",
+  "titulo": "Asistente de Compras",
+  "empresa": "Empresa confidencial",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de Asistente de Compras con sede en San Pedro Sula.",
+  "requisitos": [
+    "Secundaria completa o ser pasante universitario.",
+    "Alrededor de 2 años de experiencia en puestos similares, como analista, auxiliar o comprador junior.",
+    "Deseable experiencia en el sector construcción."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida al correo indicado.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@coninzahn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@coninzahn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-003",
+  "titulo": "Asistente Contable",
+  "empresa": "Empresa confidencial",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de Asistente Contable con sede en San Pedro Sula.",
+  "requisitos": [
+    "Perito mercantil o pasante universitario de la Licenciatura en Contabilidad.",
+    "Manejo de Excel intermedio-avanzado.",
+    "Conocimientos de servicio al cliente.",
+    "Experiencia mínima de 6 meses."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida al correo indicado.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "andrea.zelaya@cropasap.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "andrea.zelaya@cropasap.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261204-058",
   "titulo": "Especialista en Planificación y Monitoreo de Gestión",
   "empresa": "Comisión Reguladora de Energía Eléctrica (CREE)",
