@@ -2,6 +2,203 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-018",
+  "titulo": "Promotor(a) de Ventas de Consumo Masivo",
+  "empresa": "ANPHAR",
+  "ciudad": "Danlí",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Abastecer, exhibir y rotar productos en tiendas; negociar espacios y material POP; elaborar reportes diarios de inventario, precios y competencia.",
+  "requisitos": [
+    "De 6 meses a 1 año de experiencia en ventas o mercadeo.",
+    "Secundaria completa.",
+    "Manejo básico de aplicaciones móviles.",
+    "Facilidad de palabra, negociación y proactividad.",
+    "Disponibilidad para rutas y trabajo en tienda.",
+    "Transporte propio.",
+    "Sexo femenino."
+  ],
+  "beneficios": [
+    "Sueldo base competitivo.",
+    "Prestaciones de ley.",
+    "Uniformes y herramientas.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Enviar el CV por correo.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "mkt@anphar-corp.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "mkt@anphar-corp.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-019",
+  "titulo": "Gerente de Operaciones",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Choluteca",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Planificar, dirigir y controlar las operaciones de una planta siderúrgica y metalúrgica, asegurando la eficiencia de los procesos de producción y el cumplimiento de objetivos de calidad, productividad, rentabilidad, seguridad y sostenibilidad ambiental.",
+  "requisitos": [
+    "Formación en Ingeniería Industrial, Mecánica o Metalúrgica.",
+    "Maestría en Administración o Producción deseable.",
+    "Mínimo 5 años de experiencia en plantas industriales, con al menos 3 años en puestos de liderazgo.",
+    "Conocimientos de normas ISO, planeación de producción, ERP industrial y mejora continua.",
+    "Disponibilidad para cambiar de residencia a Choluteca."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar el CV por correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-10",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50487793116",
+  "telefono": "",
+  "correo": "recursoshumanos@exaceros.com",
+  "whatsapps": [
+    "50487793116"
+  ],
+  "telefonos": [],
+  "correos": [
+    "recursoshumanos@exaceros.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-020",
+  "titulo": "Gerente de Planta",
+  "empresa": "INALMA",
+  "ciudad": "Choloma",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir y optimizar las operaciones de la planta, asegurando eficiencia, calidad, control de costos y cumplimiento de objetivos, con enfoque en productividad, inocuidad, desarrollo de equipos y mejora continua.",
+  "requisitos": [
+    "Título universitario en Ingeniería Industrial o carrera afín.",
+    "Mínimo 8 años de experiencia en operaciones industriales, con al menos 5 años liderando producción.",
+    "Experiencia en la industria de procesamiento de alimentos.",
+    "Maestría preferible.",
+    "Liderazgo y enfoque en resultados.",
+    "Experiencia en gestión de eficiencia y reducción de costos y desarrollo de equipos de alto desempeño.",
+    "Inglés intermedio deseable."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar la hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@inalma.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@inalma.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-021",
+  "titulo": "Auxiliar de Bodega",
+  "empresa": "Calzados de Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar las actividades de bodega, incluyendo labores de carga y descarga.",
+  "requisitos": [
+    "Ser mayor de edad.",
+    "Residir en San Pedro Sula.",
+    "Experiencia en carga y descarga.",
+    "Estudios mínimos de primaria o ciclo común.",
+    "Presentar antecedentes penales y policiales vigentes y copia de identidad.",
+    "Preferiblemente contar con transporte propio.",
+    "Disponibilidad para viajar."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar el CV por correo o comunicarse por WhatsApp.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431970283",
+  "telefono": "",
+  "correo": "rh@calzadosdehonduras.com",
+  "whatsapps": [
+    "50431970283"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rh@calzadosdehonduras.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-022",
+  "titulo": "Auxiliar de Tienda",
+  "empresa": "Moto Repuestos S.A.",
+  "ciudad": "San Marcos de Ocotepeque",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Atender a los clientes y apoyar las actividades de la tienda de repuestos para motocicletas.",
+  "requisitos": [
+    "Conocimiento del rubro de motocicletas.",
+    "Licencia de motocicleta.",
+    "Contar con motocicleta propia.",
+    "Antecedentes penales y policiales vigentes.",
+    "Ser mayor de 18 años.",
+    "Sexo masculino.",
+    "Actitud positiva, responsabilidad, proactividad y vocación de servicio."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Oportunidades de crecimiento.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Enviar la hoja de vida por WhatsApp o visitar la sucursal para más información.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432907921",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50432907921"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-017",
   "titulo": "Técnico de Agua y Saneamiento",
   "empresa": "Empresa confidencial",
