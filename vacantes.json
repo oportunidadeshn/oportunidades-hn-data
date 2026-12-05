@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-005",
+  "titulo": "Jefe del Departamento Administrativo",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar la gestión de operaciones y servicios generales para asegurar la eficiencia y continuidad de las oficinas y clínicas. Planificar y ejecutar el POA administrativo, dirigir el mantenimiento de edificios, equipos y flota vehicular, supervisar los servicios generales y al personal a cargo, y gestionar contratos, seguros y activos fijos.",
+  "requisitos": [
+    "Licenciatura en Ingeniería Industrial, Ingeniería Mecánica Industrial, Administración de Empresas, Relaciones Industriales o carreras afines.",
+    "Más de 3 años de experiencia liderando equipos en administración, mantenimiento de infraestructura y flotas vehiculares.",
+    "Manejo avanzado de herramientas de oficina, como Excel o Sheets, Word o Docs y correo electrónico.",
+    "Experiencia en manejo de inventarios y control físico de activos fijos a nivel nacional.",
+    "Experiencia en gestión de contratos, proveedores, pólizas de seguros y obras civiles.",
+    "Licencia de conducir vigente.",
+    "Disponibilidad de horario y para viajar a nivel nacional.",
+    "Competencias de liderazgo, capacidad analítica, organización y orientación a resultados."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida e indica en el asunto: Jefe administrativo | Operaciones.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@caderh.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@caderh.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-004",
   "titulo": "Asistente de Educación (AED)",
   "empresa": "Liceo Franco Hondureño",
