@@ -2,6 +2,48 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-014",
+  "titulo": "Analista SAP/ABAP y Aplicaciones de Negocio",
+  "empresa": "CISA",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Brindar soporte a SAP, xSales y SimpliRoute; desarrollar reportes, formularios e interfaces en ABAP; levantar requerimientos, proponer mejoras, automatizar tareas y documentar soluciones. Se ofrece capacitación en SAP, ABAP, xSales, SimpliRoute y procesos del negocio.",
+  "requisitos": [
+    "Ser estudiante de los últimos años o graduado reciente de Ingeniería en Sistemas, Informática o carrera afín.",
+    "Conocimientos de lógica de programación, desarrollo de aplicaciones, bases de datos relacionales y SQL.",
+    "Nociones de levantamiento de requerimientos, pruebas y documentación.",
+    "Inglés técnico para leer documentación.",
+    "Se valorará experiencia en desarrollo o soporte de aplicaciones, integración con API, contacto previo con SAP o ABAP, e interés en automatización y herramientas de inteligencia artificial."
+  ],
+  "beneficios": [
+    "Capacitación en SAP, ABAP, xSales, SimpliRoute y procesos del negocio.",
+    "Plan de carrera con tres niveles de desarrollo.",
+    "Seguro médico y seguro de vida.",
+    "Celular y línea corporativa.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Enviar el CV por correo o mensaje directo. También cuentan los proyectos académicos, personales o de práctica profesional.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "bt@cisahn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "bt@cisahn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-110042-131",
   "titulo": "Asistente de Bodega y recuperación",
   "empresa": "Soluciones Inteligentes SA de CV",
