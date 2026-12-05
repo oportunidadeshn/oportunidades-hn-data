@@ -2,6 +2,110 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-012",
+  "titulo": "Ingeniero(a) / Arquitecto(a) Residente",
+  "empresa": "GIA - Gerencia Inmobiliaria Aplicada",
+  "ciudad": "San Lorenzo, Choluteca, Coyolito",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Supervisar proyectos residenciales y comerciales en la zona sur.",
+  "requisitos": [
+    "Experiencia en construcción.",
+    "Experiencia en supervisión de proyectos residenciales y comerciales."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar el CV por correo.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499174306",
+  "telefono": "",
+  "correo": "administracion@gia.hn",
+  "whatsapps": [
+    "50499174306"
+  ],
+  "telefonos": [],
+  "correos": [
+    "administracion@gia.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-013",
+  "titulo": "Ingeniero Residente de Proyectos",
+  "empresa": "GIA - Gerencia Inmobiliaria Aplicada",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Integrarse al equipo de proyectos para supervisar y participar en la construcción de edificios.",
+  "requisitos": [
+    "Título de Ingeniería Civil.",
+    "Mínimo 8 años de experiencia en supervisión y construcción de edificios.",
+    "Disponibilidad de tiempo.",
+    "Proactividad, capacidad de gestión, liderazgo y resolución de problemas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar el CV por correo.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "administracion@gia.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "administracion@gia.hn"
+  ],
+  "url_aplicar": ""
+},
+
+    {
+  "id": "ohn-20261205-011",
+  "titulo": "Arquitecto(a) para Compras y Acabados de Obra",
+  "empresa": "GIA - Gerencia Inmobiliaria Aplicada",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar la compra de materiales, coordinar suministros para obra, dar seguimiento a los acabados y mantener relación con proveedores.",
+  "requisitos": [
+    "Título de Arquitectura.",
+    "Conocimiento de materiales de construcción y acabados.",
+    "Organización y atención al detalle.",
+    "Comunicación, proactividad y habilidades de negociación."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar el CV por correo e indicar el nombre del puesto y la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "Administracion@gia.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "Administracion@gia.hn"
+  ],
+  "url_aplicar": ""
+    },
+    
+    {
   "id": "ohn-20261205-009",
   "titulo": "Vendedor de Pintura Automotriz",
   "empresa": "SUR",
