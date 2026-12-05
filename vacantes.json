@@ -2,6 +2,75 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-009",
+  "titulo": "Vendedor de Pintura Automotriz",
+  "empresa": "SUR",
+  "ciudad": "Catacamas",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Promover e incrementar el volumen de ventas de la línea de pintura automotriz, aplicando estrategias comerciales.",
+  "requisitos": [
+    "Graduado de BPT o pasante universitario de carreras comerciales.",
+    "Experiencia en ventas de campo, manejo y negociación con clientes del sector automotriz y talleres.",
+    "Orientación al servicio al cliente, habilidad para comunicarse y facilidad para relacionarse.",
+    "Poseer motocicleta con documentación en regla."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum e indica el nombre del puesto y la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rlacayov@gruposur.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rlacayov@gruposur.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-010",
+  "titulo": "Vendedor de Pintura Automotriz",
+  "empresa": "SUR",
+  "ciudad": "Puerto Cortés",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Promover e incrementar el volumen de ventas de la línea de pintura automotriz, aplicando estrategias comerciales.",
+  "requisitos": [
+    "Graduado de BPT o pasante universitario de carreras comerciales.",
+    "Experiencia en ventas de campo, manejo y negociación con clientes del sector automotriz y talleres.",
+    "Orientación al servicio al cliente, habilidad para comunicarse y facilidad para relacionarse.",
+    "Poseer motocicleta con documentación en regla."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum e indica el nombre del puesto y la ciudad a la que aplicas.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rlacayov@gruposur.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rlacayov@gruposur.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-006",
   "titulo": "Motorista",
   "empresa": "OPECEM Honduras",
