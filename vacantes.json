@@ -2,6 +2,127 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-006",
+  "titulo": "Motorista",
+  "empresa": "OPECEM Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar la distribución y entrega de rutas de una empresa dedicada a perfiles de PVC.",
+  "requisitos": [
+    "Educación mínima primaria.",
+    "Licencia pesada vigente.",
+    "Experiencia mínima de 2 años como motorista.",
+    "Actitud positiva, proactividad y disposición para aprender.",
+    "Capacidad física para realizar tareas que requieren esfuerzo moderado.",
+    "Edad de 25 años en adelante."
+  ],
+  "beneficios": [
+    "Salario base.",
+    "Bonos por entregas de rutas.",
+    "Capacitación continua.",
+    "Ambiente de trabajo positivo.",
+    "Estabilidad laboral.",
+    "Prestaciones de ley."
+  ],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico, comunícate por WhatsApp o preséntate en 33 calle, sector El Polvorín, Complejo Las Torres Logistics Center, bodega 1, San Pedro Sula.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433338087",
+  "telefono": "",
+  "correo": "gerente.honduras@opecem.com",
+  "whatsapps": [
+    "50433338087"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gerente.honduras@opecem.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-007",
+  "titulo": "Auxiliar de Producción",
+  "empresa": "Empresa confidencial",
+  "ciudad": "",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante para Auxiliar de Producción. La publicación no detalla las funciones del puesto.",
+  "requisitos": [
+    "Bachillerato completo.",
+    "Experiencia mínima de 1 año en coordinación de bodegas, control de inventarios o manejo de café.",
+    "Experiencia en pesaje y control de básculas.",
+    "Manejo de personal operativo.",
+    "Conocimientos de almacenamiento y logística.",
+    "Manejo de Excel, Kardex y sistemas de inventarios.",
+    "Habilidades de organización, liderazgo y resolución de problemas.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae al correo indicado.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": false,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "nidia.nunez@volcafe.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "nidia.nunez@volcafe.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-008",
+  "titulo": "Operador de Báscula",
+  "empresa": "Empresa confidencial",
+  "ciudad": "",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante para Operador de Báscula. La publicación no detalla las funciones del puesto.",
+  "requisitos": [
+    "Bachillerato en Computación, preferiblemente.",
+    "Experiencia mínima de 1 año en operación de básculas y control de pesaje.",
+    "Experiencia en control de inventarios en bodegas.",
+    "Conocimientos de Kardex.",
+    "Manejo de Excel y sistemas de control de pesaje.",
+    "Organización y comunicación efectiva.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae al correo indicado.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": false,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "nidia.nunez@volcafe.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "nidia.nunez@volcafe.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-005",
   "titulo": "Jefe del Departamento Administrativo",
   "empresa": "Empresa confidencial",
