@@ -2,6 +2,198 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-023",
+  "titulo": "Contralor(a)",
+  "empresa": "Cascadas Mall",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Garantizar la transparencia, eficiencia y cumplimiento de las operaciones mediante la evaluación independiente de los procesos financieros, administrativos, operativos y comerciales.",
+  "requisitos": [
+    "Licenciatura en Contaduría Pública y Finanzas, Administración de Empresas, Finanzas o carrera afín.",
+    "Maestría en Finanzas, Auditoría o MBA deseable.",
+    "De 10 a 15 años de experiencia en Auditoría Interna, Contraloría o Control Corporativo.",
+    "Mínimo 5 años de experiencia en posiciones de liderazgo.",
+    "Experiencia presentando resultados a la Alta Dirección o Junta Directiva.",
+    "Experiencia en centros comerciales, banca o grupos empresariales deseable.",
+    "Conocimientos de NIIF, auditoría basada en riesgos, control interno, gestión de riesgos, gobierno corporativo, cumplimiento normativo y finanzas corporativas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV actualizado y una carta de expresión de interés.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "recursoshumanos@cascadasmall.com.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "recursoshumanos@cascadasmall.com.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-024",
+  "titulo": "Operario de Bodega",
+  "empresa": "INTUR",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Oportunidad para apoyar las operaciones de bodega en San Pedro Sula.",
+  "requisitos": [
+    "Bachillerato completo.",
+    "Experiencia previa en puestos similares.",
+    "Transporte propio indispensable.",
+    "Disponibilidad para viajar."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por WhatsApp e indica como asunto: Operario de bodega.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494025532",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50494025532"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-025",
+  "titulo": "Líder de Punto",
+  "empresa": "La Occidental",
+  "ciudad": "Santa Rosa de Copán",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar inventarios de las categorías, marcas y productos de la tienda; preparar pedidos según sus requerimientos; dar seguimiento a entregas y descargas; asesorar a los clientes sobre los productos y asegurar su presentación en el punto de venta.",
+  "requisitos": [
+    "Formación universitaria.",
+    "Mínimo 3 años de experiencia en gestión, análisis o administración de inventarios.",
+    "Conocimientos comprobados en el uso de herramientas SAP para gestión de inventarios.",
+    "Experiencia en análisis de informes y técnicas de control de inventarios.",
+    "Capacidad de comunicación y análisis.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431693661",
+  "telefono": "",
+  "correo": "rrhh@laoccidentalhn.com",
+  "whatsapps": [
+    "50431693661",
+    "50431737320"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhh@laoccidentalhn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-026",
+  "titulo": "Ayudante de Logística",
+  "empresa": "La Occidental",
+  "ciudad": "Santa Rosa de Copán",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Apoyar tareas de bodega, reparto y carga, además de realizar rutas y otras labores logísticas.",
+  "requisitos": [
+    "Tener 18 años o más.",
+    "Educación primaria completa; secundaria deseable.",
+    "La experiencia no es indispensable; se valorará experiencia en bodega, reparto o carga.",
+    "Buena condición física.",
+    "Conocimiento de la zona y las rutas deseable.",
+    "Responsabilidad, puntualidad y honestidad.",
+    "Saber leer, escribir y realizar operaciones básicas.",
+    "Disponibilidad para salir a ruta y trabajar en horarios extendidos."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV y portafolio.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431693661",
+  "telefono": "",
+  "correo": "asisterrrhh@laoccidentalhn.com",
+  "whatsapps": [
+    "50431693661",
+    "50431737320"
+  ],
+  "telefonos": [],
+  "correos": [
+    "asisterrrhh@laoccidentalhn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261205-027",
+  "titulo": "Subdirector(a) Administrativo(a)",
+  "empresa": "Hospital Católico Universitario Nuestra Señora de Suyapa",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir la planificación financiera, presupuestaria y contable del hospital; supervisar tesorería, caja, facturación, cobranzas y pago de honorarios; gestionar compras, cotizaciones y almacenes críticos; velar por el control interno, la custodia de activos y el liderazgo del personal. Contribuir a la sostenibilidad financiera, liquidez y abastecimiento continuo de la institución.",
+  "requisitos": [
+    "Tener más de 21 años.",
+    "Licenciatura en Administración, Contaduría Pública y Finanzas, Economía o carrera afín.",
+    "Maestría en Gerencia de Servicios de Salud, Gestión de Proyectos o área afín.",
+    "De 5 a 7 años de experiencia en cargos directivos administrando finanzas, compras e inventarios; preferiblemente en el sector hospitalario.",
+    "Dominio de sistemas ERP, costos hospitalarios, SAP Business, Excel avanzado y Power BI.",
+    "Liderazgo comprobado para dirigir equipos multidisciplinarios.",
+    "Se valorará experiencia en el área de salud.",
+    "Se valora integrar la fe cristiana en la vida profesional."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Completa el formulario de postulación en línea.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50498000019",
+  "telefono": "50422803500",
+  "correo": "",
+  "whatsapps": [
+    "50498000019"
+  ],
+  "telefonos": [
+    "50422803500"
+  ],
+  "correos": [],
+  "url_aplicar": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Eg0dkY0rQkCzAHNh3QQX9toIUqr0_qlIkdMGmHZXjB1URjFST0s1MU1DWkdWMEc3UE1OTlVVN1BZTS4u&route=shorturl"
+},
+    
+    {
   "id": "ohn-20261205-018",
   "titulo": "Promotor(a) de Ventas de Consumo Masivo",
   "empresa": "ANPHAR",
