@@ -1,7 +1,52 @@
 {
-  "actualizado": "2026-11-17",
+  "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261205-004",
+  "titulo": "Asistente de Educación (AED)",
+  "empresa": "Liceo Franco Hondureño",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar la supervisión, orientación y seguimiento de los estudiantes, velando por el cumplimiento del reglamento interno y las normas de seguridad del centro educativo. Entre sus funciones están controlar ausencias y retrasos, informar a las familias, acompañar a estudiantes dentro y fuera del horario de clases, apoyar actividades educativas y de orientación, actualizar información en plataformas institucionales y colaborar con el equipo pedagógico. Contrato local por 6 meses; salario mensual según índice y escala.",
+  "requisitos": [
+    "Licenciatura en Educación, Lenguas Extranjeras con énfasis en Francés, u otra carrera afín.",
+    "Formación como Asistente de Educación.",
+    "Formación en orientación y consejería.",
+    "Dominio de francés nivel B2; se valoran otros idiomas.",
+    "Capacitación en plataformas educativas, especialmente Pronote; cursos de redacción y ortografía, y atención al cliente.",
+    "Conocimiento general de la cultura francesa y de los organismos e instituciones relacionados con el Liceo Franco Hondureño.",
+    "Manejo de plataformas digitales del sistema francés, como Pronote, EDT, Agora, ADN y AEFE.",
+    "Dominio de internet y ofimática.",
+    "Habilidades de organización, planificación, comunicación, análisis, redacción, gestión del tiempo y trabajo en equipo.",
+    "Responsabilidad, puntualidad, trato respetuoso y cordial, y capacidad para trabajar de forma lógica y sistemática."
+  ],
+  "beneficios": [
+    "Beneficios establecidos por la ley hondureña."
+  ],
+  "como_aplicar": "Envía tu candidatura por correo electrónico o utiliza el formulario del sitio oficial. Adjunta tu hoja de vida, carta de presentación, copias de tus diplomas y DNI.",
+  "fecha_publicacion": "2026-12-05",
+  "fecha_vencimiento": "2026-12-13",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "50422630236",
+  "correo": "empleos@liceofranco.org",
+  "whatsapps": [],
+  "telefonos": [
+    "50422630236"
+  ],
+  "correos": [
+    "empleos@liceofranco.org"
+  ],
+  "url_aplicar": "https://es.somoslfh.com/contrats-locaux"
+},
+    
+    {
   "id": "ohn-20261204-185118-129",
   "titulo": "Técnico cortador y armador de vidrio para mobiliario",
   "empresa": "ARG Arquitectura de Honduras",
