@@ -1098,6 +1098,25 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Feria de empleo Movesa – Vendedor mayorista en Choluteca",
+  "organizador": "Movesa",
+  "categoria": "Ferias de empleo",
+  "ciudad": "Choluteca",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-09",
+  "fecha_fin": "2026-12-09",
+  "hora": "9:00 a. m. a 12:00 m.",
+  "lugar": "Tienda Movesa Choluteca, barrio El Centro, calle Vicente Williams, contiguo a Gasolinera Puma.",
+  "descripcion": "Feria de empleo para la plaza de vendedor de repuestos mayorista en Choluteca.\n\nRequisitos publicados: experiencia en ventas de campo, vocación de servicio al cliente, orientación al logro de metas, proactividad, transporte propio, disponibilidad para viajar y sexo masculino.\n\nBeneficios: contrato permanente, seguro médico y de vida, convenios con bancos y cooperativas, comisiones por ventas y beneficios de ley.",
+  "informacion_participacion": "Presentarse con su hoja de vida actualizada. También puede enviarla al correo empleos@grupomovesa.com o vía WhatsApp al 3292-9542. Colocar en el asunto: Vendedor Mayorista Choluteca.",
+  "imagen": "https://scontent.ftgu3-3.fna.fbcdn.net/v/t39.30808-6/933119575_1168573902603799_3806480013155473118_n.jpg?stp=dst-jpg_tt6&cstp=mx1500x1650&ctp=s1500x1650&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHHw4NnOM56uNS6vc7W__330vt7yiv0IaLS-3vKK_Qhosnb2iaNHAkGMfxZKb6IClHkQor1goucGm49XSLl5TBC&_nc_ohc=oAUQl1bkiroQ7kNvwG3_gKb&_nc_oc=Adr7a9ycnWjcz0SPd03p-5nPLJSnn_d_z6MJQhlXMi3x0VXNiLiPPBry152nZGDuKGWKt_GogAcPWb1Dz_DLTssx&_nc_zt=23&_nc_ht=scontent.ftgu3-3.fna&_nc_gid=5I-Wsl7mn7LV3zjC2ePJMg&_nc_ss=7b3a8&oh=00_AQVYrJHHnZ3EnzWXznjMIqySTqJhRpE0iolnFzTao7Dkfg&oe=6B1A4B25",
+  "enlace": "",
+  "whatsapp": "50432929542",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
