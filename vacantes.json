@@ -180,14 +180,14 @@
   "destacada": false,
   "destacada_hasta": "",
   "activa": true,
-  "whatsapp": "50498000019",
-  "telefono": "50422803500",
+  "whatsapp": "",
+  "telefono": "",
   "correo": "",
   "whatsapps": [
-    "50498000019"
+    ""
   ],
   "telefonos": [
-    "50422803500"
+    ""
   ],
   "correos": [],
   "url_aplicar": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Eg0dkY0rQkCzAHNh3QQX9toIUqr0_qlIkdMGmHZXjB1URjFST0s1MU1DWkdWMEc3UE1OTlVVN1BZTS4u&route=shorturl"
