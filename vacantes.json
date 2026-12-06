@@ -2,6 +2,43 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261206-001",
+  "titulo": "Especialista de Soporte Técnico",
+  "empresa": "Loto Honduras",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Asegurar el funcionamiento de terminales y equipos en puntos de venta mediante soporte técnico, mantenimiento preventivo y correctivo, instalación, reparación y atención de incidencias.",
+  "requisitos": [
+    "Secundaria completa con formación técnica en Computación, Electrónica, Electricidad o carreras afines.",
+    "Mínimo 1 año de experiencia en soporte técnico, mantenimiento o reparación de equipos.",
+    "Conocimientos de mantenimiento y reparación de equipos, redes LAN y WAN, sistemas operativos, electricidad y electrónica básica, y Microsoft Office básico.",
+    "Licencia de conducir vigente y manejo de vehículo mecánico.",
+    "Disponibilidad para viajar, trabajar en horarios rotativos, fines de semana y feriados.",
+    "Organización, orientación al servicio, capacidad para resolver problemas, adaptabilidad y habilidad para trabajar bajo presión."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_vencimiento": "2026-12-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@loto.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@loto.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261205-023",
   "titulo": "Contralor(a)",
   "empresa": "Cascadas Mall",
