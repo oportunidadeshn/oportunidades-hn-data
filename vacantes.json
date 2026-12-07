@@ -1,7 +1,192 @@
 {
   "actualizado": "2026-12-05",
   "vacantes": [
-  {
+{
+  "id": "ohn-20261207-015",
+  "titulo": "Asesor de Ventas",
+  "empresa": "Nutrispot",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Atender y asesorar a clientes interesados en productos de suplementación deportiva. Se requiere interés por el fitness y la nutrición.",
+  "requisitos": [
+    "Bachillerato completo o ser pasante universitario.",
+    "Manejo básico de computadora.",
+    "Excelentes habilidades de comunicación y atención.",
+    "Interés por el fitness y la nutrición.",
+    "Disponibilidad para trabajar fines de semana.",
+    "Residir en el casco urbano de San Pedro Sula."
+  ],
+  "beneficios": [
+    "Beneficios de ley.",
+    "Capacitación y desarrollo profesional constante.",
+    "Estabilidad laboral en una empresa en crecimiento.",
+    "Ambiente de trabajo colaborativo.",
+    "Descuentos para empleados y análisis InBody gratis.",
+    "Formar parte de una marca líder en nutrición deportiva."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo. Indica como asunto: Asesor de Ventas SPS.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@nutrispothn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@nutrispothn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-016",
+  "titulo": "Community Manager con dominio de Diseño y Edición Audiovisual",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Desarrollar y gestionar el contenido digital de dos marcas, desde la planificación hasta la creación y edición de piezas gráficas y audiovisuales. Ya se cuenta con manuales de ambas marcas, que pueden mejorarse.",
+  "requisitos": [
+    "Conocimientos de branding, diseño y gestión de redes sociales.",
+    "Experiencia y portafolio de trabajos."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV y portafolio mediante el botón de correo o aplica en el anuncio de empleo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@dysersahn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@dysersahn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-017",
+  "titulo": "Promotor de Mercadeo",
+  "empresa": "Útiles de Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Promover productos y apoyar las actividades de mercadeo. El puesto requiere capacidad negociadora y analítica, habilidades de venta y orientación a metas. Incluye disponibilidad para viajar a nivel nacional.",
+  "requisitos": [
+    "Ser pasante o egresado universitario; no indispensable.",
+    "Mínimo un año de experiencia como promotor de mercadeo.",
+    "Capacidad negociadora y analítica.",
+    "Demostrar capacidades de venta.",
+    "Dominio de programas bajo ambiente Windows.",
+    "Capacidad para lograr resultados con base en metas.",
+    "Excelentes habilidades de comunicación.",
+    "Residir en San Pedro Sula.",
+    "Disponibilidad para viajar a nivel nacional.",
+    "Poseer vehículo."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@utilesdehonduras.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@utilesdehonduras.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-018",
+  "titulo": "Auditor Interno - Operativo",
+  "empresa": "Diprova",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Verificar y controlar inventarios en distintas áreas operativas; evaluar el cumplimiento de procedimientos y controles internos; realizar inventarios selectivos; apoyar la recepción y verificación de contenedores en bodega; e identificar oportunidades de mejora y reportar hallazgos de procesos operativos.",
+  "requisitos": [
+    "Licenciatura en Contaduría Pública, Administración de Empresas, Ingeniería Industrial o carreras afines.",
+    "Experiencia indispensable en empresas de consumo masivo, preferiblemente en supermercados.",
+    "Manejo avanzado de Microsoft Excel.",
+    "Disponibilidad para trabajar en horarios rotativos."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida actualizada mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@kdiprova.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@kdiprova.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-019",
+  "titulo": "Motorista",
+  "empresa": "Empresa confidencial",
+  "ciudad": "San Juan Pueblo",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza de motorista con contratación inmediata.",
+  "requisitos": [
+    "Educación primaria completa.",
+    "Licencia pesada vigente.",
+    "Ser responsable y amable, y tener capacidad para trabajar en equipo.",
+    "Conocimiento de la zona y alrededores.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo e indica el nombre de la plaza en el asunto.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "plazasvacantes504@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "plazasvacantes504@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261207-002",
   "titulo": "Torrero",
   "empresa": "NetGO Group",
