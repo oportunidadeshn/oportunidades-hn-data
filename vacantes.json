@@ -89,13 +89,13 @@
   "fecha_vencimiento": "2026-12-17",
   "destacada": false,
   "destacada_hasta": "",
-  "activa": false,
+  "activa": true,
   "whatsapp": "",
   "telefono": "",
-  "correo": "",
+  "correo": "reclutamientohn@netgogroup.com",
   "whatsapps": [],
   "telefonos": [],
-  "correos": [],
+  "correos": ["reclutamientohn@netgogroup.com"],
   "url_aplicar": ""
 },
 {
