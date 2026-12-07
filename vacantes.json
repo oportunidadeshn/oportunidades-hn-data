@@ -2,6 +2,124 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261206-002",
+  "titulo": "Asesor de Ventas",
+  "empresa": "La Occidental",
+  "ciudad": "Santa Rita, Copán",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "La Occidental busca un(a) asesor(a) de ventas para Santa Rita, Copán.",
+  "requisitos": [
+    "Tener más de 21 años.",
+    "La convocatoria está dirigida a hombres y mujeres.",
+    "Secundaria completa.",
+    "Experiencia en ventas.",
+    "Buena presentación y facilidad de expresión.",
+    "Disponibilidad de horario.",
+    "Residir en el sector."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV.",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_vencimiento": "2026-12-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431737320",
+  "telefono": "",
+  "correo": "asisterrrhh@laoccidentalhn.com",
+  "whatsapps": [
+    "50431737320"
+  ],
+  "telefonos": [],
+  "correos": [
+    "asisterrrhh@laoccidentalhn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261206-003",
+  "titulo": "Gestor de Cobranza",
+  "empresa": "Banco Azteca",
+  "ciudad": "San Pedro Sula, Choloma, Puerto Cortés",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar la gestión de cobranza y la atención a clientes en las zonas indicadas.",
+  "requisitos": [
+    "Experiencia en cobros o atención al cliente.",
+    "Título de secundaria.",
+    "Manejo de motocicleta.",
+    "Licencia de motocicleta vigente."
+  ],
+  "beneficios": [
+    "Salario competitivo más comisiones.",
+    "Seguro de vida.",
+    "Plan de descuentos.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Envía tu CV.",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_vencimiento": "2026-12-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50498642047",
+  "telefono": "",
+  "correo": "jeffry.carias@elektra.com.mx",
+  "whatsapps": [
+    "50498642047"
+  ],
+  "telefonos": [],
+  "correos": [
+    "jeffry.carias@elektra.com.mx"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261206-004",
+  "titulo": "Analista de Pagos - Logística Externa",
+  "empresa": "INVEMA",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Analizar costos y controlar pagos de operaciones logísticas para contribuir a la eficiencia, exactitud y detección de oportunidades de ahorro. Las funciones incluyen consolidar pagos de navieras, demoras, transporte, predios y proveedores, analizar costos logísticos y proponer iniciativas de ahorro y mejora.",
+  "requisitos": [
+    "Formación universitaria en Ingeniería Industrial, Administración de Empresas, Finanzas, Contaduría Pública o carrera afín.",
+    "Mínimo 2 años de experiencia en análisis de costos y control de gastos.",
+    "Manejo de SAP para presupuestos y control de gastos.",
+    "Inglés intermedio para comunicarse con proveedores."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida.",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_vencimiento": "2026-12-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494352656",
+  "telefono": "",
+  "correo": "rrhh@invemacorp.com",
+  "whatsapps": [
+    "50494352656"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhh@invemacorp.com",
+    "reclutamiento@invemacorp.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261206-001",
   "titulo": "Especialista de Soporte Técnico",
   "empresa": "Loto Honduras",
