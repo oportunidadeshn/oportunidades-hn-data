@@ -2,6 +2,202 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261207-020",
+  "titulo": "Motorista",
+  "empresa": "Inmecro Plus",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de motorista.",
+  "requisitos": [
+    "Licencia pesada.",
+    "Experiencia en manejo de camiones.",
+    "Ser responsable y puntual.",
+    "Tener los documentos en regla.",
+    "Buena presentación."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "elarios@inmecro.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "elarios@inmecro.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-021",
+  "titulo": "Laboratorista",
+  "empresa": "Calidra",
+  "ciudad": "Potrerillos",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar análisis y ensayos de laboratorio a materias primas, productos en proceso y productos terminados, verificando el cumplimiento de las especificaciones de calidad y los procedimientos establecidos por la empresa.",
+  "requisitos": [
+    "Título universitario en Ingeniería Química o Licenciatura en Química.",
+    "Conocimientos en análisis y ensayos de laboratorio.",
+    "Manejo de equipos e instrumentos de laboratorio.",
+    "Conocimiento de normas de seguridad industrial.",
+    "Habilidad para analizar e interpretar resultados.",
+    "Atención al detalle y capacidad para resolver problemas.",
+    "Disponibilidad para trabajar en turnos rotativos.",
+    "Manejo básico de herramientas informáticas."
+  ],
+  "beneficios": [
+    "Seguro de gastos médicos privado.",
+    "Prestaciones de ley.",
+    "Capacitación y certificación constante."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 3174-8663",
+  "telefono": "",
+  "correo": "jvelasquez@calidra.com.hn",
+  "whatsapps": [
+    "+504 3174-8663"
+  ],
+  "telefonos": [],
+  "correos": [
+    "jvelasquez@calidra.com.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-022",
+  "titulo": "Asistente de Auditoría Interna",
+  "empresa": "Útiles de Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de asistencia en auditoría interna.",
+  "requisitos": [
+    "Licenciatura en Contaduría Pública y Finanzas.",
+    "Mínimo dos años de experiencia como auditor interno o externo en empresa privada.",
+    "Sexo masculino.",
+    "Capacidad para trabajar bajo presión y en equipo.",
+    "Criterio en controles administrativos y operativos.",
+    "Habilidad para redactar informes.",
+    "Conocimientos de paquetes bajo ambiente Windows.",
+    "Conocimientos del sistema SAP; no indispensable.",
+    "Disponibilidad de horarios.",
+    "Disponibilidad para viajar a Tegucigalpa y otras ciudades del país."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@utilesdehonduras.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@utilesdehonduras.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-023",
+  "titulo": "Vendedor Foráneo",
+  "empresa": "Ferrecomsa",
+  "ciudad": "Danlí",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de ventas foráneas en el rubro ferretero.",
+  "requisitos": [
+    "Experiencia en el rubro ferretero, preferiblemente en ventas.",
+    "Servicio al cliente.",
+    "Manejo de Microsoft Office.",
+    "Poseer transporte propio.",
+    "Disponibilidad de horario.",
+    "Conocer la zona."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9445-0435",
+  "telefono": "",
+  "correo": "jpastor@ferrecomsahn.com",
+  "whatsapps": [
+    "+504 9445-0435"
+  ],
+  "telefonos": [],
+  "correos": [
+    "jpastor@ferrecomsahn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261207-024",
+  "titulo": "Ingeniero de Proyectos de Subestaciones y Transmisión",
+  "empresa": "ICCE",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto relacionado con proyectos de subestaciones y líneas de transmisión, incluida la ejecución de obras eléctricas.",
+  "requisitos": [
+    "Ingeniería Electricista Industrial.",
+    "Cuatro a cinco años de experiencia en subestaciones de media tensión; deseable experiencia en alta tensión.",
+    "Experiencia en elaboración de presupuestos de obra eléctrica.",
+    "Conocimientos de líneas de transmisión aéreas o subterráneas.",
+    "Experiencia en ejecución de obras.",
+    "Residir en San Pedro Sula."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9417-7160",
+  "telefono": "",
+  "correo": "reclutamiento@icceconsul.com",
+  "whatsapps": [
+    "+504 9417-7160"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@icceconsul.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261207-015",
   "titulo": "Asesor de Ventas",
   "empresa": "Nutrispot",
