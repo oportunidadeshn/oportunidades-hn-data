@@ -28,7 +28,7 @@
     "Prestaciones de ley y beneficios adicionales.",
     "Estabilidad y crecimiento en una institución sólida."
   ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nUsa el botón para aplicar en línea.\nEnvíe su CV a con el asunto \"Gerente de Agencia – [ciudad de interés]",
+  "como_aplicar": "Envía tu CV mediante el botón de correo y cambia el asunto a «Gerente de Agencia – [ciudad de interés]».",
   "fecha_publicacion": "2026-12-08",
   "fecha_vencimiento": "2026-12-15",
   "destacada": false,
@@ -42,7 +42,7 @@
   "correos": [
     "seleccion.procesoshn@gmail.com"
   ],
-  "url_aplicar": "N/A"
+  "url_aplicar": ""
 },
     
     {
@@ -321,14 +321,14 @@
 },
 {
   "id": "ohn-20261208-021",
-  "titulo": "Asistente Administrativo y de Adquisiciones",
+  "titulo": "Administrative and Procurement Assistant",
   "empresa": "Rare",
   "ciudad": "Tocoa, Trujillo",
   "categoria": "Logística, Compras y Cadena de Suministro",
   "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
+  "tipo_empleo": "Temporal",
   "sin_experiencia": false,
-  "pasantia": false,
+  "pasantia": true,
   "descripcion": "Brindar apoyo en procesos de compras y contrataciones, gestión de proveedores, coordinación logística y seguimiento administrativo de proyectos de infraestructura.",
   "requisitos": [
     "Experiencia en administración, adquisiciones, logística o áreas afines.",
