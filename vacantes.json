@@ -2,6 +2,48 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261207-173438-132",
+  "titulo": "Ingeniero de Ventas Jr",
+  "empresa": "Strong Internacional Honduras",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "",
+  "requisitos": [
+    "Graduado de Ingeniería Mecánica o afín.",
+    "Manejo de Microsoft Office y AutoCAD.",
+    "Sexo indistinto.",
+    "Dominio del idioma inglés, nivel intermedio-avanzado (mínimo 60%).",
+    "Buena presentación personal.",
+    "Habilidad para trabajar en equipo.",
+    "Facilidad de comunicación oral y escrita.",
+    "Capacidad de análisis, organización y resolución de problemas.",
+    "Deseable experiencia o conocimientos técnicos en sistemas de aire acondicionado, ventilación, bombas, sistemas de agua caliente y áreas afines."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-07",
+  "fecha_vencimiento": "2027-01-06",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494696448",
+  "telefono": "",
+  "correo": "strongsupply@stronglatam.com",
+  "whatsapps": [
+    "50494696448"
+  ],
+  "telefonos": [],
+  "correos": [
+    "strongsupply@stronglatam.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261207-025",
   "titulo": "Vendedor Mayorista",
   "empresa": "Empresa confidencial",
