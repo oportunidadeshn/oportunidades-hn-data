@@ -2,6 +2,49 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-155",
+  "titulo": "Supervisor/Promotor de Construcciones",
+  "empresa": "Hábitat para la Humanidad Honduras",
+  "ciudad": "Siguatepeque",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Supervisar y promover proyectos de construcción habitacional que contribuyan a mejorar las condiciones de vivienda de las familias hondureñas.",
+  "requisitos": [
+    "Título universitario en Ingeniería Civil.",
+    "Dos años de experiencia en supervisión de proyectos.",
+    "Experiencia en elaboración de presupuestos para proyectos habitacionales.",
+    "Habilidad para promover productos y servicios.",
+    "Manejo de programas de diseño como AutoCAD y Revit, entre otros.",
+    "Dominio de herramientas de Microsoft Office.",
+    "Identificación con la labor social y los principios cristianos.",
+    "Residir en Siguatepeque.",
+    "Flexibilidad de horario y disponibilidad para movilizarse."
+  ],
+  "beneficios": [
+    "Beneficios de ley.",
+    "Seguro médico y de vida.",
+    "Salario competitivo.",
+    "Buen ambiente de trabajo."
+  ],
+  "como_aplicar": "Presenta tu postulación mediante el enlace indicado e incluye el nombre de la plaza a la que aplicas.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://ee.kobotoolbox.org/x/BQR1lcpp"
+},
+    
+    {
   "id": "ohn-20261209-154",
   "titulo": "Supervisor de Ventas",
   "empresa": "ANPHAR",
