@@ -2,6 +2,118 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-150",
+  "titulo": "Promotor Técnico Comercial",
+  "empresa": "Agroimport",
+  "ciudad": "La Ceiba",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar la generación de demanda, brindar asesoría técnica a establecimientos ganaderos y agro veterinarios, impartir capacitaciones y ofrecer soporte técnico-comercial a clientes y distribuidores.",
+  "requisitos": [
+    "Médico veterinario, preferentemente, o profesional del área agropecuaria.",
+    "Experiencia en salud animal y/o en el área comercial.",
+    "Buenas habilidades de comunicación y perfil técnico-comercial.",
+    "Disponibilidad para viajar.",
+    "Vehículo propio y licencia de conducir vigente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "agroimport@agroimporthn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "agroimport@agroimporthn.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261209-151",
+  "titulo": "Auxiliar Administrativo",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de Auxiliar Administrativo en Tegucigalpa.",
+  "requisitos": [
+    "Sexo indistinto.",
+    "Secundaria completa.",
+    "Manejo de MS Office.",
+    "Proactividad.",
+    "Habilidad para trabajar en equipo.",
+    "Disponibilidad inmediata.",
+    "Experiencia comprobada."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Aplica si cumples con los requisitos.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamientos.hnd@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamientos.hnd@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261209-152",
+  "titulo": "Topógrafo",
+  "empresa": "LAR Three Solar Three, S.A. de C.V.",
+  "ciudad": "Tapatoca, Choluteca",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza de Topógrafo para trabajo en obras.",
+  "requisitos": [
+    "Experiencia mínima de 2 años.",
+    "Título técnico profesional en topografía.",
+    "Lectura de planos.",
+    "Disponibilidad para trabajar en obras.",
+    "Disponibilidad de tiempo.",
+    "Manejo de Civil 3D y AutoCAD.",
+    "Responsabilidad y puntualidad."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50488207882",
+  "telefono": "",
+  "correo": "reclutamiento@remesapa.com",
+  "whatsapps": [
+    "50488207882"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@remesapa.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-145",
   "titulo": "Jefe del Departamento de Auditoría Interna",
   "empresa": "Servicio de Administración de Rentas (SAR)",
