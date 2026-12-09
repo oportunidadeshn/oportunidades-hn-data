@@ -2,6 +2,82 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-161",
+  "titulo": "Community Manager",
+  "empresa": "Credidemo",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar redes sociales y crear contenido digital y audiovisual.",
+  "requisitos": [
+    "Experiencia en gestión de redes sociales.",
+    "Creatividad y capacidad para generar contenido digital.",
+    "Experiencia en grabación y producción audiovisual.",
+    "Dominio de programas de edición de video.",
+    "Facilidad para expresarse frente a cámaras.",
+    "Capacidad para trabajar bajo objetivos.",
+    "Perfil creativo, proactivo y dinámico, con iniciativa y orientación a resultados.",
+    "Enviar portafolio de trabajo junto con el CV."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV y portafolio de trabajo mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@credidemo.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@credidemo.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261209-162",
+  "titulo": "Coordinador(a) de Mercadeo",
+  "empresa": "Credidemo",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Coordinar actividades de mercadeo con especialidad en pauta digital.",
+  "requisitos": [
+    "Experiencia en pauta digital.",
+    "Experiencia en medios ATL, BTL y digitales.",
+    "Conocimiento en ventas.",
+    "Manejo de CRM.",
+    "Disponibilidad para viajar.",
+    "Formación en Mercadeo, Publicidad o carreras afines.",
+    "Perfil estratégico y organizado, con criterio comercial y orientación a resultados."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@credidemo.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@credidemo.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-160",
   "titulo": "Director Comercial",
   "empresa": "Grupo Invosa",
