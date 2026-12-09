@@ -2,6 +2,43 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-165",
+  "titulo": "Despachador Suplente",
+  "empresa": "Grupo Bimbo",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Coordinar y supervisar los despachos de la agencia, asegurando el control de inventarios, devoluciones y medios de manejo.",
+  "requisitos": [
+    "Profesional graduado de Ingeniería Industrial, Administración de Empresas o carreras afines.",
+    "Experiencia en administración de inventario.",
+    "Mínimo un año de experiencia en puestos similares.",
+    "Manejo de Microsoft Office.",
+    "Disponibilidad de horario.",
+    "Disponibilidad para viajar dentro del país, con estadías temporales en otras ciudades."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo e indica en el asunto: Despachador Suplente.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "jennifer.reconco@grupobimbo.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "jennifer.reconco@grupobimbo.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-163",
   "titulo": "Ingeniero Residente de Proyectos",
   "empresa": "Inversiones Aliadas",
