@@ -2,6 +2,47 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-159",
+  "titulo": "Subgerente de Mercadeo",
+  "empresa": "Motomundo",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar la ejecución del plan integral de mercadeo en los puntos de venta a nivel nacional, coordinando activaciones, materiales de visibilidad, proveedores y presupuesto para fortalecer el posicionamiento de las marcas y apoyar los objetivos de venta.",
+  "requisitos": [
+    "Licenciatura o Ingeniería en Mercadeo, Administración, Ingeniería Industrial, área Comercial, Diseño Industrial o carreras afines.",
+    "Cinco años o más de experiencia en mercadeo, preferiblemente en retail, consumo masivo o el sector automotriz.",
+    "Tres años o más liderando equipos regionales o multizona.",
+    "Experiencia en estrategias de marca, Trade Marketing y Visual Merchandising.",
+    "Experiencia gestionando activaciones, materiales de visibilidad, proveedores y presupuestos.",
+    "Experiencia en control de calidad y gestión de proyectos multizona.",
+    "Conocimiento de estándares de marca, análisis de indicadores y elaboración de reportes de resultados.",
+    "Licencia de conducir vigente.",
+    "Disponibilidad para viajar a nivel nacional.",
+    "Liderazgo estratégico, orientación a resultados, visión comercial, planificación, ejecución, negociación e influencia."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "mariela.claudino@grupolp.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "mariela.claudino@grupolp.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-158",
   "titulo": "Capacitador de Ventas",
   "empresa": "Grupo Unicomer",
