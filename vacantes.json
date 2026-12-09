@@ -2,6 +2,42 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-157",
+  "titulo": "Supervisor(a) de Negocios PYME",
+  "empresa": "Banco Popular",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Banco Popular busca Supervisor(a) de Negocios PYME para su equipo en Tegucigalpa.",
+  "requisitos": [
+    "Licenciatura en Administración, Finanzas, Economía, Contaduría o carrera afín.",
+    "Cinco años o más de experiencia en crédito PYME o pequeña empresa, con análisis y colocación directa.",
+    "Experiencia liderando equipos comerciales, por ejemplo, como jefe de agencia, supervisor u oficial senior.",
+    "Dominio del análisis financiero: capacidad de pago, liquidez, endeudamiento y rotación de inventarios.",
+    "Disponibilidad para visitar agencias y clientes de la zona."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "kegomez@bancopopular.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "kegomez@bancopopular.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-156",
   "titulo": "Key Account Executive Richmond Pro",
   "empresa": "Santillana",
