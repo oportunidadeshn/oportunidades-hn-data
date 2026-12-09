@@ -2,6 +2,36 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-160",
+  "titulo": "Director Comercial",
+  "empresa": "Grupo Invosa",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir el departamento de Ventas y Mercadeo, liderar al equipo comercial, abrir y cerrar ventas con pymes y clientes corporativos, negociar campañas de radio y medios digitales con agencias de publicidad, gestionar el presupuesto comercial y cumplir las metas de ventas.",
+  "requisitos": [],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "ncanales@grupoinvosa.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "ncanales@grupoinvosa.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-159",
   "titulo": "Subgerente de Mercadeo",
   "empresa": "Motomundo",
