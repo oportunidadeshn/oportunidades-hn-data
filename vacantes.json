@@ -2,6 +2,50 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-154",
+  "titulo": "Supervisor de Ventas",
+  "empresa": "ANPHAR",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar el equipo comercial a nivel nacional, impulsar el crecimiento de ventas y fortalecer la presencia de la empresa en el mercado.",
+  "requisitos": [
+    "Licenciatura en Administración de Empresas o carreras afines.",
+    "Más de 5 años de experiencia en ventas mayoristas y comercialización de productos de consumo masivo.",
+    "Experiencia en supervisión y liderazgo de equipos comerciales.",
+    "Conocimiento del mercado y cobertura a nivel nacional.",
+    "Manejo de indicadores de ventas y estrategias comerciales.",
+    "Residencia en San Pedro Sula (obligatorio).",
+    "Disponibilidad para viajar a nivel nacional.",
+    "Vehículo propio en buen estado.",
+    "Liderazgo, visión comercial y orientación a resultados."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Beneficios de ley.",
+    "Ambiente de trabajo profesional y colaborativo."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@anphar-corp.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@anphar-corp.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-153",
   "titulo": "Analista de Crédito de Banca de Personas",
   "empresa": "Banco Ficensa",
