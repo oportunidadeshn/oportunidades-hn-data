@@ -2,6 +2,43 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-158",
+  "titulo": "Capacitador de Ventas",
+  "empresa": "Grupo Unicomer",
+  "ciudad": "Tegucigalpa, San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Impartir capacitaciones en el punto de venta y acompañar a los equipos comerciales para fortalecer sus habilidades y apoyar el cumplimiento de objetivos.",
+  "requisitos": [
+    "Experiencia capacitando equipos de ventas.",
+    "Dominio de técnicas de negociación, persuasión y cierre de ventas.",
+    "Habilidades de comunicación y liderazgo.",
+    "Capacidad para motivar y desarrollar equipos comerciales.",
+    "Orientación al cumplimiento de metas y resultados.",
+    "Habilidad para impartir capacitaciones prácticas en el punto de venta."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "german_milla@unicomerc.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "german_milla@unicomerc.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-157",
   "titulo": "Supervisor(a) de Negocios PYME",
   "empresa": "Banco Popular",
