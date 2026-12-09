@@ -2,6 +2,90 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-163",
+  "titulo": "Ingeniero Residente de Proyectos",
+  "empresa": "Inversiones Aliadas",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar en sitio la ejecución integral de proyectos de construcción, asegurando el cumplimiento de planos, especificaciones técnicas, cronogramas, presupuestos y estándares de calidad. Contratación por honorarios profesionales.",
+  "requisitos": [
+    "Título universitario en Ingeniería Civil.",
+    "Estar colegiado en el Colegio de Ingenieros Civiles de Honduras.",
+    "Mínimo cinco años de experiencia comprobable en ejecución y supervisión de proyectos de construcción.",
+    "Experiencia, preferiblemente, en desarrollos industriales, comerciales o proyectos de gran escala.",
+    "Experiencia liderando equipos de trabajo en campo y coordinando contratistas y subcontratistas.",
+    "Experiencia en elaboración de cronogramas y presupuestos.",
+    "Residir en San Pedro Sula.",
+    "Conocimientos de estructuras metálicas y fundición de concreto.",
+    "Conocimientos de acabados arquitectónicos de alto nivel.",
+    "Conocimientos de sistemas mecánicos, eléctricos e hidráulicos (MEP).",
+    "Conocimiento de normativas y regulaciones locales de construcción.",
+    "Manejo de Microsoft Office 365, incluyendo Excel, Word y Project, o programas similares.",
+    "Manejo de software de gestión y control de proyectos de construcción, deseable."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo e indica en el asunto: Ing. Residente de Proyectos.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@aliadas.net",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@aliadas.net"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261209-164",
+  "titulo": "Ingeniero Civil de Control de Proyectos",
+  "empresa": "Inversiones Aliadas",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Controlar el desempeño integral de proyectos de construcción inmobiliaria, monitoreando avances, costos, calidad, recursos, riesgos y contratos para identificar desviaciones y generar información útil para la toma de decisiones.",
+  "requisitos": [
+    "Título de Ingeniería Civil.",
+    "De tres a cinco años de experiencia en planificación y control de proyectos de construcción.",
+    "Experiencia en control de costos, presupuestos y cronogramas de obra.",
+    "Experiencia en licitaciones, compras y control de contratistas.",
+    "Dominio avanzado de Excel y herramientas de planificación como MS Project o Primavera P6.",
+    "Residir en San Pedro Sula."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Beneficios de ley.",
+    "Beneficios adicionales a los de ley."
+  ],
+  "como_aplicar": "Envía tu CV actualizado mediante el botón de correo e indica en el asunto: Ingeniero de Control de Proyectos.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@aliadas.net",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@aliadas.net"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-161",
   "titulo": "Community Manager",
   "empresa": "Credidemo",
