@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-144",
+  "titulo": "Oficial de Ventas",
+  "empresa": "Constructora La Era",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante para Oficial de Ventas en Tegucigalpa.",
+  "requisitos": [
+    "Licenciatura en Mercadotecnia o carreras administrativas.",
+    "Experiencia mínima de 2 años en ventas, atención al cliente y logística.",
+    "Conocimiento de SAP Business.",
+    "Conocimiento de la norma ISO 9001 (deseable).",
+    "Manejo del paquete de Office."
+  ],
+  "beneficios": [
+    "Contrato permanente con todos los beneficios de ley.",
+    "Seguro médico privado.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-19",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@concremix.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@concremix.hn"
+  ],
+  "url_aplicar": ""
+},
+    {
   "id": "ohn-20261209-142",
   "titulo": "Contador de Costos",
   "empresa": "Pinturas Americanas",
