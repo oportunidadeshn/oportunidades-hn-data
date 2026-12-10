@@ -2,6 +2,46 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-004",
+  "titulo": "Especialista en Tecnologías de la Información (TI) Nacional",
+  "empresa": "CDE MIPYME Región Lempa",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto para la Oficina Nacional en Tegucigalpa, con alcance nacional y disponibilidad para viajar a los CDE regionales. Incluye desarrollo de sistemas, plataformas web y bases de datos, así como capacitación a personas sin formación técnica.",
+  "requisitos": [
+    "Título universitario en Ingeniería en Sistemas.",
+    "Mínimo 3 años de experiencia en desarrollo de sistemas, plataformas web y bases de datos.",
+    "Alta habilidad de comunicación para capacitar a personas sin formación técnica.",
+    "Disponibilidad para viajar a los CDE regionales.",
+    "Conocimientos de PHP, Python, JavaScript y SQL.",
+    "Conocimientos de frameworks web, APIs e integración.",
+    "Conocimientos de Git, servidores y nube.",
+    "Conocimientos de seguridad, respaldos y Power BI."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía en un solo PDF tu carta de interés, hoja de vida con 3 referencias, títulos, constancias de trabajo y DNI. Envía tu postulación por correo e incluye a ambos contactos.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-18",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "noe.paz@cdehn.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "noe.paz@cdehn.org",
+    "dulce.d.vicente@cdehn.org"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-001",
   "titulo": "Agente de Call Center",
   "empresa": "Pollos El Hondureño",
