@@ -4,7 +4,7 @@
     {
   "titulo": "Cursos Académicos en Artes Plásticas CAAP Nocturnos 2027",
   "organizador": "Escuela Nacional de Bellas Artes",
-  "categoria": "Becas/Capacitaciones",
+  "categoria": "Educación y Formación",
   "ciudad": "",
   "modalidad": "Presencial",
   "fecha_inicio": "",
@@ -22,7 +22,7 @@
     {
   "titulo": "Feria Honduras Produce en Tegucigalpa",
   "organizador": "SENPRENDE",
-  "categoria": "Emprendimiento/Negocios",
+  "categoria": "Emprendimiento y Negocios",
   "ciudad": "Tegucigalpa",
   "modalidad": "Presencial",
   "fecha_inicio": "2026-12-07",
@@ -40,7 +40,7 @@
     {
   "titulo": "Vive la Magia de tu Capital: agenda navideña de la AMDC",
   "organizador": "Alcaldía Municipal del Distrito Central (AMDC)",
-  "categoria": "Cultura/Arte",
+  "categoria": "Cultura y Arte",
   "ciudad": "Tegucigalpa, Comayagüela",
   "modalidad": "Presencial",
   "fecha_inicio": "2026-12-02",
@@ -58,7 +58,7 @@
     {
   "titulo": "Feria de Empleo CCICH – PACASA en Choloma",
   "organizador": "Cámara de Comercio e Industria de Choloma (CCICH) y PACASA",
-  "categoria": "Ferias de empleo",
+  "categoria": "Ferias de Empleo y Reclutamiento",
   "ciudad": "Choloma",
   "modalidad": "Presencial",
   "fecha_inicio": "2026-12-08",
@@ -76,7 +76,7 @@
     {
   "titulo": "Gran Jornada de Reclutamiento de PACASA en Villanueva",
   "organizador": "CDE MIPYME Región Valle de Sula, Municipalidad de Villanueva y PACASA",
-  "categoria": "Ferias de empleo",
+  "categoria": "Ferias de Empleo y Reclutamiento",
   "ciudad": "Villanueva",
   "modalidad": "Presencial",
   "fecha_inicio": "2026-12-10",
@@ -94,7 +94,7 @@
     {
   "titulo": "Feria de empleo Movesa – Vendedor mayorista en Choluteca",
   "organizador": "Movesa",
-  "categoria": "Ferias de empleo",
+  "categoria": "Ferias de Empleo y Reclutamiento",
   "ciudad": "Choluteca",
   "modalidad": "Presencial",
   "fecha_inicio": "2026-12-09",
@@ -112,7 +112,7 @@
     {
   "titulo": "Capacitación: Operario de servicios comerciales",
   "organizador": "Cámara de Comercio e Industrias de Atlántida (CCIA), en el marco del Proyecto Perspectivas",
-  "categoria": "Becas/Capacitaciones",
+  "categoria": "Educación y Formación",
   "ciudad": "La Ceiba",
   "modalidad": "Presencial",
   "fecha_inicio": "2027-01-18",
