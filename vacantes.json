@@ -2,6 +2,42 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261209-174558-139",
+  "titulo": "Director(a) Financiero(a)",
+  "empresa": "Penta Marketing Agency",
+  "ciudad": "A nivel nacional",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Remoto",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "1.Gestionar y supervisar la operación financiera y administrativa de la compañía.\n2.Dar seguimiento y controlar los procesos financieros.\n3.Supervisar la gestión financiera y administrativa de los diferentes países.\n4.Coordinar y dar seguimiento a los equipos de trabajo.\n5.Fortalecer la gestión financiera regional de la compañía.",
+  "requisitos": [
+    "1.Profesional o titulado en áreas financieras.",
+    "2.Experiencia liderando equipos.",
+    "3.Experiencia en seguimiento y control de procesos.",
+    "4.Conocimientos en gestión financiera y administrativa.",
+    "5.Experiencia manejando operaciones en diferentes países."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-09",
+  "fecha_vencimiento": "2026-12-23",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "hranalyst@pentapro.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "hranalyst@pentapro.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-004",
   "titulo": "Especialista en Tecnologías de la Información (TI) Nacional",
   "empresa": "CDE MIPYME Región Lempa",
