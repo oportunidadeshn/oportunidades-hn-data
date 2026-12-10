@@ -2,6 +2,116 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-010",
+  "titulo": "Cajero(a)",
+  "empresa": "Financiera Micrédito",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Financiera Micrédito busca un(a) Cajero(a) para su equipo en Tegucigalpa.",
+  "requisitos": [
+    "Graduado(a) de educación media con conocimientos básicos contables o financieros.",
+    "Deseable 1 año de experiencia en puestos similares.",
+    "Habilidades de comunicación y orientación a ventas.",
+    "Disponibilidad inmediata."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico o por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494467191",
+  "telefono": "",
+  "correo": "hn.reclutamiento.rrhh@micredito.hn",
+  "whatsapps": [
+    "50494467191"
+  ],
+  "telefonos": [],
+  "correos": [
+    "hn.reclutamiento.rrhh@micredito.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-011",
+  "titulo": "Oficial de Crédito",
+  "empresa": "Financiera Micrédito",
+  "ciudad": "Danlí",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Financiera Micrédito busca un(a) Oficial de Crédito para su equipo en Danlí.",
+  "requisitos": [
+    "Graduado(a) o pasante universitario(a) en Ciencias Económicas o áreas afines.",
+    "Deseable 1 año de experiencia en puestos similares.",
+    "Motocicleta indispensable.",
+    "Orientación al cumplimiento de metas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico o por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494467191",
+  "telefono": "",
+  "correo": "hn.reclutamiento.rrhh@micredito.hn",
+  "whatsapps": [
+    "50494467191"
+  ],
+  "telefonos": [],
+  "correos": [
+    "hn.reclutamiento.rrhh@micredito.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-012",
+  "titulo": "Oficial de Administración",
+  "empresa": "Financiera Micrédito",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Financiera Micrédito busca un(a) Oficial de Administración para su equipo en Tegucigalpa, con disponibilidad para viajar a nivel nacional según necesidad.",
+  "requisitos": [
+    "Bachillerato en Contaduría Pública y Finanzas, Bachillerato en Administración de Empresas o ser pasante universitario(a).",
+    "Mínimo 1 año de experiencia en puestos similares.",
+    "Conocimiento de procesos de compras, gestión de proveedores, servicio de recepción y administración de activos y bienes.",
+    "Organización, dinamismo, trabajo en equipo, capacidad para trabajar bajo presión, puntualidad y manejo básico del paquete de Office.",
+    "Licencia de conducir vigente y disponibilidad para viajar a nivel nacional según necesidad."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico o por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494467191",
+  "telefono": "",
+  "correo": "hn.reclutamiento.rrhh@micredito.hn",
+  "whatsapps": [
+    "50494467191"
+  ],
+  "telefonos": [],
+  "correos": [
+    "hn.reclutamiento.rrhh@micredito.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-008",
   "titulo": "Asesor de Ventas",
   "empresa": "Ferretería Santa Fe",
