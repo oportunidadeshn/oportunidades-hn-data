@@ -40,11 +40,11 @@
   "activa": true,
   "whatsapp": "",
   "telefono": "",
-  "correo": "gestorrecurshumanos@tiendasitzahn.com",
+  "correo": "gestorrecursoshumanos@tiendasitzahn.com",
   "whatsapps": [],
   "telefonos": [],
   "correos": [
-    "gestorrecurshumanos@tiendasitzahn.com"
+    "gestorrecursoshumanos@tiendasitzahn.com"
   ],
   "url_aplicar": ""
 },
@@ -58,9 +58,7 @@
   "tipo_empleo": "Tiempo completo",
   "sin_experiencia": false,
   "pasantia": false,
-  "descripcion": "Tiendas ITZA HN busca Asistente de Logística para su equipo en San Pedro Sula.",
-  "requisitos": [
-    "Ser pasante universitario(a) de Logística, Administración de Empresas o carrera afín.",
+  "descripcion": "Tiendas ITZA HN busca Asistente de Logística para su equipo en San Pedroasante universitario(a) de Logística, Administración de Empresas o carrera afín.",
     "Experiencia mínima de 1 año en logística o inventarios.",
     "Experiencia en control y seguimiento de inventarios.",
     "Capacidad para coordinar la recepción y el despacho de mercadería.",
@@ -84,11 +82,10 @@
   "activa": true,
   "whatsapp": "",
   "telefono": "",
-  "correo": "gestorrecurshumanos@tiendasitzahn.com",
+  "correo": "gestorrecursoshumanos@tiendasitzahn.com",
   "whatsapps": [],
   "telefonos": [],
-  "correos": [
-    "gestorrecurshumanos@tiendasitzahn.com"
+  "correos": ["gestorrecursoshumanos@tiendasitzahn.com"
   ],
   "url_aplicar": ""
 },
