@@ -2,6 +2,44 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-131930-140",
+  "titulo": "Ejecutivo(a) de Operaciones",
+  "empresa": "Uniplaza",
+  "ciudad": "Santa Rosa de Copán",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "",
+  "requisitos": [
+    "Graduado de Arquitectura, Ingeniería Civil/Industrial o carreras afines.",
+    "Experiencia de 6 meses a 1 año en construcción, mantenimiento de edificios, avalúos, gestión de procesos o similares.",
+    "Manejo de MS Office 365, Outlook, AutoCAD, SAP (Deseable).",
+    "Conocimientos en costos y presupuestos, lectura de planos y obras civiles.",
+    "Residir en Santa Rosa de Copán."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nFavor, indicar tu aspiración salarial en el asunto del correo",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2027-01-01",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494586915",
+  "telefono": "",
+  "correo": "kgonzales@grupomcc.com",
+  "whatsapps": [
+    "50494586915"
+  ],
+  "telefonos": [],
+  "correos": [
+    "kgonzales@grupomcc.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-010",
   "titulo": "Cajero(a)",
   "empresa": "Financiera Micrédito",
