@@ -2,6 +2,120 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-001",
+  "titulo": "Agente de Call Center",
+  "empresa": "Pollos El Hondureño",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pollos El Hondureño busca un Agente de Call Center para su equipo en San Pedro Sula.",
+  "requisitos": [
+    "Habilidades de comunicación.",
+    "Actitud positiva.",
+    "Pasión por brindar una excelente atención al cliente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "50425454002",
+  "correo": "empleos@disthortys.com",
+  "whatsapps": [],
+  "telefonos": [
+    "50425454002"
+  ],
+  "correos": [
+    "empleos@disthortys.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-002",
+  "titulo": "Asesor(a) Comercial",
+  "empresa": "Grupo América",
+  "ciudad": "Tegucigalpa, San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Grupo América busca un(a) Asesor(a) Comercial para sus sedes de Tegucigalpa y San Pedro Sula.",
+  "requisitos": [
+    "Se valorará experiencia en ventas y servicio al cliente.",
+    "Facilidad de comunicación, capacidad de negociación y buen trato con clientes.",
+    "Preferiblemente, ser estudiante o egresado(a) de Mercadotecnia o Administración de Empresas.",
+    "Poseer vehículo propio."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Ambiente agradable.",
+    "Posibilidad de desarrollo.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o escribe por WhatsApp. Por WhatsApp solo se reciben mensajes.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496744763",
+  "telefono": "",
+  "correo": "info@grupoamerica.hn",
+  "whatsapps": [
+    "50496744763"
+  ],
+  "telefonos": [],
+  "correos": [
+    "info@grupoamerica.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-003",
+  "titulo": "Mercadóloga",
+  "empresa": "Global Med",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Global Med busca una Mercadóloga para apoyar la creación y difusión de contenido relacionado con salud y bienestar.",
+  "requisitos": [
+    "Licenciatura en Mercadotecnia, Publicidad, Comunicación o carrera afín.",
+    "De 1 a 3 años de experiencia en marketing, preferiblemente en los sectores de salud o bienestar.",
+    "Portafolio de campañas, contenido o proyectos anteriores.",
+    "Experiencia en redes sociales y pauta digital.",
+    "Conocimientos de SEO y SEM, análisis de métricas y publicidad pagada en Meta Ads y Google Ads.",
+    "Proactividad y orientación a resultados.",
+    "Interés en salud y nutrición."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV y portafolio por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-14",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433327978",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50433327978"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261209-169",
   "titulo": "Piloto (Capitán)",
   "empresa": "CM Airlines",
