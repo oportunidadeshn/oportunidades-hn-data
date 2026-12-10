@@ -2,6 +2,83 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-008",
+  "titulo": "Asesor de Ventas",
+  "empresa": "Ferretería Santa Fe",
+  "ciudad": "Danlí",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Ferretería Santa Fe busca un Asesor de Ventas para su equipo en Danlí.",
+  "requisitos": [
+    "Sexo indistinto.",
+    "Actitud proactiva, positiva y dinámica.",
+    "Conocimiento en el rubro.",
+    "Educación secundaria completa.",
+    "Facilidad de expresión.",
+    "Honradez.",
+    "Ser proactivo y eficiente.",
+    "Disponibilidad de horario.",
+    "Manejo básico de Excel."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV actualizado, antecedentes penales y policiales, y constancias de trabajo mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@ferreteria-santafe.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@ferreteria-santafe.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-009",
+  "titulo": "Auditor de Inventario",
+  "empresa": "Ferretería Santa Fe",
+  "ciudad": "Danlí",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Ferretería Santa Fe busca un Auditor de Inventario para su equipo en Danlí.",
+  "requisitos": [
+    "Sexo masculino.",
+    "Título de Ingeniería Industrial.",
+    "Egresado universitario reciente.",
+    "Capacidad analítica y atención al detalle.",
+    "Capacidad para trabajar bajo presión y cumplir plazos.",
+    "Disponibilidad de horarios.",
+    "Habilidades para la resolución de problemas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV actualizado y tus antecedentes penales y policiales mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@ferreteria-santafe.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@ferreteria-santafe.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-005",
   "titulo": "Gestor de Crédito y Cobranza",
   "empresa": "PistiYo Honduras",
