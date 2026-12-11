@@ -2,6 +2,48 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-141",
+  "titulo": "Auxiliar de Servicios Generales",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Santa Rosa de Copán, Copán",
+  "categoria": "Servicios Generales y Oficios",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar en trámites, pagos, compras, cotizaciones, entrega de correspondencia, transporte y mantenimiento básico.",
+  "requisitos": [
+    "Bachiller Técnico Profesional en cualquier área.",
+    "Experiencia en apoyo administrativo y servicios generales.",
+    "Licencia de conducir vigente.",
+    "Orientación al cliente.",
+    "Responsabilidad.",
+    "Adaptabilidad.",
+    "Dinamismo.",
+    "Facilidad de aprendizaje.",
+    "Iniciativa."
+  ],
+  "beneficios": [
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Envía tu hoja de vida con aspiración salarial mediante el botón de correo. Indica en el asunto: «Auxiliar SG».",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2027-01-09",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "oficial.reclutamiento.rh@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "oficial.reclutamiento.rh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-030",
   "titulo": "Auditor(a)",
   "empresa": "Granat",
