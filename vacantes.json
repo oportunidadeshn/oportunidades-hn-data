@@ -2,6 +2,266 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-006",
+  "titulo": "Supervisor",
+  "empresa": "Biciclos",
+  "ciudad": "La Ceiba",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Biciclos busca un(a) supervisor(a) para su equipo en La Ceiba.",
+  "requisitos": [
+    "Género indistinto y ser mayor de 23 años.",
+    "Ser estudiante universitario(a), pasante, egresado(a) o graduado(a) en Administración, Ingeniería o carreras afines.",
+    "De 1 a 2 años de experiencia como supervisor(a), encargado(a) de tienda o en un puesto similar, con manejo de personal, inventarios, caja y atención al cliente.",
+    "Conocimiento de productos y operaciones de ferretería, control de inventarios y reportes operativos.",
+    "Liderazgo, responsabilidad, toma de decisiones y resolución de conflictos.",
+    "Buena presentación personal y capacidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico o consulta por WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496334163",
+  "telefono": "",
+  "correo": "biciclos.rrhh@gmail.com",
+  "whatsapps": [
+    "50496334163",
+    "50433363428",
+    "50493522964"
+  ],
+  "telefonos": [],
+  "correos": [
+    "biciclos.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-007",
+  "titulo": "Cajera",
+  "empresa": "Biciclos",
+  "ciudad": "La Ceiba",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Biciclos busca una cajera para su equipo en La Ceiba.",
+  "requisitos": [
+    "Sexo femenino y ser mayor de 18 años.",
+    "Educación media completa.",
+    "Mínimo 1 año de experiencia en puestos similares, manejo de caja y atención al cliente.",
+    "Conocimientos básicos de caja, cierres, cobros y productos de ferretería.",
+    "Responsabilidad, excelente presentación personal y facilidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico o consulta por WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496334163",
+  "telefono": "",
+  "correo": "biciclos.rrhh@gmail.com",
+  "whatsapps": [
+    "50496334163",
+    "50433363428",
+    "50493522964"
+  ],
+  "telefonos": [],
+  "correos": [
+    "biciclos.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-008",
+  "titulo": "Jefe de Bodega",
+  "empresa": "Biciclos",
+  "ciudad": "La Ceiba",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Biciclos busca un(a) jefe(a) de bodega para su equipo en La Ceiba.",
+  "requisitos": [
+    "Ser mayor de 23 años.",
+    "Educación media completa o carrera técnica.",
+    "De 1 a 2 años de experiencia liderando una bodega.",
+    "Experiencia en control de existencias e inventarios.",
+    "Conocimientos de Excel.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico o consulta por WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496334163",
+  "telefono": "",
+  "correo": "biciclos.rrhh@gmail.com",
+  "whatsapps": [
+    "50496334163",
+    "50433363428",
+    "50493522964"
+  ],
+  "telefonos": [],
+  "correos": [
+    "biciclos.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-009",
+  "titulo": "Auxiliar de Bodega",
+  "empresa": "Biciclos",
+  "ciudad": "La Ceiba",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Biciclos busca un auxiliar de bodega para su equipo en La Ceiba.",
+  "requisitos": [
+    "Sexo masculino y ser mayor de 18 años.",
+    "Educación media completa.",
+    "Mínimo 1 año de experiencia en bodega, inventarios, despacho o puestos similares.",
+    "Conocimientos básicos de control de inventarios y productos de ferretería.",
+    "Ser ordenado(a), responsable, puntual y dinámico(a), con disposición para el trabajo físico y facilidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico o consulta por WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496334163",
+  "telefono": "",
+  "correo": "biciclos.rrhh@gmail.com",
+  "whatsapps": [
+    "50496334163",
+    "50433363428",
+    "50493522964"
+  ],
+  "telefonos": [],
+  "correos": [
+    "biciclos.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-010",
+  "titulo": "Asesor de Ventas",
+  "empresa": "Biciclos",
+  "ciudad": "La Ceiba",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Biciclos busca un(a) asesor(a) de ventas para su equipo en La Ceiba.",
+  "requisitos": [
+    "Género indistinto y ser mayor de 18 años.",
+    "Educación media completa.",
+    "Mínimo 1 año de experiencia en ventas, mostrador y atención al cliente.",
+    "Conocimientos básicos del área ferretera.",
+    "Ser amable, responsable, puntual y proactivo(a), con buena presentación personal y facilidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico o consulta por WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50496334163",
+  "telefono": "",
+  "correo": "biciclos.rrhh@gmail.com",
+  "whatsapps": [
+    "50496334163",
+    "50433363428",
+    "50493522964"
+  ],
+  "telefonos": [],
+  "correos": [
+    "biciclos.rrhh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-011",
+  "titulo": "Asesor de Negocios",
+  "empresa": "Cooperativa CAYCSOL",
+  "ciudad": "Campamento",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Cooperativa CAYCSOL busca un(a) asesor(a) de negocios para su oficina en Campamento, Olancho.",
+  "requisitos": [
+    "Bachillerato en Informática, Contaduría y Finanzas o Administración de Empresas.",
+    "También pueden postular estudiantes universitarios de Administración de Empresas, Negocios o carreras afines que hayan aprobado al menos el 50 % de sus clases.",
+    "Facilidad de expresión verbal.",
+    "Agilidad en procesos.",
+    "Integridad y buena presentación.",
+    "Orientación al cumplimiento de metas.",
+    "Capacidad analítica."
+  ],
+  "beneficios": [
+    "Salario atractivo.",
+    "Seguro de vida y médico.",
+    "Buen ambiente laboral.",
+    "Estabilidad laboral.",
+    "Derechos de ley."
+  ],
+  "como_aplicar": "Envía tu CV por correo electrónico.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@caycsol.coop.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@caycsol.coop.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-005",
   "titulo": "Líder SAP Funcional",
   "empresa": "Compañía Azucarera Tres Valles",
