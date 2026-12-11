@@ -2,6 +2,50 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-001",
+  "titulo": "Profesor(a) de Tecnología",
+  "empresa": "Liceo Franco Hondureño",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Impartir clases de tecnología a estudiantes de secundaria del programa francés, desarrollar competencias numéricas y tecnológicas y participar en proyectos educativos del área.",
+  "requisitos": [
+    "Licenciatura en Informática o en Ciencias Tecnológicas; Ingeniería en Mecatrónica, Tecnologías de la Información, Sistemas o Computación.",
+    "Formación en docencia.",
+    "Fluidez en español, francés nivel C1 e inglés nivel B2. El dominio de otro idioma también es valorado.",
+    "Conocimientos de programación, sistemas conectados y tecnologías emergentes, como Python, Arduino, HTML y CSS.",
+    "Manejo de programas de diseño 3D, como Home3D, SketchUp o Tinkercad.",
+    "Conocimientos de Arduino, sensores digitales y análogos, impresoras 3D, variables booleanas y operaciones sencillas con números binarios.",
+    "Habilidades de organización, responsabilidad, puntualidad, comunicación y planificación.",
+    "Capacidad para trabajar de forma lógica y sistemática, brindar soluciones técnicas y mantener un trato respetuoso y cordial."
+  ],
+  "beneficios": [
+    "Salario mensual de acuerdo con la escala (índice y punto), acreditado mediante transferencia bancaria.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Consulta la página de postulación y envía tu candidatura por correo antes de la fecha límite del 18 de diciembre de 2026.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-18",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "50422630236",
+  "correo": "empleos@liceofranco.org",
+  "whatsapps": [],
+  "telefonos": [
+    "50422630236"
+  ],
+  "correos": [
+    "empleos@liceofranco.org"
+  ],
+  "url_aplicar": "https://es.somoslfh.com/contrats-locaux"
+},
+    
+    {
   "id": "ohn-20261210-141",
   "titulo": "Auxiliar de Servicios Generales",
   "empresa": "Empresa confidencial",
