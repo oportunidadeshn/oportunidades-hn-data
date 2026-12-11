@@ -2,6 +2,212 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261210-030",
+  "titulo": "Auditor(a)",
+  "empresa": "Granat",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Granat busca Auditor(a) para su equipo en San Pedro Sula.",
+  "requisitos": [
+    "Experiencia mínima de 2 años en el área.",
+    "Licencia vigente.",
+    "Disponibilidad."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "nidiaheralb@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "nidiaheralb@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-031",
+  "titulo": "Supervisor de Producción",
+  "empresa": "Granat",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Granat busca Supervisor de Producción y ofrece capacitación para que la persona seleccionada crezca con el equipo.",
+  "requisitos": [
+    "Se acepta con o sin experiencia.",
+    "Ser responsable y estar comprometido(a) con la calidad, la seguridad y el trabajo en equipo.",
+    "Ser honesto(a), respetuoso(a) y tener disposición para aprender y superarse."
+  ],
+  "beneficios": [
+    "Capacitación."
+  ],
+  "como_aplicar": "Comunícate por WhatsApp para postularte.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50432120902",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50432120902"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-032",
+  "titulo": "Motorista-Repartidor",
+  "empresa": "ABC School Supply",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "ABC School Supply busca Motorista-Repartidor para su equipo en San Pedro Sula.",
+  "requisitos": [
+    "Edad de 28 a 38 años.",
+    "Educación secundaria completa.",
+    "Experiencia mínima de 2 a 3 años en carga y descarga, manejo de camiones, entrega de productos y atención y servicio al cliente.",
+    "Disponibilidad para viajar fuera de la ciudad.",
+    "Licencia vigente para vehículo pesado.",
+    "Ser responsable, puntual y comprometido(a).",
+    "Tener principios morales y cristianos.",
+    "Residir en San Pedro Sula o zonas cercanas a la tienda."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum por correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499271152",
+  "telefono": "",
+  "correo": "rrhh@abchonduras.com",
+  "whatsapps": [
+    "50499271152"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhh@abchonduras.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-033",
+  "titulo": "Asistente Contable",
+  "empresa": "AHMYFAMILIA Clínica de Atención Familiar",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "AHMYFAMILIA Clínica de Atención Familiar busca Asistente Contable para su equipo en San Pedro Sula.",
+  "requisitos": [
+    "Ser egresado(a) de Perito Mercantil y Contador Público, Finanzas o Administración de Empresas.",
+    "Experiencia en registros contables y elaboración de cheques.",
+    "Residir en el casco urbano de San Pedro Sula."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum actualizado por correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495450504",
+  "telefono": "",
+  "correo": "ahmf@myfamiliahn.org",
+  "whatsapps": [
+    "50495450504"
+  ],
+  "telefonos": [],
+  "correos": [
+    "ahmf@myfamiliahn.org"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-034",
+  "titulo": "Auxiliar de Cocina",
+  "empresa": "Pupusas del Valle",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pupusas del Valle busca personal para cocina en Tegucigalpa. Prefiere personas que residan cerca de El Chimbo o sus alrededores.",
+  "requisitos": [
+    "Preferiblemente residir cerca de El Chimbo o sus alrededores."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433849358",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50433849358"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261210-035",
+  "titulo": "Atención al Cliente",
+  "empresa": "Pupusas del Valle",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pupusas del Valle busca personal para atención al cliente en Tegucigalpa. Prefiere personas que residan cerca de El Chimbo o sus alrededores.",
+  "requisitos": [
+    "Preferiblemente residir cerca de El Chimbo o sus alrededores."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por WhatsApp.",
+  "fecha_publicacion": "2026-12-10",
+  "fecha_vencimiento": "2026-12-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433849358",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50433849358"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261210-025",
   "titulo": "Coordinador de Mercadeo",
   "empresa": "UTH",
