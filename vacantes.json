@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-134138-142",
+  "titulo": "Diseñador(a) Gráfico(a)",
+  "empresa": "24 Studio",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "🚀 ¡En 24 Studio estamos buscando talento creativo! 🎨✨\n\n¿Te apasiona el diseño, las ideas innovadoras y transformar conceptos en piezas visuales que conecten?\n\n¡Esta oportunidad puede ser para ti! 💡\n\nEstamos buscando Diseñador(a) Gráfico(a) con creatividad, iniciativa y muchas ganas de aportar.",
+  "requisitos": [
+    "🎨 Manejo de Suite Adobe.",
+    "🎬 Conocimientos de edición de video.",
+    "💡 Iniciativa para desarrollar propuestas creativas y estratégicas.",
+    "📸 Apoyo en producción de videos y fotografía.",
+    "📍 Modalidad presencial | Tegucigalpa.",
+    "⚡ Disponibilidad inmediata."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-31",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431828566",
+  "telefono": "",
+  "correo": "info@24studiohn.com",
+  "whatsapps": [
+    "50431828566"
+  ],
+  "telefonos": [],
+  "correos": [
+    "info@24studiohn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-006",
   "titulo": "Supervisor",
   "empresa": "Biciclos",
