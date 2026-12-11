@@ -2,6 +2,114 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-002",
+  "titulo": "Supervisor de Planta de Alimentos",
+  "empresa": "La Colonia",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "La Colonia busca un(a) Supervisor(a) de Planta de Alimentos para Tegucigalpa.",
+  "requisitos": [
+    "Título universitario en Ingeniería en Industrias Alimentarias o carrera afín.",
+    "Disponibilidad de tiempo.",
+    "Experiencia en manejo de personal.",
+    "Buena actitud.",
+    "Residir en Tegucigalpa."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494426441",
+  "telefono": "",
+  "correo": "aavila@lacolonia.com",
+  "whatsapps": [
+    "50494426441"
+  ],
+  "telefonos": [],
+  "correos": [
+    "aavila@lacolonia.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-003",
+  "titulo": "Químico Farmacéutico",
+  "empresa": "Hospital Militar Regional del Norte",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "El Hospital Militar Regional del Norte busca un(a) Químico(a) Farmacéutico(a).",
+  "requisitos": [
+    "Título o formación profesional en Química y Farmacia.",
+    "Regencia disponible."
+  ],
+  "beneficios": [
+    "Sueldo competitivo."
+  ],
+  "como_aplicar": "Envía tu CV. Horario laboral: de 3:00 p. m. a 9:00 p. m.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh.sps@hospitalmilitar.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh.sps@hospitalmilitar.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-004",
+  "titulo": "Recepcionista / Cajero",
+  "empresa": "Hotel El Picacho",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Hotel El Picacho busca una persona para el puesto de Recepcionista / Cajero.",
+  "requisitos": [
+    "Estudios en Hotelería, Administración o carrera afín.",
+    "Disponibilidad de horarios.",
+    "Manejo de paquete Office.",
+    "Manejo del idioma inglés.",
+    "Excelente presentación.",
+    "Experiencia en servicio al cliente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "graciela.funez@copantl.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "graciela.funez@copantl.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-001",
   "titulo": "Profesor(a) de Tecnología",
   "empresa": "Liceo Franco Hondureño",
