@@ -2,6 +2,78 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-012",
+  "titulo": "Videógrafo",
+  "empresa": "Yeap! Media",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Yeap! Media busca un(a) videógrafo(a) en Tegucigalpa.",
+  "requisitos": [
+    "Conocimiento en manejo de cámaras de video y fotográficas.",
+    "Manejo de Adobe Premiere Pro, After Effects y Photoshop.",
+    "Habilidad para estructurar guiones y desarrollar storytelling audiovisual.",
+    "Contar con vehículo propio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV y portafolio por correo electrónico o por DM a @yeapcreative.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "info@yeap.media",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "info@yeap.media"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261211-013",
+  "titulo": "Técnico de Mantenimiento I",
+  "empresa": "Owens & Minor",
+  "ciudad": "Villanueva",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Owens & Minor busca un(a) Técnico(a) de Mantenimiento I para su ubicación en Villanueva.",
+  "requisitos": [
+    "Título técnico con especialización en mecanizado industrial y soldadura, incluyendo soldadura, torno y fresa.",
+    "De 3 a 5 años de experiencia en cargos similares, con amplio conocimiento en soldadura y mecanizado de piezas.",
+    "Conocimientos de soldadura, torno, fresa y distintos tipos de mecanizado.",
+    "Experiencia en fabricación de piezas mediante soldadura, torno, fresa, perforado y refrentado.",
+    "Manejo de Outlook, Word, Excel y SAP.",
+    "Orientación al trabajo en equipo; ser dinámico(a) y organizado(a).",
+    "Flexibilidad para trabajar en turnos rotativos."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "seleccionreclutamientohn@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "seleccionreclutamientohn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-134138-142",
   "titulo": "Diseñador(a) Gráfico(a)",
   "empresa": "24 Studio",
@@ -141,9 +213,10 @@
   "requisitos": [
     "Ser mayor de 23 años.",
     "Educación media completa o carrera técnica.",
-    "De 1 a 2 años de experiencia liderando una bodega.",
-    "Experiencia en control de existencias e inventarios.",
-    "Conocimientos de Excel.",
+    "De 1 a 2 años de experiencia liderando operaciones de almacén, coordinando personal y realizando cuadre de inventarios.",
+    "Dominio del control de existencias, entradas y salidas, sistemas de inventario y Excel.",
+    "Conocimiento del sector ferretero.",
+    "Liderazgo operativo, organización, integridad y capacidad para resolver problemas.",
     "Disponibilidad de horario."
   ],
   "beneficios": [
