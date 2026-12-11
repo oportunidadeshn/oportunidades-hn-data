@@ -2,6 +2,52 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-005",
+  "titulo": "Líder SAP Funcional",
+  "empresa": "Compañía Azucarera Tres Valles",
+  "ciudad": "Cantarranas",
+  "categoria": "Tecnología, TI y Telecomunicaciones",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Garantizar la continuidad operativa, configuración, integración y optimización de los procesos de negocio en SAP de la División Azúcar. Ubicación: Aldea El Porvenir, Cantarranas.",
+  "requisitos": [
+    "Título universitario en Ingeniería en Sistemas, Ingeniería Industrial, Informática, Contaduría, Finanzas o carrera afín.",
+    "Mínimo 3 años de experiencia como consultor(a) o especialista funcional SAP.",
+    "Experiencia en SAP ECC 6.0 o superior, implementación, parametrización y soporte funcional.",
+    "Dominio de SAP MM y su integración con FI/CO.",
+    "Conocimientos de configuración y parametrización mediante SPRO.",
+    "Conocimientos de Material Ledger, valoración de inventarios y costos de producción.",
+    "Experiencia con estrategias de liberación de solicitudes y órdenes de compra, gestión de datos maestros y determinación automática de cuentas.",
+    "Capacidad para elaborar especificaciones funcionales para desarrollos ABAP y realizar pruebas funcionales e integrales.",
+    "Inglés técnico intermedio.",
+    "Disponibilidad para viajar entre centros de operación.",
+    "Capacidad analítica y orientación a la resolución de problemas.",
+    "Se valorarán conocimientos de SAP PP, PM o SD, certificaciones oficiales SAP, experiencia en migración a SAP S/4HANA y experiencia en industrias manufactureras o agroindustriales.",
+    "Administrar y optimizar procesos funcionales SAP, atender incidentes y requerimientos, evaluar cambios de configuración, liderar mejoras e integración de procesos y capacitar a usuarios clave."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495727422",
+  "telefono": "",
+  "correo": "sgonzales@3valles.hn",
+  "whatsapps": [
+    "50495727422"
+  ],
+  "telefonos": [],
+  "correos": [
+    "sgonzales@3valles.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-002",
   "titulo": "Supervisor de Planta de Alimentos",
   "empresa": "La Colonia",
