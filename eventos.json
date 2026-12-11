@@ -126,6 +126,24 @@
   "whatsapp": "50492325447",
   "destacado": false,
   "activo": true
+    }, 
+    {
+  "titulo": "Feria de empleo de Starbucks Honduras",
+  "organizador": "Starbucks Honduras",
+  "categoria": "Ferias de Empleo y Reclutamiento",
+  "ciudad": "Tegucigalpa",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-11",
+  "fecha_fin": "2026-12-11",
+  "hora": "9:30 a. m. a 7:00 p. m.",
+  "lugar": "Hotel Minister Business, bulevar Suyapa, Tegucigalpa",
+  "descripcion": "Feria de empleo de Starbucks Honduras para una plaza de barista de tiempo parcial.",
+  "informacion_participacion": "Presentar el CV impreso. Se requiere disponibilidad para rotar turnos, incluidos sábados y domingos, actitud proactiva y buenas habilidades de comunicación con el cliente.",
+  "imagen": "",
+  "enlace": "",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
