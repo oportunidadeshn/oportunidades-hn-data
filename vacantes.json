@@ -2,6 +2,44 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261211-014",
+  "titulo": "Técnico Mecánico de Mantenimiento",
+  "empresa": "MONHSA",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "MONHSA busca un(a) Técnico(a) Mecánico(a) de Mantenimiento en San Pedro Sula.",
+  "requisitos": [
+    "Título técnico en Electromecánica, Mecánica o Electricidad.",
+    "Dos años de experiencia en mantenimiento o reparación de montacargas, equipo industrial y automotriz.",
+    "Conocimientos de lectura de manuales y manejo de escáner mecánico.",
+    "Conocimientos de mecánica hidráulica y neumática.",
+    "Capacidad para leer diagramas eléctricos y de partes.",
+    "Conocimientos de electromecánica.",
+    "Disponibilidad de horarios para atender proyectos."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo electrónico.",
+  "fecha_publicacion": "2026-12-11",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "recursos.humanos@monhsa.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "recursos.humanos@monhsa.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261211-012",
   "titulo": "Videógrafo",
   "empresa": "Yeap! Media",
