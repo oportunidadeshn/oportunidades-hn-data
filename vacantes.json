@@ -2,6 +2,43 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261212-004",
+  "titulo": "Gestor de televentas",
+  "empresa": "Banco de Occidente",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Contactar a clientes potenciales y actuales por teléfono para ofrecer y vender tarjetas de crédito y débito, servicios y otros productos financieros del banco.",
+  "requisitos": [
+    "Educación media completa. Se desea que la persona sea pasante de Mercadotecnia, Mercadotecnia y Ventas, Mercadotecnia y Negocios, Técnico en Ventas, Ingeniería de Negocios o carreras afines.",
+    "Conocimiento general de productos financieros, especialmente tarjetas de crédito.",
+    "Experiencia deseable de al menos 1 año en ventas telefónicas, idealmente de productos financieros o tarjetas de crédito.",
+    "Edad de 22 a 35 años.",
+    "Sexo indistinto.",
+    "Competencias: actitud de servicio, tolerancia a la presión, análisis y resolución de problemas, enfoque en resultados, iniciativa, trabajo en equipo, manejo de Office y Excel, disciplina, organización y seguridad en sí mismo."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-31",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "incorporacionrrhh@bancocci.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "incorporacionrrhh@bancocci.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261212-003",
   "titulo": "Motorista",
   "empresa": "Avance",
