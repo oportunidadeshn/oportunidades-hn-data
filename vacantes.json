@@ -2,6 +2,42 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261212-003",
+  "titulo": "Motorista",
+  "empresa": "Avance",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Trasladar materiales, insumos y documentos entre proyectos, bodegas y proveedores. Apoyar las actividades de carga y descarga, cuidar y dar mantenimiento básico al vehículo, y coordinar los traslados asignados.",
+  "requisitos": [
+    "Educación secundaria completa o ciclo básico aprobado.",
+    "Licencia pesada vigente, categoría C o C1.",
+    "Experiencia comprobable de 2 a 3 años conduciendo vehículos de carga pesada, preferiblemente en construcción, ferretería, logística o distribución.",
+    "Conocimiento de la Ley de Tránsito, rutas locales e interurbanas, manejo defensivo, aseguramiento de carga y mecánica automotriz básica.",
+    "Ser responsable, puntual, organizado y comprometido."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Postúlate mediante el formulario de empleo.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-22",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@avanceingenieros.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@avanceingenieros.com"
+  ],
+  "url_aplicar": "https://www.avanceingenieros.com/empleos/motorista/"
+},
+    
+    {
   "id": "ohn-20261212-001",
   "titulo": "Contador general",
   "empresa": "Grupo Vehico S.A. de C.V.",
