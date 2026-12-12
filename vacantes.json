@@ -2,6 +2,46 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261212-005",
+  "titulo": "Director/a de Programas",
+  "empresa": "ADRA Honduras",
+  "ciudad": "A nivel nacional",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar la estrategia nacional de respuesta a emergencias, recuperación temprana, gestión del riesgo y desarrollo sostenible. Supervisar al equipo nacional de Programas, reportar a la Dirección de País y presidir el Comité de Programas (PROCOM). El puesto requiere viajes frecuentes a campo, hasta 100 días al año.",
+  "requisitos": [
+    "Más de 8 años de experiencia en respuesta a emergencias y desarrollo, incluidos al menos 3 años como director/a de programas o en un cargo equivalente dentro de organizaciones humanitarias.",
+    "Experiencia en gestión de programas, formulación de propuestas aprobadas por donantes, seguimiento y evaluación, y liderazgo de equipos.",
+    "Conocimientos de seguridad alimentaria y nutricional, desarrollo local, reducción del riesgo de desastres, finanzas, presupuestos, logística y adquisiciones.",
+    "Experiencia en evaluación, análisis y seguimiento de proyectos.",
+    "Manejo de Microsoft Word, Excel y Access.",
+    "Disponibilidad para viajar a campo y manejar vehículo 4x4.",
+    "Compromiso con la misión, los valores y las creencias de ADRA.",
+    "Se valorará maestría en desarrollo comunitario, desarrollo internacional, gestión o formulación y evaluación de proyectos, o campo afín.",
+    "Se valorará dominio intermedio del inglés oral y escrito."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV actualizado mediante el botón de correo a más tardar el 18 de diciembre de 2026. Asunto: Director/a de Programas – Nombre y apellido. Incluye una carta de motivación, tu experiencia, los programas que has dirigido, los equipos que has formado y las propuestas financiadas en las que participaste. Indica el donante, objetivo, contribución personal, resultado y monto aproximado de cada propuesta, así como tu expectativa salarial bruta mensual en lempiras para una jornada de tiempo completo.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-18",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "comunicaciones@adra.org.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "comunicaciones@adra.org.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261212-004",
   "titulo": "Gestor de televentas",
   "empresa": "Banco de Occidente",
