@@ -2,6 +2,149 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261212-006",
+  "titulo": "Gerente de agencia",
+  "empresa": "Banco Atlántida",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Asegurar el cumplimiento de las metas de colocación y captación de clientes, ofreciendo productos y servicios de Banca de Personas con atención personalizada. Asumir la responsabilidad integral de la agencia.",
+  "requisitos": [
+    "Experiencia de 5 a 7 años en puestos relacionados con la implementación de estrategias de comercialización, mercadeo, promoción, distribución y venta de productos y servicios bancarios.",
+    "Formación académica: Ingeniería Industrial o licenciatura en Administración de Empresas, Mercadotecnia, Banca y Finanzas, con maestría en Administración de Proyectos, Finanzas o Gestión de Negocios."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Fecha límite de postulación: 31 de diciembre de 2026.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-31",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "mnzuniga@bancatlan.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "mnzuniga@bancatlan.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261212-007",
+  "titulo": "Asesor de cobranza (Call Center)",
+  "empresa": "CrediDemo",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar gestiones de cobranza desde el área de Call Center.",
+  "requisitos": [
+    "Experiencia de 1 año en puestos de gestor de cobranza en oficina.",
+    "Bachillerato completo; se desean estudios universitarios.",
+    "Excelente comunicación y orientación a resultados.",
+    "Actitud de servicio y capacidad para trabajar en equipo.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Salario competitivo.",
+    "Buen ambiente de trabajo.",
+    "Oportunidades de desarrollo profesional."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-22",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@credidemo.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@credidemo.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261212-008",
+  "titulo": "Coordinador de canales comerciales de tarjetas",
+  "empresa": "Banco de Occidente",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Supervisar, liderar, gestionar y motivar al equipo de gestores de televentas de tarjetas bancarias. Asegurar el contacto con clientes potenciales y actuales para ofrecer tarjetas de crédito y débito y otros productos financieros, y procurar el cumplimiento de las metas de venta en las agencias.",
+  "requisitos": [
+    "Se desea graduado universitario en Mercadeo, Negocios, Administración o carreras afines.",
+    "Conocimiento general de productos financieros, especialmente tarjetas de crédito.",
+    "Experiencia deseable de al menos 1 año en ventas, manejo de equipos comerciales, gestión y resolución de problemas, orientación a resultados y cumplimiento de metas.",
+    "Edad de 28 a 45 años.",
+    "Capacidad para implementar y dar seguimiento a estrategias que aumenten la colocación de tarjetas y optimicen los procesos de ventas telefónicas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo. Fecha límite de recepción: 31 de diciembre de 2026.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-31",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "incorporacionrrhh@bancocci.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "incorporacionrrhh@bancocci.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261212-009",
+  "titulo": "Promotor/a comercial",
+  "empresa": "Dilo",
+  "ciudad": "Tegucigalpa, San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar actividades de promoción comercial en Tegucigalpa y San Pedro Sula. La contratación será por servicios profesionales bajo la modalidad de honorarios.",
+  "requisitos": [
+    "Bachillerato completo como mínimo.",
+    "RTN vigente.",
+    "Licencia de conducir vigente.",
+    "Disponibilidad para viajar.",
+    "Disponibilidad para emitir recibos por honorarios profesionales."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-12",
+  "fecha_vencimiento": "2026-12-22",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "rrhh@dilohn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "rrhh@dilohn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261212-005",
   "titulo": "Director/a de Programas",
   "empresa": "ADRA Honduras",
