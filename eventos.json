@@ -144,6 +144,24 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    },
+    {
+  "titulo": "Feria de Empleo ibex: 100 plazas en español",
+  "organizador": "ibex",
+  "categoria": "Ferias de Empleo y Reclutamiento",
+  "ciudad": "Tegucigalpa",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-14",
+  "fecha_fin": "2026-12-14",
+  "hora": "8:00 a. m. a 3:00 p. m.",
+  "lugar": "Centro Corporativo Novacentro, 1er piso, Blvd. Los Próceres",
+  "descripcion": "Feria de empleo de ibex con 100 posiciones disponibles en español.",
+  "informacion_participacion": "Asiste a la feria y aplica directamente. Se realizará el lunes 14 de diciembre de 2026, de 8:00 a. m. a 3:00 p. m.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7AXdc-L9oJ7gpcETGXihrByf2e37rRqDZqu69td8jXp24K7oyW4aGnSkFOxYVf_gwHQFav8TNL6zcC7sqqPObfF1K9y6Co4UXEYW4mSZJRXmKWBEvIxKr4scVDm2Qmsdk6EjGMuF1rHY81tgn64YC_sPlOSNeECdsJ65uvBrqmYyFi-kFNEy7bGncwB0/s2048/1001646154.jpg",
+  "enlace": "",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
