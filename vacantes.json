@@ -2,6 +2,49 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261213-007",
+  "titulo": "Jefe de proyectos",
+  "empresa": "ALIBEXSA HN",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir proyectos y personal, coordinando las actividades necesarias para su ejecución.",
+  "requisitos": [
+    "Título universitario en Ingeniería Mecánica, Eléctrica, Electrónica o Mecatrónica.",
+    "Experiencia comprobable en dirección de proyectos y manejo de personal.",
+    "Edad de 25 a 45 años.",
+    "Residir en San Pedro Sula.",
+    "Disponibilidad para viajar.",
+    "Vehículo propio.",
+    "Dominio de AutoCAD, Microsoft Office y Project."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Bonos.",
+    "Beneficios de ley.",
+    "Excelente ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-13",
+  "fecha_vencimiento": "2026-12-23",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "admoncorporativo@alibexsa.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "admoncorporativo@alibexsa.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261213-001",
   "titulo": "Coordinador/a de Recursos Humanos",
   "empresa": "Supertiendas Xtra",
