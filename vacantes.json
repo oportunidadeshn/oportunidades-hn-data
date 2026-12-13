@@ -2,6 +2,83 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261213-008",
+  "titulo": "Administradora de tienda MAC",
+  "empresa": "Grupo MSP",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Administrar una tienda MAC, con manejo de personal y equipos de ventas, inventarios, caja y sistemas de facturación.",
+  "requisitos": [
+    "Licenciatura en Administración o Mercadotecnia.",
+    "Experiencia de 2 años en puestos similares.",
+    "Manejo de personal y equipos de ventas.",
+    "Conocimientos en inventarios y caja.",
+    "Manejo de Microsoft Office y sistemas de facturación."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-13",
+  "fecha_vencimiento": "2026-12-23",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "empleos@grupomsp.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "empleos@grupomsp.hn"
+  ],
+  "url_aplicar": ""
+},
+    {
+  "id": "ohn-20261213-009",
+  "titulo": "Jefe de mantenimiento de campo",
+  "empresa": "Comayagua Golf Club",
+  "ciudad": "Comayagua",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Supervisar el mantenimiento del campo, incluyendo la maquinaria y las herramientas, el césped, los sistemas de riego, el control de plagas y la aplicación de productos agrícolas y fertilizantes.",
+  "requisitos": [
+    "Título de Técnico Agrícola, Ingeniería Agroindustrial o carrera afín.",
+    "Experiencia de 1 a 3 años.",
+    "Sexo masculino.",
+    "Disponibilidad inmediata.",
+    "Residir en Comayagua.",
+    "Vehículo propio, preferiblemente.",
+    "Documentos en regla.",
+    "Capacidad para manejar altos volúmenes de trabajo y cumplir tiempos rápidos.",
+    "Capacidad para trabajar en equipo."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o contacta por WhatsApp.",
+  "fecha_publicacion": "2026-12-13",
+  "fecha_vencimiento": "2026-12-23",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9358-5280",
+  "telefono": "",
+  "correo": "recursoshumanos@comayaguagolfclub.com",
+  "whatsapps": [
+    "+504 9358-5280"
+  ],
+  "telefonos": [],
+  "correos": [
+    "recursoshumanos@comayaguagolfclub.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261213-007",
   "titulo": "Jefe de proyectos",
   "empresa": "ALIBEXSA HN",
