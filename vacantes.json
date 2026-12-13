@@ -2,6 +2,46 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261213-010",
+  "titulo": "Personal de ventas y atención al cliente",
+  "empresa": "MED SHOP Equipos Médicos",
+  "ciudad": "Comayagua",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Apoyar las ventas y brindar atención al cliente en la tienda de equipos médicos.",
+  "requisitos": [
+    "Educación media completa.",
+    "Experiencia en ventas, preferiblemente.",
+    "Agilidad numérica.",
+    "Puntualidad y responsabilidad.",
+    "Buena presentación.",
+    "Capacidad para trabajar en equipo.",
+    "Manejo de redes sociales."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum mediante el botón de correo o WhatsApp. También puedes presentarte a entrevista a partir del lunes 14 de diciembre de 2026, desde las 10:00 a. m., en MED SHOP Equipos Médicos, locales del Hotel Internacional Palmerola, Barrio Arriba, Comayagua.",
+  "fecha_publicacion": "2026-12-13",
+  "fecha_vencimiento": "2026-12-23",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "+504 9211-9388",
+  "telefono": "",
+  "correo": "medshophn@gmail.com",
+  "whatsapps": [
+    "+504 9211-9388"
+  ],
+  "telefonos": [],
+  "correos": [
+    "medshophn@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261213-008",
   "titulo": "Administradora de tienda MAC",
   "empresa": "Grupo MSP",
