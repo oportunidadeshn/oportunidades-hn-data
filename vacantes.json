@@ -2,6 +2,204 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261214-001",
+  "titulo": "Promotor de Eventos",
+  "empresa": "ACAVISA",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar activaciones y dinámicas promocionales, promover productos y brindar atención en puntos de venta, eventos y talleres.",
+  "requisitos": [
+    "Experiencia en promoción, impulso de ventas o activaciones de marcas.",
+    "Facilidad de palabra, carisma, energía y atención al cliente.",
+    "Ser una persona dinámica, puntual, proactiva y con iniciativa.",
+    "Manejo básico de herramientas digitales y excelente presentación.",
+    "Disponibilidad para movilizarse a diferentes zonas y trabajar en horarios variables."
+  ],
+  "beneficios": [
+    "Contratación permanente a tiempo completo.",
+    "Honorarios competitivos.",
+    "Oportunidad de crecimiento.",
+    "Participación en eventos de marcas líderes."
+  ],
+  "como_aplicar": "Enviar CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50498046712",
+  "telefono": "",
+  "correo": "dora.cruz@acavisa.com",
+  "whatsapps": [
+    "50498046712"
+  ],
+  "telefonos": [],
+  "correos": [
+    "dora.cruz@acavisa.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-002",
+  "titulo": "Tornero",
+  "empresa": "Reciclaje Diamante S.A.",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Manufactura, Producción y Calidad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar trabajos de torneado en piezas metálicas.",
+  "requisitos": [
+    "Experiencia comprobable.",
+    "Residir en Tegucigalpa.",
+    "Contar con medio de transporte propio.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [
+    "Salario de L15,000.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Enviar CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "analistarrhh@reciclajediamante.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "analistarrhh@reciclajediamante.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-003",
+  "titulo": "Cajero",
+  "empresa": "Reciclaje Diamante S.A.",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar el pago de tickets de venta a proveedores minoristas de material reciclado.",
+  "requisitos": [
+    "Experiencia comprobable en caja.",
+    "Experiencia en manejo de efectivo y control de pagos.",
+    "Residir cerca de la empresa o de Mall Premier Tegucigalpa.",
+    "Disponibilidad de horario.",
+    "Contar con motocicleta; es indispensable."
+  ],
+  "beneficios": [
+    "Salario de L15,000.",
+    "Beneficios de ley."
+  ],
+  "como_aplicar": "Enviar CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "analistarrhh@reciclajediamante.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "analistarrhh@reciclajediamante.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-004",
+  "titulo": "Generalista de Talento Humano",
+  "empresa": "Generic Pharma",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Recursos Humanos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar reclutamiento y selección, nómina, relaciones laborales, cumplimiento legal, evaluación del desempeño, capacitación, clima laboral e indicadores de Talento Humano.",
+  "requisitos": [
+    "Licenciatura en Psicología, Administración, Recursos Humanos, Ingeniería Industrial o carreras afines.",
+    "Mínimo 3 años de experiencia como Generalista de Recursos Humanos.",
+    "Experiencia en nómina y planillas del IHSS, RAP e INFOP.",
+    "Conocimiento del Código del Trabajo de Honduras.",
+    "Excel intermedio-avanzado.",
+    "Inglés básico o intermedio deseable."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "+505 8850 3061",
+  "correo": "generalista.th@ni.genericphar.com",
+  "whatsapps": [],
+  "telefonos": [
+    "+505 8850 3061"
+  ],
+  "correos": [
+    "generalista.th@ni.genericphar.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-005",
+  "titulo": "KAM Comercial Inmobiliario",
+  "empresa": "Inversiones Aliadas",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestionar clientes estratégicos y negociaciones para asegurar la ocupación sostenida y rentable de los activos inmobiliarios de la empresa.",
+  "requisitos": [
+    "Licenciatura en Administración, Mercadeo o carrera afín.",
+    "Residir en San Pedro Sula.",
+    "Dominio avanzado de inglés.",
+    "Dominio de Microsoft Office 365.",
+    "Vehículo propio.",
+    "Disponibilidad para viajar.",
+    "Experiencia en negociación con dueños y gerentes de marcas y franquicias.",
+    "Experiencia en gestión de clientes estratégicos, negociación y cierre de contratos, manejo de funnel de ventas, generación de leads, comercialización y fidelización de cuentas clave.",
+    "Conocimiento del mercado inmobiliario y experiencia en seguimiento posventa y atención al cliente.",
+    "De 3 a 5 años en ventas corporativas o gestión de cuentas clave, con trayectoria en negociación."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar hoja de vida mediante los botones de correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433613128",
+  "telefono": "",
+  "correo": "reclutamiento@aliadas.net",
+  "whatsapps": [
+    "50433613128"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@aliadas.net"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261213-010",
   "titulo": "Personal de ventas y atención al cliente",
   "empresa": "MED SHOP Equipos Médicos",
