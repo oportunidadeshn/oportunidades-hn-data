@@ -2,6 +2,117 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261214-145",
+  "titulo": "Auxiliar de Validación",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "El auxiliar de validación verifica que los comprobantes de pago recibidos de los usuarios estén correctos. También realiza conciliaciones bancarias y cierres contables básicos.",
+  "requisitos": [
+    "Experiencia como cajero.",
+    "Conocimientos básicos de contabilidad y manejo de computadora.",
+    "Edad de 22 a 30 años.",
+    "Disponibilidad para trabajar en turnos rotativos.",
+    "Excelente actitud laboral."
+  ],
+  "beneficios": [
+    "Beneficios de ley y beneficios corporativos propios."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-22",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "sguerra@reddeservicios.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "sguerra@reddeservicios.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-144",
+  "titulo": "Gestor de Cobros",
+  "empresa": "Grupo Gesel HN",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Banca, Seguros y Servicios Financieros",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Responsable de realizar gestiones de cobro.",
+  "requisitos": [
+    "Experiencia de 0 a 2 años."
+  ],
+  "beneficios": [
+    "Comisiones atractivas."
+  ],
+  "como_aplicar": "Envía tu CV actualizado mediante el botón de correo o completa la postulación en línea. También puedes comunicarte por WhatsApp. La dirección para presentarte será enviada posteriormente.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-17",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431676366",
+  "telefono": "",
+  "correo": "karla.martinez@grupogesel.com",
+  "whatsapps": [
+    "50431676366"
+  ],
+  "telefonos": [],
+  "correos": [
+    "karla.martinez@grupogesel.com"
+  ],
+  "url_aplicar": "https://talento.gtalentohumano.com/empleos/gestor-de-cobros-f1e9d0b6"
+},
+{
+  "id": "ohn-20261213-143",
+  "titulo": "Diseñador(a) Gráfico(a) Remoto (Amazon, Empaques y Branding)",
+  "empresa": "Verdica",
+  "ciudad": "A nivel internacional",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Remoto",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Verdica, marca canadiense de salud natural y suplementos en Amazon.ca, busca un(a) diseñador(a) gráfico(a) para crear imágenes de productos para Amazon, empaques y piezas creativas de marca.\n\nResponsabilidades:\n- Diseñar imágenes para listados de Amazon, como imagen principal, infografías, contenido lifestyle y contenido A+ o Brand Story, con enfoque en conversión.\n- Crear diseños de empaques, etiquetas y mockups 3D listos para impresión.\n- Diseñar anuncios, banners y creatividades para redes sociales y correos, alineados con la identidad de la marca.\n- Trabajar directamente con el fundador, iterar con base en sus comentarios y utilizar herramientas de IA generativa para agilizar el flujo de trabajo.",
+  "requisitos": [
+    "Portafolio sólido en diseño gráfico para comercio electrónico, Amazon, empaques o branding.",
+    "Dominio de Adobe Photoshop e Illustrator. Figma y herramientas de IA son un plus.",
+    "Buen criterio de composición, tipografía y jerarquía visual.",
+    "Buen nivel de inglés escrito para la comunicación diaria con el equipo.",
+    "Responsabilidad, autonomía y cumplimiento de entregas en modalidad remota."
+  ],
+  "beneficios": [
+    "Salario de US$600 a US$900 mensuales, según experiencia y portafolio.",
+    "Prueba pagada de 2 a 4 semanas a US$150 por semana, antes de confirmar el puesto a tiempo completo."
+  ],
+  "como_aplicar": "Aplica únicamente mediante el formulario en línea. Inicia tu respuesta con el código DESIGN-AI e incluye el enlace a tu portafolio. No se revisarán postulaciones sin enlace a portafolio.",
+  "fecha_publicacion": "2026-12-13",
+  "fecha_vencimiento": "2027-01-12",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "careers.kanut@proton.me",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "careers.kanut@proton.me"
+  ],
+  "url_aplicar": "https://tally.so/r/2jBDxM"
+},
+    
+    {
   "id": "ohn-20261214-011",
   "titulo": "Supervisor de Canales Especializados",
   "empresa": "Pinturas Americanas",
