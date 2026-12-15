@@ -162,6 +162,25 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    }, 
+
+    {
+  "titulo": "Open House de Empleo de Techline Contact Center",
+  "organizador": "Techline Contact Center",
+  "categoria": "Ferias de Empleo y Reclutamiento",
+  "ciudad": "Tegucigalpa",
+  "modalidad": "Presencial",
+  "fecha_inicio": "2026-12-16",
+  "fecha_fin": "2026-12-18",
+  "hora": "9:00 a. m. a 4:00 p. m.",
+  "lugar": "Instalaciones de Techline Contact Center, colonia San Carlos, calle detrás de la antigua Embajada de Estados Unidos, contiguo al CNA; edificio gris con franjas azules, Tegucigalpa.",
+  "descripcion": "Open House de Techline Contact Center. Las personas interesadas pueden presentarse en las instalaciones para una entrevista.",
+  "informacion_participacion": "Lleva tu currículum impreso y preséntate para una entrevista.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGgMA7Ze0F_qpawL1apJ4GvAXJ-0EWDoDVHuWy8spW2JvJwzEaOlNu8MKrLiO_N8Q7uAZ8DO7d6dqy4leAAnFN3HVJqgX6gOAHh-soNb81TNBQy3P3D-yIDucm5lbrIcaicLhFLky0r7CSF_72NVpz7CqPoF8YGif-54-EXt-Ru22dXqVRXi8S_kR-QZA/s1536/1001649695.jpg",
+  "enlace": "",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
