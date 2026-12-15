@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261214-007",
+  "titulo": "Homeroom Teacher",
+  "empresa": "Nido de Águilas / Eagles Nest School",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto de Homeroom Teacher para Tegucigalpa.",
+  "requisitos": [
+    "Licenciatura en Formación Pedagógica.",
+    "Maestra de Educación Primaria; requisito indispensable.",
+    "Dominio fluido o nativo del idioma inglés; requisito indispensable.",
+    "Manejo de ofimática y plataformas virtuales.",
+    "Excelente control de grupo; ser una persona creativa y dinámica.",
+    "Capacidad de redacción.",
+    "Ser disciplinada y puntual.",
+    "Afiliación al Colegio Magisterial, Escalafón e INPREMA."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Enviar CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@nidodeaguilas.edu.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@nidodeaguilas.edu.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261214-006",
   "titulo": "Jefe de Tienda",
   "empresa": "El Compadre",
