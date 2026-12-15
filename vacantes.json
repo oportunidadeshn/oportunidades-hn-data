@@ -2,6 +2,54 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261214-006",
+  "titulo": "Jefe de Tienda",
+  "empresa": "El Compadre",
+  "ciudad": "Choloma, Nacaome, San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Administrar tiendas y equipos, con orientación a resultados, experiencia administrativa y enfoque en el servicio.",
+  "requisitos": [
+    "Egresado o pasante universitario de Mercadotecnia, Administración de Empresas, Gerencia de Negocios, Ingeniería Industrial o carreras afines.",
+    "Ser mayor de 24 años.",
+    "Experiencia en manejo de procesos administrativos, operativos y de ventas.",
+    "Experiencia en manejo y administración de personal.",
+    "Disponibilidad de tiempo para horarios de centros comerciales.",
+    "Conocimiento y manejo de plataformas digitales.",
+    "Género indistinto.",
+    "Residir en el casco urbano."
+  ],
+  "beneficios": [
+    "Contrato permanente.",
+    "Salario de L20,500 más horas extras.",
+    "Bonos por cumplimiento de metas.",
+    "Beneficios de ley.",
+    "Seguro médico, dental y de vida."
+  ],
+  "como_aplicar": "Enviar hoja de vida mediante los botones de correo o WhatsApp.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431907852",
+  "telefono": "",
+  "correo": "reclutamiento@elcompadrehn.com",
+  "whatsapps": [
+    "50431907852",
+    "50433447499"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@elcompadrehn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261214-001",
   "titulo": "Promotor de Eventos",
   "empresa": "ACAVISA",
