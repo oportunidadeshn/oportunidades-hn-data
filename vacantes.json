@@ -2,6 +2,162 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261215-001",
+  "titulo": "Asesor Comercial de Equipos Médicos",
+  "empresa": "IMECSA",
+  "ciudad": "San Pedro Sula, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "IMECSA busca un Asesor Comercial de Equipos Médicos para atender las ciudades de San Pedro Sula y Tegucigalpa.",
+  "requisitos": [
+    "Experiencia en ventas consultivas y negociación.",
+    "Experiencia en el sector salud, equipos médicos o ventas B2B, preferiblemente.",
+    "Experiencia en prospección, captación de clientes y cierre de negocios.",
+    "Habilidad para establecer relaciones con médicos, clínicas y hospitales.",
+    "Disponibilidad para realizar visitas y giras de trabajo.",
+    "Interés en el aprendizaje técnico y el uso de herramientas digitales.",
+    "Vehículo propio."
+  ],
+  "beneficios": [
+    "Salario base más comisiones por ventas.",
+    "Potencial de crecimiento económico.",
+    "Capacitación comercial y técnica continua.",
+    "Respaldo de marcas internacionales.",
+    "Desarrollo profesional en tecnología médica."
+  ],
+  "como_aplicar": "Envía tu hoja de vida por correo e indica la ciudad de interés en el asunto. Comunícate por WhatsApp para más información.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499209247",
+  "telefono": "",
+  "correo": "manuel@imecsahonduras.com",
+  "whatsapps": [
+    "50499209247"
+  ],
+  "telefonos": [],
+  "correos": [
+    "manuel@imecsahonduras.com"
+  ],
+  "url_aplicar": ""
+},
+
+    {
+  "id": "ohn-20261215-002",
+  "titulo": "Auxiliar Comercial de Productos Frescos",
+  "empresa": "La Colonia",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "La Colonia busca un Auxiliar Comercial de Productos Frescos para su equipo en Tegucigalpa.",
+  "requisitos": [
+    "Ser pasante universitario o graduado de una licenciatura en Contabilidad, Banca y Finanzas o carreras afines.",
+    "De 1 a 2 años de experiencia en áreas contables.",
+    "Género indistinto.",
+    "Disponibilidad de horario.",
+    "Manejo de sistemas contables, órdenes de compra y facturas.",
+    "Residir en Tegucigalpa.",
+    "Manejo intermedio de Excel.",
+    "Transporte propio, preferiblemente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Comunícate por WhatsApp para más información.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493102143",
+  "telefono": "",
+  "correo": "glagos@lacolonia.com",
+  "whatsapps": [
+    "50493102143"
+  ],
+  "telefonos": [],
+  "correos": [
+    "glagos@lacolonia.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261215-003",
+  "titulo": "Asesor(a) de Ventas en Estética",
+  "empresa": "Microlaser Clínica de Salud Integral",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Microlaser Clínica de Salud Integral busca personal con experiencia en ventas dentro del rubro estético.",
+  "requisitos": [
+    "Experiencia en ventas dentro del rubro estético.",
+    "Habilidades de negociación y cierre de ventas.",
+    "Capacidad para identificar necesidades y recomendar tratamientos.",
+    "Excelente presentación personal y facilidad de comunicación.",
+    "Orientación a resultados.",
+    "Manejo de herramientas digitales.",
+    "Residir en Tegucigalpa."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "admonmicrolaser@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "admonmicrolaser@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261215-004",
+  "titulo": "Coordinador de Ferretería",
+  "empresa": "HERCO",
+  "ciudad": "Juticalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "HERCO busca un Coordinador de Ferretería para su tienda en Juticalpa.",
+  "requisitos": [
+    "Título universitario en carreras comerciales o ingenierías.",
+    "Conocimientos de productos ferreteros, manejo de inventario, Microsoft Office y ventas.",
+    "Habilidades de liderazgo y manejo de personal, gestión del tiempo y resolución de problemas.",
+    "Experiencia en manejo de productos ferreteros."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Completa el formulario de solicitud en línea.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://portal.herco.hn/solicitud-colaborador"
+},
+    
+    {
   "id": "ohn-20261214-145",
   "titulo": "Auxiliar de Validación",
   "empresa": "Empresa confidencial",
