@@ -2,6 +2,78 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261214-011",
+  "titulo": "Supervisor de Canales Especializados",
+  "empresa": "Pinturas Americanas",
+  "ciudad": "Comayagua, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pinturas Americanas busca un Supervisor de Canales Especializados para sus operaciones en Comayagua y Tegucigalpa.",
+  "requisitos": [
+    "Licenciatura en Mercadotecnia, Administración de Empresas o Negocios.",
+    "Experiencia en supervisión de equipos de ventas y gestión comercial.",
+    "Experiencia en ferretería, sector automotriz y retail.",
+    "Conocimiento de estrategias comerciales, cobertura de mercado y desarrollo de canales de venta.",
+    "Disponibilidad de vehículo propio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida a los correos indicados en el anuncio.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "maria.meza@pinturasamericanas.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "maria.meza@pinturasamericanas.com",
+    "monica.lopez@pinturasamericanas.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261214-012",
+  "titulo": "Asesor de Canales Especializados",
+  "empresa": "Pinturas Americanas",
+  "ciudad": "San Pedro Sula, Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Pinturas Americanas busca un Asesor de Canales Especializados para sus operaciones en San Pedro Sula y Tegucigalpa.",
+  "requisitos": [
+    "Bachillerato completo o estudios universitarios en Mercadotecnia, Administración o Negocios.",
+    "Experiencia en ferretería, sector automotriz, retail, prospección, captación y seguimiento de clientes.",
+    "Conocimiento de técnicas de negociación y cierre de ventas.",
+    "Licencia de conducir vigente y disponibilidad para movilizarse."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida a los correos indicados en el anuncio.",
+  "fecha_publicacion": "2026-12-14",
+  "fecha_vencimiento": "2026-12-24",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "maria.meza@pinturasamericanas.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "maria.meza@pinturasamericanas.com",
+    "monica.lopez@pinturasamericanas.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261214-008",
   "titulo": "Docente de Francés",
   "empresa": "Alianza Francesa Tegucigalpa",
