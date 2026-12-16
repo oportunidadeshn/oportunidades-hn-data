@@ -181,6 +181,25 @@
   "whatsapp": "",
   "destacado": false,
   "activo": true
+    },
+
+    {
+  "titulo": "Becas gratuitas de formación tecnológica Oracle University",
+  "organizador": "DIGER y Oracle",
+  "categoria": "Educación y Formación",
+  "ciudad": "Honduras",
+  "modalidad": "Virtual",
+  "fecha_inicio": "2026-12-14",
+  "fecha_fin": "",
+  "hora": "",
+  "lugar": "Oracle MyLearn (en línea)",
+  "descripcion": "DIGER y Oracle ofrecen 20,000 becas de formación tecnológica gratuita para fortalecer las capacidades digitales de los hondureños.",
+  "informacion_participacion": "Inscripciones abiertas desde el 14 de diciembre de 2026. Rutas de formación: computación en la nube; datos e inteligencia artificial; desarrollo de software; y aplicaciones empresariales con Oracle Fusion Cloud. Inscripción en https://mylearn.oracle.com/ou/landing-page/diger. La convocatoria no indica fecha límite.",
+  "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJt6nu6X8t5fD4RaCQbKgBtjhoInRWt2cIq52vwhYs9iSLZUSXcFqTJn8eLgrGgmX4ldlJ6JOPGF4UA70aBcLaupDIsjUGvJ8TPnc_uBGoNE4hQ8LxtUqFoMTK1sFi3suVjPUKWiODVZafw68auzzX1-SorgGdFeV4CD-d-4bGltlj-8UCNP-fWSwublQ/s1536/1001651084.jpg",
+  "enlace": "https://mylearn.oracle.com/ou/landing-page/diger",
+  "whatsapp": "",
+  "destacado": false,
+  "activo": true
     }
   ]
 }
