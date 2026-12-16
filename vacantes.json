@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261216-022",
+  "titulo": "Demostrador(a)",
+  "empresa": "CRC - Career Resource Center",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Medio tiempo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Vacante de demostrador(a) a tiempo parcial en San Pedro Sula. Horario publicado: de 10:00 a. m. a 7:00 p. m.",
+  "requisitos": [
+    "Educación secundaria completa.",
+    "Disponibilidad para trabajar los fines de semana.",
+    "Buena presentación.",
+    "Buena atención al cliente."
+  ],
+  "beneficios": [
+    "IHSS.",
+    "Seguro de vida.",
+    "Salario diario de L 564."
+  ],
+  "como_aplicar": "Envía tu CV e indica tu aspiración salarial, ciudad y la plaza a la que aplicas.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431450656",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50431450656"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261216-017",
   "titulo": "Personal Técnico en Refrigeración",
   "empresa": "Empresa confidencial",
