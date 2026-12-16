@@ -2,6 +2,50 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261215-005",
+  "titulo": "Supervisor de Seguridad Física",
+  "empresa": "C807 Xpress",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Seguridad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "El Supervisor de Seguridad Física realizará inspecciones periódicas en instalaciones, perímetros, accesos y áreas críticas. Elaborará reportes operativos y análisis de riesgos, identificará vulnerabilidades y condiciones inseguras, coordinará investigaciones internas por robos, hurtos o pérdidas, preparará planes de acción correctiva y preventiva, y asignará turnos, rondas y puestos de vigilancia.",
+  "requisitos": [
+    "Carrera técnica o universitaria en Seguridad, Criminología, Administración, Gestión Logística o áreas afines.",
+    "Formación de base militar.",
+    "De 1 a 3 años de experiencia en seguridad física, preferiblemente en entornos corporativos, industriales, comerciales o institucionales.",
+    "Experiencia en supervisión y liderazgo de equipos de guardias de seguridad.",
+    "Conocimiento sólido en el uso, monitoreo y supervisión de sistemas de circuito cerrado de televisión.",
+    "Vehículo propio."
+  ],
+  "beneficios": [
+    "Beneficios de ley.",
+    "Seguro médico privado.",
+    "Línea corporativa.",
+    "Depreciación y combustible según los kilómetros recorridos."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433901654",
+  "telefono": "",
+  "correo": "asistenterhtgu2@c807xpress.com",
+  "whatsapps": [
+    "50433901654"
+  ],
+  "telefonos": [],
+  "correos": [
+    "asistenterhtgu2@c807xpress.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261215-001",
   "titulo": "Asesor Comercial de Equipos Médicos",
   "empresa": "IMECSA",
