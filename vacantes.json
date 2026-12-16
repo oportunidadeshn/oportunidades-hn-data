@@ -2,6 +2,79 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261215-006",
+  "titulo": "Regente",
+  "empresa": "Apomedix",
+  "ciudad": "Tegucigalpa, Comayagüela",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": true,
+  "pasantia": false,
+  "descripcion": "Apomedix busca un(a) profesional en Química y Farmacia para desempeñarse como regente en una de sus sucursales.",
+  "requisitos": [
+    "Ser profesional en Química y Farmacia.",
+    "Disposición para aprender.",
+    "Enfoque en la mejora continua.",
+    "Experiencia no indispensable.",
+    "Vocación de servicio."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Bonificaciones.",
+    "Crecimiento profesional.",
+    "Estabilidad laboral."
+  ],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Usa el asunto: Regente Tegucigalpa.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "yyanes@farmavalue.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "yyanes@farmavalue.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261215-007",
+  "titulo": "Médico General",
+  "empresa": "Apomedix",
+  "ciudad": "Tegucigalpa, Comayagüela",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apomedix busca un(a) Médico General para atender en una de sus sucursales.",
+  "requisitos": [
+    "Colegiación al día.",
+    "Vocación de servicio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Usa el asunto: Médico Tegucigalpa.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "yyanes@farmavalue.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "yyanes@farmavalue.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261215-005",
   "titulo": "Supervisor de Seguridad Física",
   "empresa": "C807 Xpress",
