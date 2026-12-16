@@ -2,6 +2,145 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261216-012",
+  "titulo": "Cajero Suplente",
+  "empresa": "Farmacia Simán",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Farmacia Simán busca Cajero Suplente para cubrir varias sucursales en San Pedro Sula.",
+  "requisitos": [
+    "Poseer título de secundaria.",
+    "Disponibilidad de horarios.",
+    "Disponibilidad para cubrir varias sucursales.",
+    "Residir en San Pedro Sula."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Postúlate en línea mediante el enlace de aplicación.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://e-talent.jobs/trabajo/cajero-suplente-sps-6/"
+},
+{
+  "id": "ohn-20261216-013",
+  "titulo": "Auxiliar de Bodega",
+  "empresa": "Grupo Farsiman",
+  "ciudad": "Choloma, San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza disponible en el Centro de Distribución de Choloma.",
+  "requisitos": [
+    "Disponibilidad de horarios, incluidos fines de semana.",
+    "Residir en Choloma o San Pedro Sula.",
+    "Ser una persona dinámica y tener buena actitud."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Postúlate en línea: ingresa tus datos e identidad, adjunta tu currículum, indica la plaza y responde todas las preguntas. También puedes enviar tu hoja de vida por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433903365",
+  "telefono": "",
+  "correo": "gissel.barralaga@farsiman.com",
+  "whatsapps": [
+    "50433903365"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gissel.barralaga@farsiman.com"
+  ],
+  "url_aplicar": "https://candidato.evaluar.com/auth/autoregister/controlled/ecef08c8-4d28-416d-a669-1e094fb77494"
+},
+{
+  "id": "ohn-20261216-014",
+  "titulo": "Ayudante de Entregas",
+  "empresa": "Grupo Farsiman",
+  "ciudad": "Choloma, San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza disponible en el Centro de Distribución de Choloma.",
+  "requisitos": [
+    "Disponibilidad de horarios, incluidos fines de semana.",
+    "Residir en Choloma o San Pedro Sula.",
+    "Ser una persona dinámica y tener buena actitud."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Postúlate en línea: ingresa tus datos e identidad, adjunta tu currículum, indica la plaza y responde todas las preguntas. También puedes enviar tu hoja de vida por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433903365",
+  "telefono": "",
+  "correo": "gissel.barralaga@farsiman.com",
+  "whatsapps": [
+    "50433903365"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gissel.barralaga@farsiman.com"
+  ],
+  "url_aplicar": "https://candidato.evaluar.com/auth/autoregister/controlled/ecef08c8-4d28-416d-a669-1e094fb77494"
+},
+{
+  "id": "ohn-20261216-015",
+  "titulo": "Conserje Motociclista - Entregas",
+  "empresa": "Grupo Farsiman",
+  "ciudad": "Choloma, San Pedro Sula",
+  "categoria": "Transporte y Distribución",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza de entregas disponible en el Centro de Distribución de Choloma.",
+  "requisitos": [
+    "Disponibilidad de horarios, incluidos fines de semana.",
+    "Residir en Choloma o San Pedro Sula.",
+    "Ser una persona dinámica y tener buena actitud.",
+    "Poseer motocicleta propia y licencia especial vigente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Postúlate en línea: ingresa tus datos e identidad, adjunta tu currículum, indica la plaza y responde todas las preguntas. También puedes enviar tu hoja de vida por correo electrónico o WhatsApp.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433903365",
+  "telefono": "",
+  "correo": "gissel.barralaga@farsiman.com",
+  "whatsapps": [
+    "50433903365"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gissel.barralaga@farsiman.com"
+  ],
+  "url_aplicar": "https://candidato.evaluar.com/auth/autoregister/controlled/ecef08c8-4d28-416d-a669-1e094fb77494"
+},
+    
+    {
   "id": "ohn-20261216-005",
   "titulo": "Encargado de Relaciones Laborales",
   "empresa": "Empresa confidencial",
