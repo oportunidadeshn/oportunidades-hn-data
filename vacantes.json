@@ -2,6 +2,53 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261215-009",
+  "titulo": "Servicio al Cliente, Seguimiento y Control de Calidad",
+  "empresa": "Hospital Quirúrgico Barandillas",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "El Hospital Quirúrgico Barandillas busca una persona organizada, proactiva y orientada a resultados para integrarse a su equipo administrativo en servicio al cliente, seguimiento y control de calidad. El puesto también brinda apoyo en actividades administrativas y operativas.",
+  "requisitos": [
+    "Formación profesional: técnico en Administración o Computación, cursando una licenciatura o carrera afín.",
+    "Mínimo 1 año de experiencia en atención y servicio al cliente.",
+    "Manejo de programas y herramientas informáticas.",
+    "Conocimientos en control y seguimiento de calidad.",
+    "Habilidades de organización, supervisión y resolución de problemas.",
+    "Capacidad para velar por el buen funcionamiento de las diferentes áreas del hospital.",
+    "Excelentes relaciones interpersonales y comunicación efectiva.",
+    "Manejo avanzado de Microsoft Excel.",
+    "Disponibilidad inmediata.",
+    "Residir en San Pedro Sula."
+  ],
+  "beneficios": [
+    "Sueldo competente.",
+    "Beneficios de ley.",
+    "Buen ambiente laboral."
+  ],
+  "como_aplicar": "Envía tu hoja de vida por correo electrónico o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499958030",
+  "telefono": "",
+  "correo": "cmqbarandillas@gmail.com",
+  "whatsapps": [
+    "50499958030"
+  ],
+  "telefonos": [],
+  "correos": [
+    "cmqbarandillas@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261215-008",
   "titulo": "Asesor de Ventas",
   "empresa": "CZ Mobile",
