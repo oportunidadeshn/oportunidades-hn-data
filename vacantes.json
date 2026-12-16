@@ -2,6 +2,83 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261216-003",
+  "titulo": "Gerente de Turno",
+  "empresa": "INTUR (Circle K)",
+  "ciudad": "La Paz",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Circle K, parte de INTUR, busca un Gerente de Turno para su operación en La Paz. La persona seleccionada apoyará la gestión del personal y de las operaciones durante su turno.",
+  "requisitos": [
+    "Graduado o pasante universitario de carreras administrativas.",
+    "Excelente presentación.",
+    "Experiencia en manejo de personal; preferiblemente en el rubro de restaurantes.",
+    "Disponibilidad para trabajar en turnos rotativos y fines de semana."
+  ],
+  "beneficios": [
+    "Capacitación constante.",
+    "Oportunidad de crecimiento.",
+    "Salario competitivo."
+  ],
+  "como_aplicar": "Envía tu currículum por correo electrónico con el asunto: Gerente de Turno La Paz.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "contrataciones@intur.hn",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "contrataciones@intur.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261216-004",
+  "titulo": "Oficial de Atención al Cliente",
+  "empresa": "Distribuciones y Librería Logos",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Distribuciones y Librería Logos busca un Oficial de Atención al Cliente con experiencia en servicio al cliente y ventas.",
+  "requisitos": [
+    "Tener entre 20 y 35 años.",
+    "Secundaria completa.",
+    "Experiencia comprobable en atención al cliente y ventas.",
+    "Ser miembro activo de una iglesia cristiana evangélica.",
+    "Presentar recomendación pastoral.",
+    "Preferiblemente contar con motocicleta o vehículo propio."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida y carta de recomendación pastoral por WhatsApp. Solo se reciben mensajes.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493552347",
+  "telefono": "",
+  "correo": "douglasenocmejia@gmail.com",
+  "whatsapps": [
+    "50493552347"
+  ],
+  "telefonos": [],
+  "correos": [
+    "douglasenocmejia@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261216-001",
   "titulo": "Instructor Técnico e Industrial 2027",
   "empresa": "FUNADEH",
