@@ -2,6 +2,49 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261216-016",
+  "titulo": "Asesor Técnico y de Investigación",
+  "empresa": "Universidad Zamorano",
+  "ciudad": "San Antonio de Oriente",
+  "categoria": "Agricultura y Agroindustria",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar apoyo técnico, operativo y científico en un proyecto de investigación sobre rotación diversificada de cultivos y manejo de residuos vegetales. Participar en el establecimiento, manejo y monitoreo de cultivos y unidades experimentales, la recolección y análisis de datos, y la elaboración de informes técnicos y científicos.",
+  "requisitos": [
+    "Ingeniería Agronómica, Licenciatura en Ciencias Agrícolas o carrera afín, con al menos dos años de experiencia profesional.",
+    "Experiencia en establecimiento, manejo y evaluación de cultivos, actividades de campo o experimentos agrícolas.",
+    "Conocimientos de conservación de suelos y agua, rotación de cultivos y manejo de residuos vegetales.",
+    "Conocimientos básicos de muestreo, monitoreo de variables agronómicas y del suelo, y diseño experimental.",
+    "Manejo de Microsoft Excel y herramientas para procesar y analizar datos.",
+    "Capacidad para organizar información experimental y elaborar informes técnicos.",
+    "Integridad, responsabilidad, iniciativa, organización, comunicación efectiva y capacidad para trabajar en equipo.",
+    "Disposición para realizar trabajo físico en campo, autonomía y cumplimiento de cronogramas."
+  ],
+  "beneficios": [
+    "Rango salarial de L 27,000 a L 32,000.",
+    "Contrato de seis meses, con posibilidad de prórroga según evaluación del desempeño, necesidades del proyecto y disponibilidad presupuestaria.",
+    "Apoyo para transporte y movilización según las actividades de campo."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_vencimiento": "2026-12-26",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "talentohumano@zamorano.edu",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "talentohumano@zamorano.edu"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261216-012",
   "titulo": "Cajero Suplente",
   "empresa": "Farmacia Simán",
