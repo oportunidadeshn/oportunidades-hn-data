@@ -2,6 +2,40 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261215-008",
+  "titulo": "Asesor de Ventas",
+  "empresa": "CZ Mobile",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "CZ Mobile busca un Asesor de Ventas en Tegucigalpa. Busca personas interesadas en la tecnología, con actitud proactiva, disposición para aprender y motivación para formar parte de su equipo.",
+  "requisitos": [
+    "Actitud proactiva.",
+    "Disposición para aprender."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-15",
+  "fecha_vencimiento": "2026-12-25",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "info@czmobilehn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "info@czmobilehn.com",
+    "administracion.tgu@czmobilehn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261215-006",
   "titulo": "Regente",
   "empresa": "Apomedix",
