@@ -2,6 +2,41 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-016",
+  "titulo": "Administrador de Punto de Venta",
+  "empresa": "Corona",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar la operación comercial y administrativa de la tienda, impulsar el crecimiento del punto de venta y asegurar una experiencia de servicio excepcional. Salario base de L 20,200 mensuales, más comisión variable por cumplimiento de ventas. Contrato a término indefinido.",
+  "requisitos": [
+    "Profesional en Administración de Empresas, Mercadeo, Ingeniería Industrial o carreras afines.",
+    "Mínimo 3 años de experiencia liderando tiendas, puntos de venta o unidades de negocio.",
+    "Experiencia en manejo de equipos comerciales e indicadores de gestión.",
+    "Se valorará experiencia en retail, ferretería, construcción, acabados o mobiliario.",
+    "Liderazgo comercial, orientación al cumplimiento de metas y capacidad para gestionar equipos."
+  ],
+  "beneficios": [
+    "Comisión variable por cumplimiento de ventas."
+  ],
+  "como_aplicar": "Postúlate mediante el enlace de aplicación.",  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://www.magneto365.com/co/empresas/corona/empleos/administrador-de-punto-de-ventas-tegucigalpa-1189796"
+},
+    
+    {
   "id": "ohn-20261217-015",
   "titulo": "Jefe de Calidad",
   "empresa": "Empresa confidencial",
