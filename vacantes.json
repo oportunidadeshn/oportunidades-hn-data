@@ -2,6 +2,81 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-003",
+  "titulo": "Ingeniero Civil",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Se busca Ingeniero(a) Civil para participar en proyectos de construcción, elaboración de presupuestos, supervisión y ejecución de obras, y visitas de campo.",
+  "requisitos": [
+    "Título de Ingeniería Civil",
+    "Dominio de AutoCAD y SketchUp",
+    "Mínimo 2 años de experiencia en construcción, supervisión, presupuestos o proyectos de obra civil",
+    "Experiencia en elaboración de presupuestos y análisis de costos",
+    "Experiencia en cuantificación de materiales",
+    "Capacidad para interpretar planos arquitectónicos y estructurales",
+    "Experiencia en levantamientos técnicos y visitas de campo",
+    "Habilidades de análisis, resolución de problemas, organización y atención al detalle",
+    "Excelente comunicación con clientes y equipos de trabajo",
+    "Capacidad para trabajar de manera independiente y orientado a resultados"
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-27",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "serviciosgeneralesshn.soluciones@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "serviciosgeneralesshn.soluciones@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    {
+  "id": "ohn-20261217-002",
+  "titulo": "Técnico Instalador de Puertas y Ventanas de Vidrio",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Se solicitan técnicos instaladores de puertas y ventanas de vidrio con perfilado. El trabajo es por obra, con pago por proyecto realizado y actividad constante durante todo el año. Se requiere experiencia comprobable.",
+  "requisitos": [
+    "Experiencia comprobable en instalación de puertas y ventanas de vidrio con perfilado"
+  ],
+  "beneficios": [
+    "Trabajo constante durante todo el año",
+    "Oportunidad de crecimiento profesional"
+  ],
+  "como_aplicar": "Comunícate por WhatsApp para postularte.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-27",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431727937",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50431727937"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+    },
+    
+    {
   "id": "ohn-20261215-060752-146",
   "titulo": "Remote Junior Amazon Operations Associate (Seller Central, FBA, AI) - Full-Time",
   "empresa": "Verdica (Kasha Nutrition Inc.)",
