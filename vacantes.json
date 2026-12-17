@@ -2,6 +2,42 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-015",
+  "titulo": "Jefe de Calidad",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Canal Seco, Comayagua",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Liderar el control y aseguramiento de calidad durante las etapas de instalación de un proyecto de energía solar fotovoltaica, promoviendo la mejora continua y el cumplimiento de los estándares técnicos y constructivos.",
+  "requisitos": [
+    "Profesional de Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Industrial o carreras afines.",
+    "Experiencia en gestión, control y aseguramiento de calidad en proyectos de energía solar fotovoltaica.",
+    "Experiencia comprobada en inspección y supervisión de instalación de estructuras, equipos y paneles solares.",
+    "Conocimientos de sistemas de gestión de calidad, control documental y elaboración de procedimientos.",
+    "Experiencia en auditorías, inspecciones y verificación del cumplimiento de especificaciones técnicas y planos.",
+    "Habilidades de liderazgo, análisis, toma de decisiones y resolución de problemas.",
+    "Orientación al cumplimiento de estándares de calidad, normativas aplicables y requisitos del cliente."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-27",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50499205033",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": ["50499205033"],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261217-004",
   "titulo": "Programador SAP",
   "empresa": "El Yagüala S. A. de C. V.",
