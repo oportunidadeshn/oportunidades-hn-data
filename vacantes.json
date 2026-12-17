@@ -2,6 +2,41 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-001",
+  "titulo": "Guardia de Seguridad",
+  "empresa": "PSC Security Solutions",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Seguridad",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "PSC Security Solutions busca guardia de seguridad para Tegucigalpa. Se requiere experiencia en seguridad y disponibilidad inmediata.",
+  "requisitos": [
+    "Edad entre 21 y 45 años",
+    "Saber leer y escribir",
+    "Experiencia en seguridad",
+    "Disponibilidad inmediata"
+  ],
+  "beneficios": [],
+  "como_aplicar": "Comunícate por WhatsApp y presenta tu hoja de vida, antecedentes penales y policiales, y un croquis de tu lugar de residencia.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-27",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50493624880",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50493624880"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261216-023",
   "titulo": "Oficial de Talento Humano: Compensaciones y Beneficios",
   "empresa": "Hospital Católico Universitario Nuestra Señora de Suyapa",
