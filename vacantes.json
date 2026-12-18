@@ -2,6 +2,47 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-017",
+  "titulo": "Asesor Comercial de Proyectos",
+  "empresa": "Corona",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Desarrollar clientes y gestionar ventas en campo, fortaleciendo la relación con ferreterías, distribuidores y proyectos. Brindar asesoría sobre el portafolio, dar seguimiento a clientes y oportunidades mediante CRM, analizar el mercado y acompañar procesos de postventa. Salario de L 20,000 a L 21,000 mensuales, más comisión variable del 30% del salario, con tope del 35%. Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m. y sábados de 9:00 a. m. a 1:00 p. m.",
+  "requisitos": [
+    "Profesional en Ingeniería Industrial, Administración de Empresas, Economía o carreras afines.",
+    "Mínimo 1 año de experiencia en ventas del sector real o de consumo masivo, con manejo de clientes y canales de distribución.",
+    "Experiencia en desarrollo de negocios, negociación y cumplimiento de indicadores comerciales.",
+    "Vehículo propio y licencia de conducir vigente.",
+    "Disponibilidad para trabajar 100% en campo.",
+    "Habilidades para cumplir presupuestos de ventas, identificar oportunidades y asegurar la exhibición de productos en puntos de venta."
+  ],
+  "beneficios": [
+    "Seguro de vida.",
+    "Viáticos.",
+    "Bonificaciones de ley.",
+    "Compensación variable basada en resultados.",
+    "Oportunidades de desarrollo y crecimiento profesional."
+  ],
+  "como_aplicar": "Postúlate mediante el enlace de aplicación antes del 21 de diciembre de 2026.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-21",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": "https://www.magneto365.com/co/empresas/corona/empleos/asesor-comercial-de-proyectos-san-pedro-sula-1189808"
+},
+    
+    {
   "id": "ohn-20261217-016",
   "titulo": "Administrador de Punto de Venta",
   "empresa": "Corona",
