@@ -2,6 +2,40 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261217-018",
+  "titulo": "Jefe de Bodega",
+  "empresa": "UNLIMITED",
+  "ciudad": "Tegucigalpa, San Pedro Sula",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "UNLIMITED busca un Jefe de Bodega para sus operaciones en Tegucigalpa y San Pedro Sula.",
+  "requisitos": [
+    "Ser mayor de edad.",
+    "Secundaria completa o noveno grado.",
+    "Experiencia en bodega o almacén.",
+    "El anuncio indica sexo masculino.",
+    "Ser una persona dinámica y responsable."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2026-12-27",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50498510101",
+  "telefono": "",
+  "correo": "reclutamientogbtgu@gmail.com",
+  "whatsapps": ["50498510101"],
+  "telefonos": [],
+  "correos": ["reclutamientogbtgu@gmail.com"],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261217-017",
   "titulo": "Asesor Comercial de Proyectos",
   "empresa": "Corona",
