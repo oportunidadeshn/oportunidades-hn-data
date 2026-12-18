@@ -2,6 +2,171 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261218-011",
+  "titulo": "Docente de Matemáticas",
+  "empresa": "Cadmus Academies Bilingual Schools",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto docente en Cadmus Academies 01, Residencial Plaza, Tegucigalpa. Calendario nacional de febrero a noviembre.",
+  "requisitos": [
+    "Ser egresado de la UNAH o la UPNFM.",
+    "Inglés avanzado.",
+    "De 1 a 2 años de experiencia."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@cadmusacademies.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@cadmusacademies.org"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-012",
+  "titulo": "Docente de Ciencias Naturales",
+  "empresa": "Cadmus Academies Bilingual Schools",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto docente en Cadmus Academies 01, Residencial Plaza, Tegucigalpa. Calendario nacional de febrero a noviembre.",
+  "requisitos": [
+    "Ser egresado de la UNAH o la UPNFM en carreras afines.",
+    "Inglés avanzado.",
+    "De 1 a 2 años de experiencia."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@cadmusacademies.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@cadmusacademies.org"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-013",
+  "titulo": "Docente de Inglés",
+  "empresa": "Cadmus Academies Bilingual Schools",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto docente en Cadmus Academies 01, Residencial Plaza, Tegucigalpa. Calendario nacional de febrero a noviembre.",
+  "requisitos": [
+    "Ser egresado de la UNAH o la UPNFM.",
+    "Inglés avanzado.",
+    "De 1 a 2 años de experiencia."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@cadmusacademies.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@cadmusacademies.org"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-014",
+  "titulo": "Docente de Ciencias Sociales",
+  "empresa": "Cadmus Academies Bilingual Schools",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Plaza temporal de docencia en Cadmus Academies 01, Residencial Plaza, Tegucigalpa. Calendario nacional de febrero a noviembre.",
+  "requisitos": [
+    "Ser egresado de la UPNFM o la UNAH en carreras afines.",
+    "De 1 a 2 años de experiencia."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@cadmusacademies.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@cadmusacademies.org"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-015",
+  "titulo": "Asistente de Preescolar",
+  "empresa": "Cadmus Academies Bilingual Schools",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Puesto de asistente de preescolar en Cadmus Academies 01, Residencial Plaza, Tegucigalpa. Calendario nacional de febrero a noviembre.",
+  "requisitos": [
+    "Ser egresado de la UNAH o la UPNFM en carreras afines.",
+    "Un año de experiencia.",
+    "Inglés avanzado."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@cadmusacademies.org",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@cadmusacademies.org"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261218-002",
   "titulo": "Coordinador Académico",
   "empresa": "Universidad Cristiana Evangélica Nuevo Milenio (UCENM)",
