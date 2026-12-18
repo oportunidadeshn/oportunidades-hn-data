@@ -2,6 +2,340 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261218-002",
+  "titulo": "Coordinador Académico",
+  "empresa": "Universidad Cristiana Evangélica Nuevo Milenio (UCENM)",
+  "ciudad": "Tocoa",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Coordinar actividades académicas y administrativas en el sector educativo.",
+  "requisitos": [
+    "Licenciatura en Pedagogía o carrera afín.",
+    "Experiencia profesional mínima de 3 años.",
+    "Experiencia mínima de 1 año en puestos administrativos, preferiblemente en el sector educativo.",
+    "Disponibilidad de horarios.",
+    "Residir en Tocoa, Colón, o zonas aledañas."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV e indica en el asunto: Coordinador Académico Tocoa.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495596009",
+  "telefono": "50425655555",
+  "correo": "direccion.rrhh@ucenm.edu.hn",
+  "whatsapps": [
+    "50495596009"
+  ],
+  "telefonos": [
+    "50425655555"
+  ],
+  "correos": [
+    "direccion.rrhh@ucenm.edu.hn"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-003",
+  "titulo": "Enfermera Auxiliar",
+  "empresa": "Compañía Azucarera Chumbagua",
+  "ciudad": "San Marcos",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar atención de enfermería auxiliar en clínicas, hospitales o atención al paciente.",
+  "requisitos": [
+    "Título de Auxiliar de Enfermería.",
+    "Experiencia mínima de 1 año en clínicas, hospitales o atención al paciente.",
+    "Conocimiento en toma de signos vitales, administración de medicamentos, curaciones y normas de bioseguridad.",
+    "Disponibilidad de horario, incluyendo turnos rotativos.",
+    "Responsabilidad, trato humano y disposición para trabajar en equipo."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida o comunícate por el medio indicado.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431855875",
+  "telefono": "",
+  "correo": "reclutamiento@chumbagua.com",
+  "whatsapps": [
+    "50431855875"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@chumbagua.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-004",
+  "titulo": "Cajera",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Puerto Cortés",
+  "categoria": "Contabilidad y Finanzas",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar cobros y atender a los clientes en caja.",
+  "requisitos": [
+    "Experiencia en manejo de caja y atención al cliente.",
+    "Conocimiento de cobros en efectivo y con tarjetas.",
+    "Manejo básico de computadora y sistema POS.",
+    "Experiencia en facturación y cierres de caja.",
+    "Ser una persona honesta, responsable, puntual y organizada.",
+    "Buena actitud y facilidad de comunicación.",
+    "Residir en Puerto Cortés.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por WhatsApp.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50498353483",
+  "telefono": "",
+  "correo": "",
+  "whatsapps": [
+    "50498353483"
+  ],
+  "telefonos": [],
+  "correos": [],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-005",
+  "titulo": "Médico",
+  "empresa": "Compañía Azucarera Chumbagua",
+  "ciudad": "San Marcos",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Brindar atención médica general y evaluar pacientes.",
+  "requisitos": [
+    "Título universitario en Medicina General.",
+    "Experiencia en atención y evaluación de pacientes.",
+    "Conocimientos en atención primaria y medicina preventiva.",
+    "Excelentes habilidades de comunicación y atención al paciente.",
+    "Responsabilidad, compromiso y vocación de servicio.",
+    "Disponibilidad de horario."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida o comunícate por el medio indicado.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431855875",
+  "telefono": "",
+  "correo": "reclutamiento@chumbagua.com",
+  "whatsapps": [
+    "50431855875"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@chumbagua.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-006",
+  "titulo": "Subgerente Administrativo",
+  "empresa": "Mega Fardos",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Administración y Oficina",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar la gestión de tiendas, ventas y personal.",
+  "requisitos": [
+    "Edad entre 25 y 35 años.",
+    "Secundaria completa o ser pasante universitario de Administración de Empresas o carrera afín.",
+    "Documentación en regla.",
+    "Experiencia en manejo de tiendas, ventas y personal.",
+    "Experiencia comprobable mínima de 1 año.",
+    "Disponibilidad de horarios.",
+    "Residir en Tegucigalpa.",
+    "Capacidad para trabajar en equipo y bajo presión.",
+    "El anuncio solicita personal femenino."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494067353",
+  "telefono": "",
+  "correo": "rrhhzcentro@megafardos.net",
+  "whatsapps": [
+    "50494067353"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhhzcentro@megafardos.net"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-007",
+  "titulo": "Asistente de Cafetería",
+  "empresa": "Compañía Azucarera Chumbagua",
+  "ciudad": "San Marcos",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Apoyar las actividades de servicio y atención en cafetería.",
+  "requisitos": [
+    "Bachillerato en Informática.",
+    "Buena actitud de atención al cliente.",
+    "Disponibilidad de horario.",
+    "Experiencia previa en cafetería o supermercados.",
+    "Responsabilidad y compromiso."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu hoja de vida o comunícate por el medio indicado.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431855875",
+  "telefono": "",
+  "correo": "reclutamiento@chumbagua.com",
+  "whatsapps": [
+    "50431855875"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@chumbagua.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-008",
+  "titulo": "Práctica Profesional en Cuentas y Medios",
+  "empresa": "Ogilvy",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": true,
+  "pasantia": true,
+  "descripcion": "Ogilvy ofrece prácticas profesionales en las áreas de Cuentas y Medios.",
+  "requisitos": [
+    "Ser pasante de Mercadotecnia, Publicidad o carreras afines.",
+    "Para el área de Cuentas: excelentes relaciones interpersonales y habilidades de comunicación; organización, atención al detalle y buena gestión del tiempo; excelente ortografía, redacción y criterio visual; manejo intermedio de Excel y PowerPoint; buena presentación y disponibilidad inmediata.",
+    "Para el área de Medios: perfil analítico e interés por la estadística; manejo de Excel de nivel intermedio a avanzado; excelente organización, seguimiento y control de tiempos; buena presentación, habilidades de comunicación y disponibilidad inmediata."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "eileen.moncada@ogilvy.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "eileen.moncada@ogilvy.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-009",
+  "titulo": "Práctica Profesional en Marketing, Comercial y Eventos",
+  "empresa": "Televicentro",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": true,
+  "pasantia": true,
+  "descripcion": "Oportunidad de práctica profesional para estudiantes de Mercadotecnia en las áreas de marketing, comercial, digital y eventos.",
+  "requisitos": [
+    "Ser estudiante de Mercadotecnia.",
+    "Enviar hoja de vida."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "seleccion@televicentro.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "seleccion@televicentro.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261218-010",
+  "titulo": "Personal Docente",
+  "empresa": "Complejo Educativo Nazareth",
+  "ciudad": "Comayagua",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Incorporar profesionales al equipo docente de las instituciones educativas Nazareth en Comayagua.",
+  "requisitos": [
+    "Se requieren profesionales en las siguientes áreas: Enseñanza del Idioma Inglés; Matemáticas o Ingeniería Bilingüe; Ciencias Naturales; Informática o Ingeniería en Sistemas (bilingüe); Enseñanza del Español; profesionales universitarios con dominio del idioma inglés; y Educación Musical."
+  ],
+  "beneficios": [
+    "Seguro Social, INPREMA y demás beneficios de ley.",
+    "Remuneración mensual de L 24,000.00; el anuncio indica que incluye salario mensual y derechos laborales."
+  ],
+  "como_aplicar": "Envía tu hoja de vida por correo.",
+  "fecha_publicacion": "2026-12-18",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433672018",
+  "telefono": "50427720447",
+  "correo": "liceojesusdenazareth0301@gmail.com",
+  "whatsapps": [
+    "50433672018"
+  ],
+  "telefonos": [
+    "50427720447"
+  ],
+  "correos": [
+    "liceojesusdenazareth0301@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261218-001",
   "titulo": "Oficial de Comunidades y Redes",
   "empresa": "Hospital Católico Universitario Nuestra Señora de Suyapa",
