@@ -2,6 +2,45 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261219-001",
+  "titulo": "Asesor de Televentas",
+  "empresa": "Contact Center CCS",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Realizar televentas de tarjetas de crédito y préstamos.",
+  "requisitos": [
+    "Experiencia en televentas de tarjetas de crédito y préstamos.",
+    "Manejo de paquetes de Microsoft Office.",
+    "Disponibilidad de horario.",
+    "Capacidad para trabajar bajo presión.",
+    "Facilidad de expresión.",
+    "Puntualidad y disciplina."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Comunícate por teléfono o WhatsApp para postularte.",
+  "fecha_publicacion": "2026-12-19",
+  "fecha_vencimiento": "2026-12-29",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50433095444",
+  "telefono": "50422426540",
+  "correo": "",
+  "whatsapps": [
+    "50433095444"
+  ],
+  "telefonos": [
+    "50422426540"
+  ],
+  "correos": [],
+  "url_aplicar": "https://www.contactcenterccs.hn"
+},
+    
+    {
   "id": "ohn-20261218-011",
   "titulo": "Docente de Matemáticas",
   "empresa": "Cadmus Academies Bilingual Schools",
