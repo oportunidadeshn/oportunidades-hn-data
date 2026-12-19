@@ -2,6 +2,75 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261219-002",
+  "titulo": "Directora Académica",
+  "empresa": "CEFocARH-SUR",
+  "ciudad": "San Marcos, Tocoa, Roatán",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Dirigir el área académica del Centro de Formación y Capacitación de Recursos Humanos del Sur, enfocado en la formación de futuros auxiliares de enfermería.",
+  "requisitos": [
+    "Licenciatura en Enfermería.",
+    "Diplomado en Educación Superior finalizado o en curso.",
+    "Cinco años de experiencia comprobada.",
+    "Documentación al día."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+  "fecha_publicacion": "2026-12-19",
+  "fecha_vencimiento": "2026-12-29",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "cefocarhsur5@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "cefocarhsur5@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+{
+  "id": "ohn-20261219-003",
+  "titulo": "Docente de Enfermería",
+  "empresa": "CEFocARH-SUR",
+  "ciudad": "San Marcos, Tocoa, Roatán",
+  "categoria": "Educación",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Enseñar y formar a futuros auxiliares de enfermería.",
+  "requisitos": [
+    "Licenciatura en Enfermería.",
+    "Diplomado en Educación Superior finalizado o en curso.",
+    "De 1 a 3 años de experiencia.",
+    "Documentación al día."
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+  "fecha_publicacion": "2026-12-19",
+  "fecha_vencimiento": "2026-12-29",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "cefocarhsur5@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "cefocarhsur5@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261219-001",
   "titulo": "Asesor de Televentas",
   "empresa": "Contact Center CCS",
@@ -37,7 +106,7 @@
     "50422426540"
   ],
   "correos": [],
-  "url_aplicar": "https://www.contactcenterccs.hn"
+  "url_aplicar": ""
 },
     
     {
