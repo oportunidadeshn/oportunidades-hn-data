@@ -2,6 +2,76 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-014",
+      "titulo": "Analista de Créditos",
+      "empresa": "Banco de Occidente",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Analizar y revisar la capacidad de pago de personas naturales o jurídicas para determinar si pueden recibir un producto crediticio y, cuando sean elegibles, definir si es posible aumentar el monto del crédito y visualizar otros riesgos asociados.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas, Economía, Finanzas o carreras afines.",
+        "Experiencia en análisis financiero y finanzas corporativas, análisis estadístico, tecnología de información y créditos empresariales y de personas.",
+        "Manejo intermedio de paquetes de Microsoft Office.",
+        "Conocimiento de riesgos crediticios y dominio en la elaboración y comprensión de estados financieros.",
+        "Orientación al cliente interno y externo, orientación a resultados con calidad, productividad, adaptación a cambios del entorno, cumplimiento de normas, innovación y creatividad."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhh@bancocci.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhh@bancocci.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261221-015",
+      "titulo": "Supervisor de Proyectos",
+      "empresa": "EXTRUM",
+      "ciudad": "Choloma",
+      "categoria": "Ingeniería, Arquitectura y Construcción",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "EXTRUM busca un Supervisor de Proyectos para Choloma. El perfil requiere experiencia en proyectos de construcción industrial y en elaboración, cotización y seguimiento de presupuestos de proyectos.",
+      "requisitos": [
+        "Ingeniería Eléctrica o carrera afín.",
+        "Experiencia mínima de 2 años en entornos de proyectos de construcción industrial.",
+        "Dominio de inglés intermedio.",
+        "Experiencia en elaboración, cotización y seguimiento de presupuesto de proyectos.",
+        "Conocimiento de programas de diseño."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "gestionhumana@extrum.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "gestionhumana@extrum.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-013",
       "titulo": "Programador Nivel 1",
       "empresa": "Grupo Chamer, S.A. de C.V.",
