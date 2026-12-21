@@ -2,6 +2,43 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-021",
+      "titulo": "Operador de Equipo Pesado",
+      "empresa": "INVEMA",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Operar equipo pesado para compactar hierro mediante cizallas compactadoras, y manejar montacargas, grúas, Bobcat y cargadora frontal 930 según se requiera. Elaborar reportes de producción y registrar paros programados y no programados.",
+      "requisitos": [
+        "Mínimo 1 año de experiencia en operación de equipo pesado.",
+        "Disponibilidad de horarios.",
+        "Residir en la zona y contar con transporte propio.",
+        "Responsabilidad y compromiso con la seguridad industrial."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida mediante el botón de correo o comunícate por WhatsApp.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494352656",
+      "telefono": "",
+      "correo": "reclutamiento@invemacorp.com",
+      "whatsapps": [
+        "50494352656"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@invemacorp.com",
+        "rrhh@invemacorp.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-020",
       "titulo": "Coordinadora de Contenido Digital y Redes",
       "empresa": "The Bra Guru",
