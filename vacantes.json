@@ -2,6 +2,45 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-016",
+      "titulo": "Procurador(a) Legal",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Choloma, San Pedro Sula",
+      "categoria": "Legal",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Se busca profesional del Derecho para gestionar trámites administrativos, revisar y elaborar contratos, y dar seguimiento a casos legales. Salario inicial: L 25,000 mensuales.",
+      "requisitos": [
+        "Graduado universitario de la carrera de Derecho.",
+        "Abogado debidamente colegiado.",
+        "Experiencia mínima de 1 año en puestos similares.",
+        "Experiencia en gestión de trámites administrativos.",
+        "Conocimientos en revisión y elaboración de contratos.",
+        "Experiencia en seguimiento de casos legales.",
+        "Contar con vehículo propio.",
+        "Residir en Choloma o San Pedro Sula.",
+        "Vacante disponible para ambos géneros."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida en formato PDF mediante el botón de correo. Asunto: Procurador Legal. Postúlate únicamente si cumples con los requisitos.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "asesorlaboral@ccich.org",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "asesorlaboral@ccich.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-014",
       "titulo": "Analista de Créditos",
       "empresa": "Banco de Occidente",
