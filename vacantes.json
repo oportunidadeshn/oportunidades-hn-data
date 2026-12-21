@@ -2,6 +2,40 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-022",
+      "titulo": "Ejecutivo de Negocios",
+      "empresa": "BANHCAFE",
+      "ciudad": "Comayagua",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestionar y desarrollar negocios financieros, ofreciendo productos y servicios a clientes de la institución.",
+      "requisitos": [
+        "Graduado en Licenciatura en Administración de Empresas, Banca y Finanzas, Ingeniería en Agronomía, Ingeniería Industrial o carreras afines.",
+        "Experiencia mínima de 2 años como Oficial de Créditos, Ejecutivo de Negocios en instituciones financieras o puestos similares.",
+        "Habilidades numéricas y analíticas.",
+        "Manejo de vehículo mecánico (indispensable)."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "alizardo@banhcafe.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "alizardo@banhcafe.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-021",
       "titulo": "Operador de Equipo Pesado",
       "empresa": "INVEMA",
