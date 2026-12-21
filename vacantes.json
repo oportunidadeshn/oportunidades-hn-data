@@ -2,6 +2,44 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-023",
+      "titulo": "Secretaria Médica",
+      "empresa": "Hospital Clínicas San Jorge",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Brindar atención cordial y oportuna a pacientes y médicos, gestionar citas médicas y agendas, atender llamadas y consultas, organizar expedientes y documentación médica, apoyar actividades administrativas y mantener la confidencialidad de la información de los pacientes.",
+      "requisitos": [
+        "Título de Bachiller en Administración, Secretariado o carrera afín.",
+        "Experiencia en puestos de secretariado, preferiblemente en el área médica.",
+        "Manejo de Microsoft Office.",
+        "Excelente presentación personal.",
+        "Habilidades de comunicación y atención al paciente.",
+        "Organización, responsabilidad y trabajo en equipo.",
+        "Capacidad para manejar información confidencial.",
+        "Disponibilidad de horarios."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida actualizada mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamiento@sanjorge.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@sanjorge.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-022",
       "titulo": "Ejecutivo de Negocios",
       "empresa": "BANHCAFE",
