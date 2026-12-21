@@ -2,9 +2,55 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-012",
+      "titulo": "Auditor Senior",
+      "empresa": "AC Talentos",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar auditorías e inventarios en empresas de rubros industriales, ferreteros, retail o farmacéuticos. La plaza ofrece salario fijo mensual de L 25,000 a L 28,000, horario de lunes a viernes de 8:00 a. m. a 5:00 p. m. y sábados de 8:00 a. m. a 12:00 p. m. Requiere disponibilidad para trabajo de campo y viajes constantes, con pernocta de hasta tres días. La empresa cubre el 100 % del transporte y los viáticos de viaje.",
+      "requisitos": [
+        "Estudios universitarios avanzados o título en Contaduría Pública, Finanzas, Administración o carreras afines.",
+        "Sólida trayectoria en auditoría e inventarios en rubros industriales, ferreteros, retail o farmacéuticos.",
+        "Estabilidad laboral comprobable, con permanencia de 2 a 3 años por empresa.",
+        "No se considerarán perfiles cuya experiencia provenga de bancos o financieras.",
+        "Manejo indispensable de SAP y Excel intermedio-avanzado.",
+        "Conocimiento y control de procesos logísticos y administrativos.",
+        "Disponibilidad total para trabajo de campo y viajes constantes, con pernocta de hasta 3 días."
+      ],
+      "beneficios": [
+        "Todas las prestaciones de ley.",
+        "Seguro de vida.",
+        "Seguro de gastos médicos.",
+        "Uniformes.",
+        "Descuentos corporativos.",
+        "Transporte y viáticos de viaje cubiertos al 100 %."
+      ],
+      "como_aplicar": "Envía tu CV mediante WhatsApp o correo electrónico.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433403419",
+      "telefono": "",
+      "correo": "reclutamiento.hn@actalentosca.com",
+      "whatsapps": [
+        "50433403419"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento.hn@actalentosca.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-002",
       "titulo": "Desarrollador de Negocios",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -40,7 +86,7 @@
     {
       "id": "ohn-20261221-003",
       "titulo": "Supervisor de Ventas",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -76,7 +122,7 @@
     {
       "id": "ohn-20261221-004",
       "titulo": "Asesor de Ventas de Repuestos para Motocicletas",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -113,7 +159,7 @@
     {
       "id": "ohn-20261221-005",
       "titulo": "Asesor de Ventas de Motocicletas",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -149,7 +195,7 @@
     {
       "id": "ohn-20261221-006",
       "titulo": "Analista de Compras",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "Tegucigalpa",
       "categoria": "Logística, Compras y Cadena de Suministro",
       "modalidad": "Presencial",
@@ -189,7 +235,7 @@
     {
       "id": "ohn-20261221-007",
       "titulo": "Ejecutivo de Ventas Logísticas",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -224,7 +270,7 @@
     {
       "id": "ohn-20261221-008",
       "titulo": "Subgerente de Restaurante",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "San Pedro Sula",
       "categoria": "Turismo, Hotelería y Gastronomía",
       "modalidad": "Presencial",
@@ -263,7 +309,7 @@
     {
       "id": "ohn-20261221-009",
       "titulo": "Key Account Executive",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "La Ceiba",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
@@ -299,7 +345,7 @@
     {
       "id": "ohn-20261221-010",
       "titulo": "Oficial de Negocios PYME",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "El Progreso, Choloma, San Pedro Sula, Puerto Cortés, Siguatepeque, Comayagua, Tegucigalpa",
       "categoria": "Banca, Seguros y Servicios Financieros",
       "modalidad": "Presencial",
@@ -319,7 +365,7 @@
       "beneficios": [],
       "como_aplicar": "Envía tu CV mediante WhatsApp.",
       "fecha_publicacion": "2026-12-21",
-      "fecha_vencimiento": "2026-12-31",
+      "fecha_vencimiento": "2027-01-20",
       "destacada": false,
       "destacada_hasta": "",
       "activa": true,
@@ -336,7 +382,7 @@
     {
       "id": "ohn-20261221-011",
       "titulo": "Jefe de Ventas Mayoreo",
-      "empresa": "Empresa confidencial",
+      "empresa": "AC Talentos",
       "ciudad": "Tegucigalpa",
       "categoria": "Ventas y Comercial",
       "modalidad": "Presencial",
