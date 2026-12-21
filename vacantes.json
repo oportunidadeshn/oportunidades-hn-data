@@ -2,6 +2,47 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-013",
+      "titulo": "Programador Nivel 1",
+      "empresa": "Grupo Chamer, S.A. de C.V.",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Programador para el área de Sistemas. Trabajará junto al Jefe de IT y colaborará con analistas y jefes de sistemas en el diseño, desarrollo, prueba, despliegue y documentación de soluciones de software. Las tecnologías indicadas son ASP.NET, C# MVC, .NET Core, Angular, Laravel, XAF DevExpress, SQL, Crystal Reports, SAP HANA, SAP Business One e inteligencia artificial.",
+      "requisitos": [
+        "Educación superior en Ingeniería en Sistemas o carrera afín.",
+        "Menos de 2 años de experiencia; la oportunidad está dirigida a quienes desean dar sus primeros pasos profesionales.",
+        "Inglés y manejo de herramientas de ofimática a nivel intermedio.",
+        "Conocimientos de inteligencia artificial y su aplicación en el desarrollo de software.",
+        "Capacidad analítica, trabajo en equipo, planificación y habilidad para trabajar bajo presión.",
+        "Disponibilidad para movilizarse dentro de la ciudad.",
+        "Puntualidad, honradez, perseverancia, respeto y disposición para aprender."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de ley.",
+        "Oportunidad de crecimiento profesional."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo. Asunto: Programador Nivel 1.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "bolsadeempleo@grupochamer.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "bolsadeempleo@grupochamer.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-012",
       "titulo": "Auditor Senior",
       "empresa": "AC Talentos",
