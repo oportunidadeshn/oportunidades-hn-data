@@ -2,6 +2,44 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-017",
+      "titulo": "Asistente Administrativa y de Comunicación",
+      "empresa": "TRANSMACAH S. de R.L. de C.V.",
+      "ciudad": "La Lima",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Brindar apoyo administrativo a Gerencia General, atender clientes y proveedores, administrar y actualizar las redes sociales de la empresa, diseñar y crear contenido publicitario y promocional, y dar seguimiento a cotizaciones y oportunidades de negocio.",
+      "requisitos": [
+        "Estudiante de Administración de Empresas, Contabilidad o carrera afín.",
+        "Experiencia laboral deseable.",
+        "Buenas relaciones interpersonales.",
+        "Persona organizada, responsable, honesta, proactiva y creativa.",
+        "Dominio de Word y Excel.",
+        "Preferiblemente, manejo de Canva."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum mediante el botón de correo o WhatsApp.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495314567",
+      "telefono": "",
+      "correo": "serviciostransmacah@gmail.com",
+      "whatsapps": [
+        "50495314567"
+      ],
+      "telefonos": [],
+      "correos": [
+        "serviciostransmacah@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-016",
       "titulo": "Procurador(a) Legal",
       "empresa": "Empresa confidencial",
