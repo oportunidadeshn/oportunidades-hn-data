@@ -2,6 +2,41 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-020",
+      "titulo": "Coordinadora de Contenido Digital y Redes",
+      "empresa": "The Bra Guru",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Marketing, Comunicación y Diseño",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestionar redes sociales y campañas publicitarias, planificar calendarios de contenido y redactar textos creativos y persuasivos. El puesto se orienta a contenido relacionado con estilo e imagen personal.",
+      "requisitos": [
+        "Licenciatura en Comunicación y Medios, Marketing Digital, Diseño Gráfico o carreras afines.",
+        "Experiencia comprobada en gestión de campañas publicitarias en redes sociales.",
+        "Experiencia en planificación de calendarios de contenido y redacción de textos creativos y persuasivos.",
+        "Manejo intermedio o avanzado de Lightroom, CapCut e Illustrator.",
+        "Pasión por las tendencias de estilo e imagen personal."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV y portafolio mediante el botón de correo. Asunto: Coordinadora de Contenido Digital y Redes.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhh@thebraguru.store",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhh@thebraguru.store"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-019",
       "titulo": "Edecán de Tienda",
       "empresa": "HERCO",
