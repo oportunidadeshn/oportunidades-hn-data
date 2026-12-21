@@ -2,6 +2,97 @@
   "actualizado": "2026-12-05",
   "vacantes": [
 {
+  "id": "ohn-20261221-092318-156",
+  "titulo": "Supervisor Operativo",
+  "empresa": "Soluciones Inteligentes SA de CV",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Garantizar la correcta ejecución y coordinación de las operaciones diarias de carga, descarga, recepción, almacenamiento y despacho de mercadería, asegurando el cumplimiento de los tiempos de entrega, la calidad del servicio y la productividad del equipo de trabajo. Será responsable de liderar, organizar y supervisar al personal operativo, velando por el cumplimiento de los procedimientos y objetivos de la empresa.",
+  "requisitos": [
+    "Experiencia mínima de 2 a 3 años en supervisión de operaciones logísticas, distribución o centros de despacho.",
+    "Experiencia comprobada en procesos de carga y descarga de mercadería.",
+    "Experiencia en coordinación y control de despacho de productos.",
+    "Manejo y control de inventarios, recepción y almacenamiento de mercadería.",
+    "Experiencia en planificación y coordinación de rutas de distribución.",
+    "Supervisión de personal operativo, auxiliares de bodega, y motoristas.",
+    "Experiencia en atención al cliente y resolución de reclamos.",
+    "Control y seguimiento de entregas a clientes.",
+    "Experiencia en organización de pedidos, preparación y entrega de mercadería.",
+    "Manejo de documentación operativa, facturas, órdenes de despacho y controles de entrega.",
+    "Experiencia en control de tiempos, productividad y cumplimiento de metas operativas."
+  ],
+  "beneficios": [
+    "Beneficios por ley, seguro de vida y accidentes, comercios afiliados y financieras"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nColocar Asunto: Supervisor Operativo",
+  "fecha_publicacion": "2026-12-21",
+  "fecha_vencimiento": "2027-01-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50489934485",
+  "telefono": "",
+  "correo": "reclutamiento@lumiarthn.com",
+  "whatsapps": [
+    "50489934485"
+  ],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@lumiarthn.com"
+  ],
+  "url_aplicar": ""
+},
+
+    {
+  "id": "ohn-20261217-095215-153",
+  "titulo": "Auxiliar de Almacén en Tienda",
+  "empresa": "Soluciones Inteligentes SA de CV",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Buscamos una persona responsable, organizada y proactiva para integrarse a nuestro equipo de trabajo, brindando apoyo en las actividades de recepción, revisión, almacenamiento y despacho de mercadería. Será responsable de mantener el orden y control de los productos en almacén, apoyar en la realización de inventarios y garantizar el adecuado abastecimiento de la tienda, cumpliendo con los procedimientos establecidos por la empresa.",
+  "requisitos": [
+    "Educación secundaria completa.",
+    "Experiencia mínima de 1 año en puestos similares (deseable).",
+    "Conocimientos básicos de recepción, almacenamiento y despacho de mercadería.",
+    "Manejo y control de inventarios.",
+    "Conocimientos de clasificación y rotación de productos (PEPS).",
+    "Manejo básico de herramientas informáticas.",
+    "Disponibilidad para horarios rotativos, fines de semana y días festivos.",
+    "Capacidad para realizar esfuerzo físico y manipulación de mercadería.",
+    "Habilidad para trabajar en equipo.",
+    "Alto sentido de responsabilidad, honestidad y orden.",
+    "Atención al detalle y seguimiento de instrucciones.",
+    "Actitud de servicio y disposición para aprender."
+  ],
+  "beneficios": [
+    "Beneficios por ley, beneficios adicionales: Seguro de vida y accidentes, descuentos en entidades financieras y comercios afiliados"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nPreséntate en San Pedro Sula.\nColocar Asunto: Auxiliar de Almacén- San Pedro Sula",
+  "fecha_publicacion": "2026-12-17",
+  "fecha_vencimiento": "2027-01-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "reclutamiento@lumiarthn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "reclutamiento@lumiarthn.com"
+  ],
+  "url_aplicar": ""
+    },
+    
+    {
   "id": "ohn-20261219-007",
   "titulo": "Estibadores",
   "empresa": "Compañía Azucarera Chumbagua",
