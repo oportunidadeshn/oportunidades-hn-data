@@ -1,6 +1,45 @@
 {
   "actualizado": "2026-12-21",
   "vacantes": [
+  {
+  "id": "ohn-20261221-161908-157",
+  "titulo": "Auditor Interno Operativo",
+  "empresa": "Supermercado Diprova",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Verificar, evaluar y realizar seguimiento a los planes, políticas, normas y procesos del Sistema de Gestión de la Calidad, garantizando el cumplimiento de los objetivos institucionales establecidos en los diferentes departamentos de la empresa.",
+  "requisitos": [
+    "Licenciatura en contaduría pública, administración de empresas o carreras afines.",
+    "Experiencia como auditor en empresa de consumo masivo.",
+    "Manejo en el control de inventarios.",
+    "Conocimientos sólidos en control interno, gestión de riesgos y normativas contables.",
+    "Manejo de herramientas de auditoría y Excel avanzado.",
+    "Disponibilidad para trabajar en horarios rotativos"
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nAsunto: Auditor Interno",
+  "fecha_publicacion": "2026-12-21",
+  "fecha_vencimiento": "2026-12-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50495842767",
+  "telefono": "",
+  "correo": "rrhh@kdiprova.com",
+  "whatsapps": [
+    "50495842767"
+  ],
+  "telefonos": [],
+  "correos": [
+    "rrhh@kdiprova.com"
+  ],
+  "url_aplicar": ""
+  },
+    
     {
       "id": "ohn-20261221-025",
       "titulo": "Contador(a)",
