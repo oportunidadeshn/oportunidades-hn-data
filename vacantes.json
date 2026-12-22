@@ -2,6 +2,74 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "ciudad": "Tegucigalpa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "",
+      "id": "ohn-20261222-030",
+      "titulo": "Creativo Gráfico",
+      "empresa": "Smart Fit",
+      "categoria": "Marketing, Comunicación y Diseño",
+      "descripcion": "Smart Fit busca un profesional creativo para desarrollar piezas gráficas y aportar su portafolio profesional.",
+      "requisitos": [
+        "Mínimo 1 año de experiencia.",
+        "Contar con portafolio profesional."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo e incluye tu portafolio profesional.",
+      "whatsapp": "",
+      "correo": "talentohonduras@smartfit.com",
+      "whatsapps": [],
+      "correos": [
+        "talentohonduras@smartfit.com"
+      ]
+    },
+    {
+      "ciudad": "Tegucigalpa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "https://empleos.lacolonia.com",
+      "id": "ohn-20261222-029",
+      "titulo": "Edecán de Tienda",
+      "empresa": "La Colonia",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "La Colonia busca una persona para brindar atención al cliente y apoyar las ventas en tienda.",
+      "requisitos": [
+        "Presentación acorde al puesto.",
+        "Habilidades en servicio al cliente y ventas.",
+        "Facilidad de expresión.",
+        "Poseer título de secundaria."
+      ],
+      "como_aplicar": "Envía tu CV mediante los botones de correo o WhatsApp.",
+      "whatsapp": "50499880046",
+      "correo": "rchavez@lacolonia.com",
+      "whatsapps": [
+        "50499880046"
+      ],
+      "correos": [
+        "rchavez@lacolonia.com"
+      ]
+    },
+    {
       "id": "ohn-20261222-028",
       "titulo": "Jefe de Tienda",
       "empresa": "El Compadre",
