@@ -2,6 +2,38 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+  "id": "ohn-20261222-001",
+  "titulo": "Práctica profesional",
+  "empresa": "Lacthosa",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Pasantías y prácticas profesionales",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Temporal",
+  "sin_experiencia": true,
+  "pasantia": true,
+  "descripcion": "Lacthosa ofrece oportunidades de práctica profesional para estudiantes universitarios interesados en desarrollar sus conocimientos y adquirir experiencia en diferentes áreas de la empresa.",
+  "requisitos": [
+    "Estudiantes de Recursos Humanos.",
+    "Estudiantes de Psicología.",
+    "Estudiantes de Ingeniería Mecánica.",
+    "Estudiantes de Administración de Empresas.",
+    "Estudiantes de Ingeniería Industrial.",
+    "Estudiantes de Finanzas."
+  ],
+  "beneficios": [
+    "Oportunidad de adquirir experiencia profesional."
+  ],
+  "como_aplicar": "Envía tu CV al correo electrónico o al WhatsApp indicado.",
+  "fecha_publicacion": "2026-12-22",
+  "fecha_vencimiento": "2027-01-01",
+  "destacada": false,
+  "activa": true,
+  "whatsapp": "50494437486",
+  "telefono": "",
+  "correo": "empleos@lacthosa.com",
+  "url_aplicar": ""
+},
+    {
       "id": "ohn-20261222-112646-158",
       "titulo": "Especialista en Marketing Digital",
       "empresa": "24 Studio",
