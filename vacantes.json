@@ -2,6 +2,45 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-004",
+      "titulo": "Local Store Marketing",
+      "empresa": "Grupo Comidas",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Marketing, Comunicación y Diseño",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Grupo Comidas busca personal para una plaza de Local Store Marketing en San Pedro Sula.",
+      "requisitos": [
+        "Graduado o pasante universitario en Marketing, Negocios, Administración de Empresas o carreras afines.",
+        "Residir en San Pedro Sula.",
+        "Disponibilidad para viajar.",
+        "Poseer vehículo propio, requisito indispensable.",
+        "Manejo intermedio o avanzado de Microsoft Office.",
+        "Edad entre 25 y 35 años.",
+        "Proactividad, organización y alto sentido de responsabilidad.",
+        "Capacidad de negociación y prospección de ventas.",
+        "Comunicación eficaz y trabajo en equipo."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "info.reclutamiento@grupocomidas.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "info.reclutamiento@grupocomidas.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-003",
       "titulo": "Impulsadora de Consumo Masivo",
       "empresa": "ANPHAR",
