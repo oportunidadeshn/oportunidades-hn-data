@@ -1,6 +1,47 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "vacantes": [
+    {
+      "id": "ohn-20261222-001",
+      "titulo": "Asistente Contable",
+      "empresa": "Remesa",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar los procesos contables, conciliaciones bancarias, obligaciones fiscales y cierres mensuales de la empresa.",
+      "requisitos": [
+        "Experiencia mínima de 1 año en el área contable.",
+        "Bachiller Técnico Profesional en Contaduría y Finanzas.",
+        "Ser estudiante activo de la Licenciatura en Contaduría Pública y Finanzas.",
+        "Manejo intermedio-avanzado de Microsoft Excel.",
+        "Conocimientos en registros contables, conciliaciones bancarias y análisis de cuentas.",
+        "Conocimientos en declaraciones fiscales, legislación tributaria y cumplimiento de obligaciones fiscales.",
+        "Experiencia en elaboración de integraciones contables y apoyo en cierres mensuales.",
+        "Manejo de sistemas contables.",
+        "Capacidad analítica, organización, responsabilidad y atención al detalle."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495736281",
+      "telefono": "",
+      "correo": "reclutamiento@remesapa.com",
+      "whatsapps": [
+        "50495736281"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@remesapa.com"
+      ],
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261221-042",
       "titulo": "Key Account Manager (Ejecutivo de Cuentas Claves)",
