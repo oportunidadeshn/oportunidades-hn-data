@@ -2,6 +2,82 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "",
+      "id": "ohn-20261221-037",
+      "titulo": "Servicio al Cliente (Técnico en Laboratorio Clínico)",
+      "empresa": "Laboratorio Clínico Hondureño (LCH)",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Atención al Cliente y Call Center / BPO",
+      "descripcion": "Brindar servicio al cliente en el área de atención de Laboratorio Clínico Hondureño.",
+      "requisitos": [
+        "Técnico en Laboratorio Clínico.",
+        "Experiencia en atención al cliente.",
+        "Disponibilidad de horarios.",
+        "Proactividad y organización.",
+        "Excelentes habilidades de comunicación.",
+        "Conocimientos de bioseguridad.",
+        "Compromiso con la calidad y la mejora continua."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de correo.",
+      "correo": "lchmercadeo@gmail.com",
+      "correos": [
+        "lchmercadeo@gmail.com"
+      ],
+      "whatsapp": "",
+      "whatsapps": []
+    },
+    {
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "",
+      "id": "ohn-20261221-038",
+      "titulo": "Maestro(a) de Inglés",
+      "empresa": "Pebbles & Stones",
+      "ciudad": "Danlí",
+      "categoria": "Educación",
+      "descripcion": "Planificar y desarrollar clases dinámicas, creativas e interactivas de inglés para niños pequeños, promoviendo el aprendizaje significativo.",
+      "requisitos": [
+        "Formación y experiencia en la enseñanza del idioma inglés.",
+        "Planificación y desarrollo de clases dinámicas e interactivas.",
+        "Manejo de metodologías activas y estrategias de enseñanza bilingüe.",
+        "Creatividad para actividades educativas y aprendizaje significativo.",
+        "Manejo de disciplina positiva y control de aula.",
+        "Trabajo en equipo y buena relación con padres de familia.",
+        "Paciencia, empatía y afinidad para trabajar con niños pequeños."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de correo o comunícate mediante el botón de WhatsApp.",
+      "correo": "pebbleshonduras2002@gmail.com",
+      "correos": [
+        "pebbleshonduras2002@gmail.com"
+      ],
+      "whatsapp": "50488408684",
+      "whatsapps": [
+        "50488408684"
+      ]
+    },
+    {
       "empresa": "PROLIMPIEZA",
       "ciudad": "San Pedro Sula",
       "categoria": "Servicios Generales y Oficios",
