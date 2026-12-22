@@ -22210,6 +22210,80 @@
         "rrhh.hn@nph.org"
       ],
       "url_aplicar": ""
+    },
+    {
+      "empresa": "Daheim Café",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Turismo, Hotelería y Gastronomía",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50497627200",
+      "telefono": "",
+      "correo": "daheimhn@gmail.com",
+      "whatsapps": [
+        "50497627200"
+      ],
+      "telefonos": [],
+      "correos": [
+        "daheimhn@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261222-010",
+      "titulo": "Barista",
+      "descripcion": "Daheim Café busca Barista para su establecimiento en San Pedro Sula.",
+      "requisitos": [
+        "Experiencia mínima de 1 año o 6 meses en el área solicitada.",
+        "Disponibilidad inmediata.",
+        "Residir en el casco urbano.",
+        "Ser mayor de 21 años.",
+        "Sexo indistinto."
+      ],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico o vía WhatsApp."
+    },
+    {
+      "empresa": "Daheim Café",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Turismo, Hotelería y Gastronomía",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50497627200",
+      "telefono": "",
+      "correo": "daheimhn@gmail.com",
+      "whatsapps": [
+        "50497627200"
+      ],
+      "telefonos": [],
+      "correos": [
+        "daheimhn@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261222-011",
+      "titulo": "Cocinero",
+      "descripcion": "Daheim Café busca Cocinero para su establecimiento en San Pedro Sula.",
+      "requisitos": [
+        "Experiencia de 1 año en el área solicitada.",
+        "Disponibilidad inmediata.",
+        "Residir en el casco urbano.",
+        "Ser mayor de 21 años.",
+        "Sexo masculino."
+      ],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico o vía WhatsApp."
     }
   ]
 }
