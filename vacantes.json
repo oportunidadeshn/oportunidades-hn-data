@@ -2,6 +2,43 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-005",
+      "titulo": "Asistente Administrativo",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Santa Rosa de Copán",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Se busca Asistente Administrativo para trabajar en Santa Rosa de Copán.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas, Contaduría y Finanzas o carreras afines.",
+        "Experiencia mínima de 1 año en puestos similares.",
+        "Manejo de paquetes de Microsoft Office.",
+        "Disponibilidad de horarios y turnos rotativos.",
+        "Disponibilidad inmediata.",
+        "Documentos en regla.",
+        "Residir en la zona."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV actualizado mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamientosps2020@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamientosps2020@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-004",
       "titulo": "Local Store Marketing",
       "empresa": "Grupo Comidas",
