@@ -2,6 +2,52 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-028",
+      "titulo": "Jefe de Tienda",
+      "empresa": "El Compadre",
+      "ciudad": "Choloma, Puerto Cortés",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "El Compadre busca un Jefe de Tienda para administrar las operaciones, el personal y las ventas de sus tiendas.",
+      "requisitos": [
+        "Egresado o pasante universitario de Mercadotecnia, Administración de Empresas, Gerencia de Negocios, Ingeniería Industrial o carreras afines.",
+        "Ser mayor de 24 años.",
+        "Experiencia en manejo de procesos administrativos, operativos y de ventas.",
+        "Experiencia en manejo y administración de personal.",
+        "Disponibilidad de tiempo para horarios de centros comerciales.",
+        "Conocimiento y manejo de plataformas digitales.",
+        "Residir en el casco urbano."
+      ],
+      "beneficios": [
+        "Contrato permanente.",
+        "Salario de L 20,500 más horas extras.",
+        "Bonos por cumplimiento de metas.",
+        "Beneficios de ley.",
+        "Seguro privado médico, dental y de vida."
+      ],
+      "como_aplicar": "Envía tu hoja de vida mediante los botones de correo o WhatsApp.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50431907852",
+      "telefono": "",
+      "correo": "reclutamiento@elcompadrehn.com",
+      "whatsapps": [
+        "50431907852",
+        "50433447499"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@elcompadrehn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-027",
       "titulo": "Supervisor de Farmacias",
       "empresa": "FarmaFácil",
@@ -5382,7 +5428,7 @@
       "fecha_vencimiento": "2026-12-24",
       "destacada": false,
       "destacada_hasta": "",
-      "activa": true,
+      "activa": false,
       "whatsapp": "50431907852",
       "telefono": "",
       "correo": "reclutamiento@elcompadrehn.com",
