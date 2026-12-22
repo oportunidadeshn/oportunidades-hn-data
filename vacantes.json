@@ -2,6 +2,41 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-002",
+      "titulo": "Doctor en Ciencias Químicas y Farmacia",
+      "empresa": "Laboratorios Andifar",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Salud",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Laboratorios Andifar busca un profesional con formación universitaria en Ciencias Químicas y Farmacia para una plaza en San Pedro Sula.",
+      "requisitos": [
+        "Estudios universitarios en Ciencias Químicas y Farmacia.",
+        "Residir en San Pedro Sula.",
+        "Poseer vehículo propio.",
+        "Disponibilidad para viajar.",
+        "Conocimiento de Microsoft Excel."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "plazavisitasps@andifar.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "plazavisitasps@andifar.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-001",
       "titulo": "Asistente Contable",
       "empresa": "Remesa",
