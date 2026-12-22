@@ -2,6 +2,83 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+  "id": "ohn-20261222-112646-158",
+  "titulo": "Especialista en Marketing Digital",
+  "empresa": "24 Studio",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Buscamos Especialista en Marketing Digital",
+  "requisitos": [
+    "Estrategia y planificación de parrillas de contenido en diferentes plataformas.",
+    "Gestión de pauta en Meta, Google Ads y administración de presupuesto.",
+    "Gestión de comunidad (Community Management).",
+    "Análisis y reportería de resultados."
+  ],
+  "beneficios": [
+    "De Ley"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-22",
+  "fecha_vencimiento": "2027-01-09",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431828566",
+  "telefono": "",
+  "correo": "info@24studiohn.com",
+  "whatsapps": [
+    "50431828566"
+  ],
+  "telefonos": [],
+  "correos": [
+    "info@24studiohn.com"
+  ],
+  "url_aplicar": ""
+},
+    {
+  "id": "ohn-20261222-112825-159",
+  "titulo": "Desarrollador Web",
+  "empresa": "24 Studio",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Marketing, Comunicación y Diseño",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Si eres un solucionador de problemas, creativo y tecnológico, acostumbrado a trabajar en equipo para liderar nuevos proyectos e innovaciones este puesto es para ti. \n\nResponsabilidades:\nDesarrollo de sitios web.\nRevisar, editar, proofread y optimizar contenido web.\nTrabajar en conjunto con un equipo multi-disciplinario para mejorar la experiencia general del usuario de nuestras plataformas.",
+  "requisitos": [
+    "Ingeniería en Sistemas, Licenciatura en Informática o Ciencias Computacionales.",
+    "Por lo menos 2 años de experiencia usando HTML, CSS, and JavaScript.",
+    "Habilidad en al menos una tecnología o lenguaje (Java, Laravel, PHP, NodeJS, Python, Ruby).",
+    "Capacidad para realizar múltiples tareas, organizar y priorizar el trabajo."
+  ],
+  "beneficios": [
+    "De Ley"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-22",
+  "fecha_vencimiento": "2027-01-09",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50431828566",
+  "telefono": "",
+  "correo": "info@24studiohn.com",
+  "whatsapps": [
+    "50431828566"
+  ],
+  "telefonos": [],
+  "correos": [
+    "info@24studiohn.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
       "id": "ohn-20261222-006",
       "titulo": "Science Teacher",
       "empresa": "Instituto Salesiano María Auxiliadora",
