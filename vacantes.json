@@ -2,6 +2,82 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "empresa": "FarmaFácil",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "recursos.humanos@farmafacilhn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "recursos.humanos@farmafacilhn.com"
+      ],
+      "url_aplicar": "",
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "id": "ohn-20261221-028",
+      "titulo": "Auditor Sr.",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Realizar auditoría interna o externa para FarmaFácil.",
+      "requisitos": [
+        "Licenciatura en Contaduría Pública o Finanzas.",
+        "Experiencia mínima de 3 años en auditoría interna o externa.",
+        "Capacidad analítica, criterio profesional y atención al detalle.",
+        "Se valorará conocimiento en normas internacionales de auditoría.",
+        "La experiencia en el sector farmacéutico es un plus."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Salarios competitivos.",
+        "Seguro médico privado."
+      ]
+    },
+    {
+      "empresa": "FarmaFácil",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "recursos.humanos@farmafacilhn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "recursos.humanos@farmafacilhn.com"
+      ],
+      "url_aplicar": "",
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "id": "ohn-20261221-029",
+      "titulo": "Auxiliar de Farmacia",
+      "ciudad": "Villa Nueva",
+      "categoria": "Salud",
+      "descripcion": "Apoyar las actividades de farmacia y brindar servicio al cliente en la sucursal de Villa Nueva.",
+      "requisitos": [
+        "Secundaria completa.",
+        "Experiencia mínima comprobable de 1 año en servicio al cliente, caja o farmacia.",
+        "Disponibilidad de horarios."
+      ],
+      "beneficios": [
+        "Salarios competitivos.",
+        "Estabilidad laboral.",
+        "Seguro médico privado."
+      ]
+    },
+    {
       "empresa": "Happy Valley Adventure",
       "ciudad": "Tegucigalpa",
       "modalidad": "Presencial",
