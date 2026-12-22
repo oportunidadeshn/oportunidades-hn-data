@@ -2,6 +2,46 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-003",
+      "titulo": "Impulsadora de Consumo Masivo",
+      "empresa": "ANPHAR",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar labores de abastecimiento, exhibición y rotación de productos, negociación de espacios y material POP, y reportes diarios de inventario, precios y competencia.",
+      "requisitos": [
+        "De 6 meses a 1 año de experiencia en ventas o mercadeo.",
+        "Secundaria completa.",
+        "Manejo básico de aplicaciones móviles.",
+        "Facilidad de palabra, habilidad de negociación y proactividad.",
+        "Sexo femenino."
+      ],
+      "beneficios": [
+        "Sueldo base competitivo.",
+        "Prestaciones de ley.",
+        "Uniformes y herramientas.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "mkt@anphar-corp.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "mkt@anphar-corp.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-002",
       "titulo": "Doctor en Ciencias Químicas y Farmacia",
       "empresa": "Laboratorios Andifar",
