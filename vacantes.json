@@ -2,6 +2,115 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "id": "ohn-20261221-042",
+      "titulo": "Key Account Manager (Ejecutivo de Cuentas Claves)",
+      "empresa": "Baprosa",
+      "ciudad": "San Pedro Sula y alrededores",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestionar cuentas clave y ventas corporativas en San Pedro Sula y sus alrededores, con enfoque en liderazgo y resultados.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas o Mercadeo; deseables estudios de posgrado en áreas comerciales o de negocios.",
+        "Experiencia mínima de 2 a 5 años en posiciones similares, ventas corporativas o gestión de cuentas clave.",
+        "Manejo de indicadores de ventas (KPI).",
+        "Licencia de conducir vigente y vehículo propio.",
+        "Disponibilidad para viajar."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Beneficios adicionales a la ley.",
+        "Excelente ambiente laboral."
+      ],
+      "como_aplicar": "Envía tu hoja de vida mediante el botón de correo con el asunto «Key Account Manager».",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhh@baprosa.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhh@baprosa.com",
+        "i.izaguirre@baprosa.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261221-041",
+      "titulo": "Asistente de Operaciones",
+      "empresa": "Ransa",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar la operación de almacén, el registro de pedidos y servicios, y la atención de consultas de clientes en San Pedro Sula.",
+      "requisitos": [
+        "Estudiante o recién graduado universitario, o técnico, en ingeniería, licenciatura u otras carreras relacionadas con logística o computación.",
+        "Conocimientos básicos o intermedios de Microsoft Excel.",
+        "Experiencia en puestos similares.",
+        "Se valorarán conocimientos de inventario.",
+        "Empuje por obtener resultados y capacidad para trabajar en equipo.",
+        "Residencia en San Pedro Sula.",
+        "Disponibilidad para trabajar turnos rotativos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida mediante el botón de correo. Indica en el asunto «Asis. ope SPS» y tu aspiración salarial.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "ffloress@ransa.net",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "ffloress@ransa.net",
+        "yreconcof@ransa.net"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261221-040",
+      "titulo": "Analista de Relaciones Laborales",
+      "empresa": "Green Valley Hub",
+      "ciudad": "Quimistán",
+      "categoria": "Recursos Humanos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Green Valley Hub busca un Analista de Relaciones Laborales para trabajar en el Parque Industrial Green Valley, en Quimistán.",
+      "requisitos": [],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo o comunícate por WhatsApp.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433537703",
+      "telefono": "",
+      "correo": "kmancia@greenvalleyhub.com",
+      "whatsapps": [
+        "50433537703"
+      ],
+      "telefonos": [],
+      "correos": [
+        "kmancia@greenvalleyhub.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261221-039",
       "titulo": "Coordinador(a) de Comunicación y Marca",
       "empresa": "Banco Ficensa",
