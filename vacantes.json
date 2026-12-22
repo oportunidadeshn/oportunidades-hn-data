@@ -1,6 +1,47 @@
 {
   "actualizado": "2026-12-22",
   "vacantes": [
+  {
+  "id": "ohn-20261222-002",
+  "titulo": "Supervisor de Farmacias",
+  "empresa": "FarmaFácil",
+  "ciudad": "Tegucigalpa, Comayagua, Siguatepeque, La Esperanza, La Paz, Choluteca, Nacaome, San Lorenzo",
+  "categoria": "Administración",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "FarmaFácil busca un profesional con experiencia en supervisión, liderazgo y gestión de equipos de trabajo para la zona centro-sur del país.",
+  "requisitos": [
+    "Licenciatura en Administración de Empresas, Mercadeo o carreras afines.",
+    "Experiencia mínima de 3 años en puestos similares de supervisión o jefatura.",
+    "Experiencia liderando equipos de trabajo.",
+    "Manejo avanzado de Excel.",
+    "Disponibilidad de horarios.",
+    "Orientación a resultados y toma de decisiones."
+  ],
+  "beneficios": [
+    "Estabilidad laboral.",
+    "Salario competitivo.",
+    "Seguro médico privado."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.",
+  "fecha_publicacion": "2026-12-22",
+  "fecha_vencimiento": "2027-01-01",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "recursos.humanos@farmafacilhn.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "recursos.humanos@farmafacilhn.com"
+  ],
+  "url_aplicar": ""
+},
+    
     {
   "id": "ohn-20261222-001",
   "titulo": "Práctica profesional",
