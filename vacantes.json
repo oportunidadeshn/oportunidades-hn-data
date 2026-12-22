@@ -22712,6 +22712,43 @@
       "telefonos": [],
       "correos": [],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-024",
+      "titulo": "Directora Académica",
+      "empresa": "Fundación Amigos de Guarderías Infantiles",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Educación",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Fundación Amigos de Guarderías Infantiles busca Directora Académica para coordinar programas educativos, supervisar al personal docente y dar seguimiento al desarrollo de los niños.",
+      "requisitos": [
+        "Licenciatura en Pedagogía, Educación Inicial, Educación Preescolar o carrera afín.",
+        "Experiencia mínima de 5 años en educación inicial, con 2 años en puestos de coordinación o dirección.",
+        "Conocimientos en desarrollo infantil, currículo educativo, estimulación temprana y Microsoft Office.",
+        "Dominio avanzado de español e inglés (bilingüe).",
+        "Habilidades de liderazgo y comunicación efectiva."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Enviar el currículum e indicar en el asunto del correo la plaza a la que aplica.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487548717",
+      "telefono": "",
+      "correo": "reclutamiento@guarderia-infantiles.org",
+      "whatsapps": [
+        "50487548717"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@guarderia-infantiles.org"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
