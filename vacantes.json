@@ -2,6 +2,74 @@
   "actualizado": "2026-12-21",
   "vacantes": [
     {
+      "empresa": "PROLIMPIEZA",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Servicios Generales y Oficios",
+      "modalidad": "Presencial",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar labores de limpieza en ubicaciones céntricas de San Pedro Sula.",
+      "requisitos": [
+        "Responsabilidad y puntualidad.",
+        "Buena actitud y disposición para trabajar.",
+        "Disponibilidad inmediata.",
+        "Enviar hoja de vida actualizada, antecedentes policiales y penales vigentes, y referencias personales y laborales en un solo envío."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum y la documentación requerida mediante el botón de WhatsApp.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499284642",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [
+        "50499284642"
+      ],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": "",
+      "id": "ohn-20261221-035",
+      "titulo": "Auxiliar de Limpieza (Tiempo completo)",
+      "tipo_empleo": "Tiempo completo"
+    },
+    {
+      "empresa": "PROLIMPIEZA",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Servicios Generales y Oficios",
+      "modalidad": "Presencial",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar labores de limpieza en ubicaciones céntricas de San Pedro Sula.",
+      "requisitos": [
+        "Responsabilidad y puntualidad.",
+        "Buena actitud y disposición para trabajar.",
+        "Disponibilidad inmediata.",
+        "Enviar hoja de vida actualizada, antecedentes policiales y penales vigentes, y referencias personales y laborales en un solo envío."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum y la documentación requerida mediante el botón de WhatsApp.",
+      "fecha_publicacion": "2026-12-21",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499284642",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [
+        "50499284642"
+      ],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": "",
+      "id": "ohn-20261221-036",
+      "titulo": "Auxiliar de Limpieza (Medio tiempo)",
+      "tipo_empleo": "Medio tiempo"
+    },
+    {
       "modalidad": "Presencial",
       "tipo_empleo": "Tiempo completo",
       "sin_experiencia": false,
