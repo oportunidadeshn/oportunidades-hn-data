@@ -1,79 +1,78 @@
 {
   "actualizado": "2026-12-22",
   "vacantes": [
-  {
-  "id": "ohn-20261222-002",
-  "titulo": "Supervisor de Farmacias",
-  "empresa": "FarmaFácil",
-  "ciudad": "Tegucigalpa, Comayagua, Siguatepeque, La Esperanza, La Paz, Choluteca, Nacaome, San Lorenzo",
-  "categoria": "Administración",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "FarmaFácil busca un profesional con experiencia en supervisión, liderazgo y gestión de equipos de trabajo para la zona centro-sur del país.",
-  "requisitos": [
-    "Licenciatura en Administración de Empresas, Mercadeo o carreras afines.",
-    "Experiencia mínima de 3 años en puestos similares de supervisión o jefatura.",
-    "Experiencia liderando equipos de trabajo.",
-    "Manejo avanzado de Excel.",
-    "Disponibilidad de horarios.",
-    "Orientación a resultados y toma de decisiones."
-  ],
-  "beneficios": [
-    "Estabilidad laboral.",
-    "Salario competitivo.",
-    "Seguro médico privado."
-  ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.",
-  "fecha_publicacion": "2026-12-22",
-  "fecha_vencimiento": "2027-01-01",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "",
-  "telefono": "",
-  "correo": "recursos.humanos@farmafacilhn.com",
-  "whatsapps": [],
-  "telefonos": [],
-  "correos": [
-    "recursos.humanos@farmafacilhn.com"
-  ],
-  "url_aplicar": ""
-},
-    
     {
-  "id": "ohn-20261222-001",
-  "titulo": "Práctica profesional",
-  "empresa": "Lacthosa",
-  "ciudad": "San Pedro Sula",
-  "categoria": "Pasantías y prácticas profesionales",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Temporal",
-  "sin_experiencia": true,
-  "pasantia": true,
-  "descripcion": "Lacthosa ofrece oportunidades de práctica profesional para estudiantes universitarios interesados en desarrollar sus conocimientos y adquirir experiencia en diferentes áreas de la empresa.",
-  "requisitos": [
-    "Estudiantes de Recursos Humanos.",
-    "Estudiantes de Psicología.",
-    "Estudiantes de Ingeniería Mecánica.",
-    "Estudiantes de Administración de Empresas.",
-    "Estudiantes de Ingeniería Industrial.",
-    "Estudiantes de Finanzas."
-  ],
-  "beneficios": [
-    "Oportunidad de adquirir experiencia profesional."
-  ],
-  "como_aplicar": "Envía tu CV al correo electrónico o al WhatsApp indicado.",
-  "fecha_publicacion": "2026-12-22",
-  "fecha_vencimiento": "2027-01-01",
-  "destacada": false,
-  "activa": true,
-  "whatsapp": "50494437486",
-  "telefono": "",
-  "correo": "empleos@lacthosa.com",
-  "url_aplicar": ""
-},
+      "id": "ohn-20261222-002",
+      "titulo": "Supervisor de Farmacias",
+      "empresa": "FarmaFácil",
+      "ciudad": "Tegucigalpa, Comayagua, Siguatepeque, La Esperanza, La Paz, Choluteca, Nacaome, San Lorenzo",
+      "categoria": "Administración",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "FarmaFácil busca un profesional con experiencia en supervisión, liderazgo y gestión de equipos de trabajo para la zona centro-sur del país.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas, Mercadeo o carreras afines.",
+        "Experiencia mínima de 3 años en puestos similares de supervisión o jefatura.",
+        "Experiencia liderando equipos de trabajo.",
+        "Manejo avanzado de Excel.",
+        "Disponibilidad de horarios.",
+        "Orientación a resultados y toma de decisiones."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Salario competitivo.",
+        "Seguro médico privado."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "recursos.humanos@farmafacilhn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "recursos.humanos@farmafacilhn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-001",
+      "titulo": "Práctica profesional",
+      "empresa": "Lacthosa",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Pasantías y prácticas profesionales",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Temporal",
+      "sin_experiencia": true,
+      "pasantia": true,
+      "descripcion": "Lacthosa ofrece oportunidades de práctica profesional para estudiantes universitarios interesados en desarrollar sus conocimientos y adquirir experiencia en diferentes áreas de la empresa.",
+      "requisitos": [
+        "Estudiantes de Recursos Humanos.",
+        "Estudiantes de Psicología.",
+        "Estudiantes de Ingeniería Mecánica.",
+        "Estudiantes de Administración de Empresas.",
+        "Estudiantes de Ingeniería Industrial.",
+        "Estudiantes de Finanzas."
+      ],
+      "beneficios": [
+        "Oportunidad de adquirir experiencia profesional."
+      ],
+      "como_aplicar": "Envía tu CV al correo electrónico o al WhatsApp indicado.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "activa": true,
+      "whatsapp": "50494437486",
+      "telefono": "",
+      "correo": "empleos@lacthosa.com",
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261222-112646-158",
       "titulo": "Especialista en Marketing Digital",
@@ -22820,6 +22819,41 @@
       "telefonos": [],
       "correos": [
         "reclutamiento@guarderia-infantiles.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-025",
+      "titulo": "Jefe de Seguridad Industrial",
+      "empresa": "UTEXA",
+      "ciudad": "Choloma",
+      "categoria": "Seguridad",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "UTEXA busca Jefe de Seguridad Industrial para fortalecer la cultura de prevención, seguridad y salud ocupacional.",
+      "requisitos": [
+        "Ingeniería Mecatrónica o carrera afín.",
+        "Formación complementaria en Seguridad y Salud Ocupacional.",
+        "De 2 a 3 años de experiencia en Seguridad Industrial.",
+        "Conocimientos en Seguridad y Salud Ocupacional, normas ISO, investigación de accidentes e incidentes laborales, identificación de peligros y evaluación de riesgos, planes de emergencia y evacuación, seguridad de maquinaria y equipos industriales, auditorías e inspecciones de seguridad.",
+        "Liderazgo y toma de decisiones, capacidad para dirigir equipos, comunicación efectiva, análisis y prevención de riesgos y capacidad para implementar medidas correctivas."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-11",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamiento@utexahn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@utexahn.com"
       ],
       "url_aplicar": ""
     }
