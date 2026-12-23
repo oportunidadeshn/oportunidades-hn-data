@@ -1,7 +1,50 @@
 {
   "actualizado": "2026-12-22",
   "vacantes": [
-  {
+{
+  "id": "ohn-20261223-113536-162",
+  "titulo": "Asesor de Ventas de Vehiculo",
+  "empresa": "Motoauto",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Gestión para supervisar la ventas a nivel nacional de las carteras creadas, para focalizar la venta de vehiculos como Cuatrimotos, Tricimotos, Motos de cargo, Mototaxis, con clientes mayoristas",
+  "requisitos": [
+    "Experiencia comprobable en ventas de mayoreo,",
+    "Disponibilidad para viajar dentro de terreno nacional",
+    "Facilidad de adaptación a sistemas informáticos y herramientas tecnológicos",
+    "Tener vehículo propio,",
+    "Licencia vigente"
+  ],
+  "beneficios": [
+    "Bonificaciones acorde a volumen de ventas (Adicional de las comisiones)",
+    "Beneficios de Ley",
+    "Depreciación",
+    "Viaticos"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-23",
+  "fecha_vencimiento": "2027-01-22",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50489867083",
+  "telefono": "",
+  "correo": "gestionhumana@kattangroup.com",
+  "whatsapps": [
+    "50489867083"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gestionhumana@kattangroup.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261223-111752-161",
   "titulo": "Ingeniero Electrico",
   "empresa": "Empresa confidencial",
