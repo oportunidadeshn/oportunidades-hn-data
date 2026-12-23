@@ -2,6 +2,44 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-041",
+      "titulo": "Analista de Créditos",
+      "empresa": "MultiOfertas",
+      "ciudad": "La Esperanza, Intibucá",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "MultiOfertas busca un Analista de Créditos para su operación en La Esperanza, Intibucá.",
+      "requisitos": [
+        "Género masculino.",
+        "Tener 25 años o más.",
+        "Mínimo un año de experiencia.",
+        "Facilidad de palabra y excelentes capacidades comunicativas y de resolución de conflictos.",
+        "Excelente presentación y disponibilidad de tiempo.",
+        "Comprensión de paquetes de Office: Word, Excel y PowerPoint.",
+        "Poseer licencia vigente de motocicleta.",
+        "Educación media completa (Bachillerato)."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV al correo indicado.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "fredy.barrera@multiofertashn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "fredy.barrera@multiofertashn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-040",
       "titulo": "Ingeniero Residente",
       "empresa": "Grupo Premier",
