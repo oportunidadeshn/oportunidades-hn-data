@@ -2,6 +2,90 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-042",
+      "titulo": "Administrador General",
+      "empresa": "Laboratorios Clinilab",
+      "ciudad": "Comayagua",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Laboratorios Clinilab busca un Administrador General para planificar, coordinar y supervisar la gestión administrativa y operativa de sus cuatro sucursales.",
+      "requisitos": [
+        "Título universitario en Administración de Empresas, Ingeniería Industrial o carrera afín.",
+        "Experiencia mínima de dos años en un puesto similar, preferiblemente en el sector salud o laboratorios.",
+        "Conocimientos en planificación, control presupuestario, compras, inventarios, manejo de créditos y supervisión de personal.",
+        "Manejo de Microsoft Office, Excel avanzado y sistemas administrativos.",
+        "Liderazgo y trabajo en equipo.",
+        "Organización y orientación a resultados.",
+        "Capacidad de análisis y toma de decisiones.",
+        "Comunicación efectiva.",
+        "Alto sentido de responsabilidad y ética profesional."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Ambiente profesional y colaborativo.",
+        "Oportunidad de desarrollo.",
+        "Remuneración acorde a la experiencia."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo o WhatsApp.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494603237",
+      "telefono": "",
+      "correo": "info@laboratoriosclinilab.com",
+      "whatsapps": [
+        "50494603237"
+      ],
+      "telefonos": [],
+      "correos": [
+        "info@laboratoriosclinilab.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-043",
+      "titulo": "Gestor de Cobros Call Center",
+      "empresa": "Grupo MCC",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Atención al Cliente y Call Center / BPO",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Grupo MCC busca un Gestor de Cobros para su Call Center en Tegucigalpa.",
+      "requisitos": [
+        "Ser mayor de 18 años.",
+        "Secundaria completa.",
+        "Experiencia previa en call center, cobros, ventas o servicio al cliente; no es indispensable.",
+        "Ser responsable, puntual y tener buena actitud.",
+        "Manejo de computadora y Excel.",
+        "Residir en zonas aledañas a Mall El Dorado o contar con facilidad de traslado hacia la zona."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV y aspiración salarial mediante el botón de correo o WhatsApp.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494586915",
+      "telefono": "",
+      "correo": "kgonzales@grupomcc.com",
+      "whatsapps": [
+        "50494586915"
+      ],
+      "telefonos": [],
+      "correos": [
+        "kgonzales@grupomcc.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-041",
       "titulo": "Analista de Créditos",
       "empresa": "MultiOfertas",
