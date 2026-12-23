@@ -2,6 +2,86 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-044",
+      "titulo": "Gestor de Cobros",
+      "empresa": "PILARH OPDF",
+      "ciudad": "Lepaera, Lempira",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "PILARH OPDF busca un Gestor de Cobros para su agencia en Lepaera, Lempira.",
+      "requisitos": [
+        "Secundaria completa, técnico en Agricultura, Administración de Empresas o carreras afines.",
+        "Capacidad de negociación.",
+        "Conocimientos en finanzas o créditos.",
+        "Conocimiento de la zona geográfica.",
+        "Experiencia mínima de un año.",
+        "Disponibilidad inmediata.",
+        "Residir en la zona; requisito indispensable.",
+        "Poseer motocicleta."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo e indica en el asunto la plaza y la zona a la que aplicas.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494587042",
+      "telefono": "",
+      "correo": "reclutamientorrhh@pilarh-opdf.org",
+      "whatsapps": [
+        "50494587042"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamientorrhh@pilarh-opdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-045",
+      "titulo": "Asesor de Negocios",
+      "empresa": "PILARH OPDF",
+      "ciudad": "Lepaera, Lempira",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "PILARH OPDF busca un Asesor de Negocios para su agencia en Lepaera, Lempira.",
+      "requisitos": [
+        "Secundaria completa, técnico en Agricultura, Administración de Empresas o carreras afines.",
+        "Capacidad de negociación.",
+        "Conocimientos en finanzas o créditos.",
+        "Conocimiento de la zona geográfica.",
+        "Experiencia mínima de un año.",
+        "Disponibilidad inmediata.",
+        "Residir en la zona; requisito indispensable.",
+        "Poseer motocicleta."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo e indica en el asunto la plaza y la zona a la que aplicas.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494587042",
+      "telefono": "",
+      "correo": "reclutamientorrhh@pilarh-opdf.org",
+      "whatsapps": [
+        "50494587042"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamientorrhh@pilarh-opdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261222-042",
       "titulo": "Administrador General",
       "empresa": "Laboratorios Clinilab",
