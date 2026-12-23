@@ -2,6 +2,248 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261223-164",
+      "titulo": "Vendedor de Zona",
+      "empresa": "Moto Repuestos",
+      "ciudad": "Siguatepeque",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Moto Repuestos busca un vendedor de zona comprometido, con actitud positiva, responsabilidad y vocación de servicio para atender la zona de Siguatepeque.",
+      "requisitos": [
+        "Conocimiento en el rubro de motocicletas.",
+        "Licencia de motocicleta.",
+        "Contar con motocicleta propia.",
+        "Antecedentes penales y policiales vigentes.",
+        "Ser de sexo masculino.",
+        "Ser mayor de 18 años."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Oportunidad de crecimiento.",
+        "Beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp o correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432907921",
+      "telefono": "",
+      "correo": "motorepuesto193@gmail.com",
+      "whatsapps": [
+        "50432907921"
+      ],
+      "telefonos": [],
+      "correos": [
+        "motorepuesto193@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261223-165",
+      "titulo": "Vendedor de Zona",
+      "empresa": "Moto Repuestos",
+      "ciudad": "San Marcos de Colón",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Moto Repuestos busca un vendedor de zona comprometido, con actitud positiva, responsabilidad y vocación de servicio para atender la zona de San Marcos de Colón.",
+      "requisitos": [
+        "Conocimiento en el rubro de motocicletas.",
+        "Licencia de motocicleta.",
+        "Contar con motocicleta propia.",
+        "Antecedentes penales y policiales vigentes.",
+        "Ser de sexo masculino.",
+        "Ser mayor de 18 años."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Oportunidad de crecimiento.",
+        "Beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp o correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432907921",
+      "telefono": "",
+      "correo": "motorepuesto193@gmail.com",
+      "whatsapps": [
+        "50432907921"
+      ],
+      "telefonos": [],
+      "correos": [
+        "motorepuesto193@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261223-166",
+      "titulo": "Vendedor de Zona",
+      "empresa": "Moto Repuestos",
+      "ciudad": "Ocotepeque",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Moto Repuestos busca un vendedor de zona comprometido, con actitud positiva, responsabilidad y vocación de servicio para atender la zona de Ocotepeque.",
+      "requisitos": [
+        "Conocimiento en el rubro de motocicletas.",
+        "Licencia de motocicleta.",
+        "Contar con motocicleta propia.",
+        "Antecedentes penales y policiales vigentes.",
+        "Ser de sexo masculino.",
+        "Ser mayor de 18 años."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Oportunidad de crecimiento.",
+        "Beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp o correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432907921",
+      "telefono": "",
+      "correo": "motorepuesto193@gmail.com",
+      "whatsapps": [
+        "50432907921"
+      ],
+      "telefonos": [],
+      "correos": [
+        "motorepuesto193@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261223-167",
+      "titulo": "Vendedor de Zona",
+      "empresa": "Moto Repuestos",
+      "ciudad": "Choloma",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Moto Repuestos busca un vendedor de zona comprometido, con actitud positiva, responsabilidad y vocación de servicio para atender la zona de Choloma.",
+      "requisitos": [
+        "Conocimiento en el rubro de motocicletas.",
+        "Licencia de motocicleta.",
+        "Contar con motocicleta propia.",
+        "Antecedentes penales y policiales vigentes.",
+        "Ser de sexo masculino.",
+        "Ser mayor de 18 años."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Oportunidad de crecimiento.",
+        "Beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp o correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432907921",
+      "telefono": "",
+      "correo": "motorepuesto193@gmail.com",
+      "whatsapps": [
+        "50432907921"
+      ],
+      "telefonos": [],
+      "correos": [
+        "motorepuesto193@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261223-168",
+      "titulo": "Vendedor de Zona",
+      "empresa": "Moto Repuestos",
+      "ciudad": "La Esperanza, Intibucá",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Moto Repuestos busca un vendedor de zona comprometido, con actitud positiva, responsabilidad y vocación de servicio para atender la zona de La Esperanza, Intibucá.",
+      "requisitos": [
+        "Conocimiento en el rubro de motocicletas.",
+        "Licencia de motocicleta.",
+        "Contar con motocicleta propia.",
+        "Antecedentes penales y policiales vigentes.",
+        "Ser de sexo masculino.",
+        "Ser mayor de 18 años."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Oportunidad de crecimiento.",
+        "Beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu currículum mediante el botón de WhatsApp o correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432907921",
+      "telefono": "",
+      "correo": "motorepuesto193@gmail.com",
+      "whatsapps": [
+        "50432907921"
+      ],
+      "telefonos": [],
+      "correos": [
+        "motorepuesto193@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261223-169",
+      "titulo": "Docentes (Convocatoria 2027)",
+      "empresa": "Fundación ACOES Honduras",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Educación",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Fundación ACOES Honduras busca docentes comprometidos con la educación de calidad para el año escolar 2027.",
+      "requisitos": [
+        "Se buscan docentes para las áreas de prebásica, primaria, tercer ciclo y media (Bachillerato en Computación).",
+        "Vocación para enseñar y compromiso con la educación."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhhsantaclaradeasis@acoes.org",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhhsantaclaradeasis@acoes.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261223-163",
       "titulo": "Profesional en Gestión Administrativa",
       "empresa": "Instituto Salesiano María Auxiliadora",
