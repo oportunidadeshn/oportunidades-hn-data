@@ -2,6 +2,86 @@
   "actualizado": "2026-12-22",
   "vacantes": [
     {
+      "id": "ohn-20261222-032",
+      "titulo": "Asesor de Ventas en Tienda",
+      "empresa": "SYCOM",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Asesorar a clientes en tienda y apoyar la venta de productos tecnológicos.",
+      "requisitos": [
+        "De 1 a 2 años de experiencia en ventas de productos tecnológicos.",
+        "Bachillerato en Ciencias y Letras, Informática o Computación, o ser estudiante universitario de carreras afines."
+      ],
+      "beneficios": [
+        "Contrato permanente.",
+        "Salario base.",
+        "Otros beneficios."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo e indica en el asunto la plaza a la que aplicas.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "50425440124",
+      "correo": "oficialrh@sycomhn.com",
+      "whatsapps": [],
+      "telefonos": [
+        "50425440124"
+      ],
+      "correos": [
+        "oficialrh@sycomhn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261222-031",
+      "titulo": "Jefe de Tienda",
+      "empresa": "SYCOM",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Liderar la operación diaria de la tienda, coordinar al personal, cumplir las metas de ventas y gestionar inventarios, ventas físicas y digitales, y reportes administrativos.",
+      "requisitos": [
+        "Ser estudiante universitario de Mercadotecnia, Administración de Empresas, Gerencia de Negocios, Comercio Internacional, Ingeniería Industrial, Informática o carrera afín.",
+        "De 1 a 2 años de experiencia en jefatura o supervisión de ventas.",
+        "Experiencia en liderazgo de equipo y gestión de inventarios.",
+        "Manejo del sistema Odoo.",
+        "Capacidad de organización, toma de decisiones y orientación a resultados.",
+        "Manejo de vehículo mecánico y automático, y licencia de conducir vigente."
+      ],
+      "beneficios": [
+        "Contrato permanente.",
+        "Salario base.",
+        "Otros beneficios."
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo e indica en el asunto la plaza a la que aplicas.",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_vencimiento": "2027-01-01",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "50425440124",
+      "correo": "oficialrh@sycomhn.com",
+      "whatsapps": [],
+      "telefonos": [
+        "50425440124"
+      ],
+      "correos": [
+        "oficialrh@sycomhn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "ciudad": "Tegucigalpa",
       "modalidad": "Presencial",
       "tipo_empleo": "Tiempo completo",
