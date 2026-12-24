@@ -2,6 +2,44 @@
   "actualizado": "2026-12-23",
   "vacantes": [
     {
+      "id": "ohn-20261223-195",
+      "titulo": "Contador(a)",
+      "empresa": "Universidad Zamorano",
+      "ciudad": "San Antonio de Oriente",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "La Universidad Zamorano busca Contador(a) para apoyar la gestión administrativa, contable, financiera y presupuestaria del Departamento de Agroindustria. Salario mensual: L 18,000 a L 20,000.",
+      "requisitos": [
+        "Licenciatura en Contaduría Pública, Finanzas o carrera afín.",
+        "Un año de experiencia en el área.",
+        "Conocimiento de procesos administrativos, contables y financieros.",
+        "Conocimiento en manejo de inventarios.",
+        "Experiencia en planeación, preparación, ejecución y control de presupuestos.",
+        "Manejo de Microsoft Office.",
+        "Conocimiento en elaboración de informes.",
+        "Organización, capacidad de análisis y atención al detalle."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-12",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talentohumano@zamorano.edu",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talentohumano@zamorano.edu"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "fecha_publicacion": "2026-12-23",
       "destacada": false,
       "destacada_hasta": "",
