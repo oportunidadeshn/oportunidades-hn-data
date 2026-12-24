@@ -2,6 +2,45 @@
   "actualizado": "2026-12-23",
   "vacantes": [
     {
+      "id": "ohn-20261223-174",
+      "titulo": "Visitadora Médica",
+      "empresa": "Pharma Internacional",
+      "ciudad": "Tegucigalpa, San Pedro Sula, La Ceiba, Choluteca",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Pharma Internacional busca Visitadora Médica para realizar visitas en Tegucigalpa, San Pedro Sula, La Ceiba y Choluteca.",
+      "requisitos": [
+        "Título universitario en Licenciatura en Química y Farmacia.",
+        "Colegiación profesional vigente.",
+        "Experiencia mínima de un año en visita médica (preferiblemente).",
+        "Conocimiento de productos farmacéuticos y terminología médica.",
+        "Habilidad para comunicar información científica de manera clara y efectiva.",
+        "Manejo de Microsoft Office.",
+        "Vehículo propio y licencia de conducir vigente.",
+        "Disponibilidad para realizar giras y desplazamientos.",
+        "Proactividad, responsabilidad, excelente presentación personal y orientación al cumplimiento de metas."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo e indica en el asunto el nombre de la vacante y la ciudad a la que aplicas.",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_vencimiento": "2027-01-02",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhh@pharmainternacional.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhh@pharmainternacional.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261223-173",
       "titulo": "Asesor de Negocios",
       "empresa": "Banco Popular",
