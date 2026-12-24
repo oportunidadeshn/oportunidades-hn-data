@@ -2,6 +2,475 @@
   "actualizado": "2026-12-24",
   "vacantes": [
     {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "titulo": "Asistente Comercial",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Administración y Oficina",
+      "descripcion": "Distribuidora EDT Honduras busca Asistente Comercial para brindar apoyo administrativo y comercial en Tegucigalpa.",
+      "requisitos": [
+        "Ser pasante universitario en Administración de Empresas, Negocios, Mercadotecnia o carreras afines.",
+        "Experiencia en puestos administrativos en empresas de consumo masivo; no indispensable.",
+        "Excelente manejo de Office y nivel intermedio de Excel, incluyendo tablas dinámicas. Conocimiento de SAP, no indispensable.",
+        "Capacidad de aprender con rapidez, organización y cuidado de documentos, proactividad, comunicación efectiva, creatividad, servicio al cliente, seguimiento, resolución de problemas, orientación a resultados y trabajo en equipo.",
+        "Actitud positiva, alto grado de integridad, responsabilidad e iniciativa propia.",
+        "Disponibilidad para trabajo administrativo de campo."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida.",
+        "Seguro médico privado.",
+        "Plan de carrera.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-006"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Coordinador de Bodega",
+      "ciudad": "Danlí",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "descripcion": "Distribuidora EDT Honduras busca Coordinador de Bodega para gestionar almacenamiento, inventarios y logística de distribución en Danlí.",
+      "requisitos": [
+        "Formación en Ingeniería Industrial, licenciatura o técnico en Logística, o carreras afines.",
+        "Mínimo tres años de experiencia en almacenamiento de bodega y logística de distribución.",
+        "Conocimiento en manejo de personal, sistemas de almacenamiento, inventarios, distribución, logística, planificación y coordinación de flota.",
+        "Habilidad numérica y ofimática, comunicación efectiva, resolución de problemas, liderazgo, toma de decisiones, controles, mejora continua y efectividad en la ejecución.",
+        "Orientación a resultados y calidad.",
+        "Acostumbrado a trabajar bajo presión.",
+        "Disponibilidad para horarios flexibles y viajes esporádicos.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Vehículo en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Planes de bienestar.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-007"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Analista Liquidador",
+      "ciudad": "Choluteca, Danlí",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Distribuidora EDT Honduras busca Analista Liquidador para sus operaciones en Choluteca y Danlí.",
+      "requisitos": [
+        "Secundaria completa como formación mínima.",
+        "Experiencia como cajero, liquidador, facturador o en puestos similares en empresas de venta y distribución de productos de consumo masivo, como bebidas o alimentos.",
+        "Buena actitud, talento numérico e integridad para manejar activos.",
+        "Habilidad de análisis y buena comunicación.",
+        "Acostumbrado a trabajar en equipo y bajo presión.",
+        "Habilidad ofimática; Excel intermedio recomendado.",
+        "Conocimientos y experiencia en manejo de sistema SAP.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Disponibilidad de horarios."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Planes de bienestar.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-008"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Auditor de Control Interno",
+      "ciudad": "Villanueva",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Distribuidora EDT Honduras busca Auditor de Control Interno para apoyar auditoría y control de inventarios en Villanueva.",
+      "requisitos": [
+        "Ser pasante de licenciatura en Contabilidad y Finanzas, Administración de Empresas, Negocios, Economía o carrera afín.",
+        "Uno a dos años de experiencia en puestos similares como auditor o en control interno.",
+        "Conocimiento en contabilidad, inventarios, liquidaciones, créditos, arqueos de caja y facturación.",
+        "Experiencia en redacción de actas e informes de auditoría y control de inventarios.",
+        "Acostumbrado a trabajar en equipo.",
+        "Habilidad ofimática y conocimientos de SAP.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Vehículo y licencia vigente.",
+        "Flexibilidad de horarios y disponibilidad para viajar."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Planes de bienestar.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-009"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Coordinador de Control Interno",
+      "ciudad": "Comayagua",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Distribuidora EDT Honduras busca Coordinador de Control Interno para dirigir actividades de auditoría y control interno en Comayagua.",
+      "requisitos": [
+        "Licenciatura en Contabilidad y Finanzas, Administración de Empresas, Negocios, Economía o carrera afín.",
+        "Dos a tres años de experiencia en puestos similares como coordinador, jefe o líder de auditoría y control interno.",
+        "Conocimiento en contabilidad, inventarios, liquidaciones, créditos, arqueos de caja y facturación.",
+        "Experiencia en redacción de actas e informes de auditoría y control de inventarios.",
+        "Acostumbrado a trabajar en equipo.",
+        "Habilidad ofimática y conocimientos de SAP.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Vehículo y licencia vigente.",
+        "Flexibilidad de horarios y disponibilidad para viajar."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Planes de bienestar.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-010"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Coordinador de Créditos y Cobros",
+      "ciudad": "Danlí",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Distribuidora EDT Honduras busca Coordinador de Créditos y Cobros para gestionar cartera, conciliaciones y procesos administrativos en Danlí.",
+      "requisitos": [
+        "Licenciatura en Contabilidad y Finanzas, Administración de Empresas, Negocios o carrera afín.",
+        "Experiencia en manejo de carteras de créditos y cobros, conciliaciones, liquidaciones y procesos administrativos, o en puestos similares en empresas de venta y distribución de productos de consumo masivo, como bebidas o alimentos.",
+        "Talento numérico e integridad para manejar activos.",
+        "Habilidad para liderar equipos de trabajo, comunicación efectiva y orientación al logro de objetivos.",
+        "Habilidad ofimática; Excel intermedio recomendado. Conocimientos y manejo de sistema SAP.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Vehículo, licencia vigente y disponibilidad de horarios."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-011"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50431878125",
+      "telefono": "",
+      "correo": "kathyferrera@icasa.com.gt",
+      "whatsapps": [
+        "50431878125"
+      ],
+      "telefonos": [],
+      "correos": [
+        "kathyferrera@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Temporal",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Reclutador Temporal",
+      "ciudad": "Tegucigalpa, Villanueva",
+      "categoria": "Recursos Humanos",
+      "descripcion": "Distribuidora EDT Honduras busca Reclutador Temporal para apoyar procesos de reclutamiento masivo, selección, contratación e inducción en Tegucigalpa y Villanueva.",
+      "requisitos": [
+        "Título universitario en Psicología o carreras de Recursos Humanos.",
+        "Experiencia comprobada en reclutamiento masivo, selección, contratación e inducción en empresas de consumo masivo de bebidas o alimentos.",
+        "Alta creatividad y amplia red de contactos a nivel nacional para desarrollar estrategias de atracción y captación de talento humano.",
+        "Excelente manejo de herramientas ofimáticas, SAP, redes sociales, inteligencia artificial y plataformas para reclutamiento masivo a nivel nacional.",
+        "Organización y buen manejo y cuidado de documentos.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Disponibilidad de horarios.",
+        "Vehículo en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [],
+      "id": "ohn-20261224-012"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Auxiliar de Ventas en Tiendas de Conveniencia",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "Distribuidora EDT Honduras busca Auxiliar de Ventas para tiendas de conveniencia en Tegucigalpa.",
+      "requisitos": [
+        "Secundaria completa como educación mínima.",
+        "Experiencia como vendedor de tiendas de conveniencia, mercaderista, display o puestos similares en empresas de venta de productos de consumo masivo, como bebidas o alimentos.",
+        "Acostumbrado a trabajar en campo y con base en metas.",
+        "Habilidad con tecnología HandHeld y sistemas de levantamiento de pedidos.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Disponibilidad para viajar y flexibilidad de horarios.",
+        "Poseer motocicleta y licencia de moto vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo de acuerdo con el puesto.",
+        "Seguro de vida.",
+        "Seguro médico privado.",
+        "Plan de carrera.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-013"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Vendedor Preventa Emergente",
+      "ciudad": "El Progreso",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "Distribuidora EDT Honduras busca Vendedor Preventa Emergente para El Progreso.",
+      "requisitos": [
+        "Ser pasante universitario; secundaria completa como grado mínimo de estudios.",
+        "Experiencia en ventas de productos de consumo masivo y habilidad para negociar.",
+        "Acostumbrado a trabajar en campo y con base en metas.",
+        "Habilidad con tecnología HandHeld o celulares Android.",
+        "Disponibilidad para viajar y flexibilidad de horarios.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Poseer motocicleta en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida.",
+        "Seguro médico privado.",
+        "Plan de carrera.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-014"
+    },
+    {
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50487423284",
+      "telefono": "",
+      "correo": "talentoedthn@icasa.com.gt",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "titulo": "Vendedor Preventa Detalle",
+      "ciudad": "Tela",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "Distribuidora EDT Honduras busca Vendedor Preventa Detalle para atender la ciudad de Tela.",
+      "requisitos": [
+        "Ser pasante universitario; secundaria completa como grado mínimo de estudios.",
+        "Experiencia en ventas de productos de consumo masivo y habilidad para negociar.",
+        "Acostumbrado a trabajar en campo y con base en metas.",
+        "Habilidad con tecnología HandHeld o celulares Android.",
+        "Disponibilidad para viajar y flexibilidad de horarios.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Poseer motocicleta en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida.",
+        "Seguro médico privado.",
+        "Plan de carrera.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-015"
+    },
+    {
       "fecha_publicacion": "2026-12-24",
       "fecha_vencimiento": "2027-01-03",
       "destacada": false,
