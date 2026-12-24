@@ -1,6 +1,313 @@
 {
   "actualizado": "2026-12-24",
   "vacantes": [
+  {
+  "id": "ohn-20261224-103859-169",
+  "titulo": "Asesor Técnico SPS",
+  "empresa": "Comercial Maega",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Conocimiento en alineamiento y balanceo.\n\nConocimiento de mecánica.\n\nExperiencia en cambio de aceite y filtros.\n\nExperiencia en cambio de llantas.\n\nExcelente imagen y presentación personal.\n\nBuena comunicación y atención al cliente.\n\nResidir en San Pedro Sula (SPS).",
+  "requisitos": [
+    "Conocimiento en alineamiento y balanceo.",
+    "Conocimiento de mecánica.",
+    "Experiencia en cambio de aceite y filtros.",
+    "Experiencia en cambio de llantas.",
+    "Excelente imagen y presentación personal.",
+    "Buena comunicación y atención al cliente.",
+    "Residir en San Pedro Sula (SPS)."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Estabilidad laboral y prestaciones de ley.",
+    "Capacitación técnica continua.",
+    "Excelente ambiente de trabajo."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+  },
+
+    {
+  "id": "ohn-20261224-103644-168",
+  "titulo": "Técnico de Servicio a Domicilio TEGUCIGALPA",
+  "empresa": "Comercial Maega",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Licencia vigente; manejar moto y vehículo.\n\nConocimiento en mecánica básica.\n\nOrientación al servicio y puntualidad.\n\nBuena presentación y trato cordial.",
+  "requisitos": [
+    "Licencia vigente; manejar moto y vehículo.",
+    "Conocimiento en mecánica básica.",
+    "Orientación al servicio y puntualidad.",
+    "Buena presentación y trato cordial."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Prestaciones de ley y estabilidad.",
+    "Herramientas y capacitación técnica.",
+    "Crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+    },
+
+    {
+  "id": "ohn-20261224-103407-167",
+  "titulo": "Técnico de Servicio a Domicilio SPS",
+  "empresa": "Comercial Maega",
+  "ciudad": "San Pedro Sula",
+  "categoria": "Mantenimiento y Servicios Técnicos",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Licencia vigente; manejar moto y vehículo.\n\nConocimiento en mecánica básica.\n\nOrientación al servicio y puntualidad.\n\nBuena presentación y trato cordial.",
+  "requisitos": [
+    "Licencia vigente; manejar moto y vehículo.",
+    "Conocimiento en mecánica básica.",
+    "Orientación al servicio y puntualidad.",
+    "Buena presentación y trato cordial."
+  ],
+  "beneficios": [
+    "Salario competitivo.",
+    "Prestaciones de ley y estabilidad.",
+    "Herramientas y capacitación técnica.",
+    "Crecimiento dentro de la empresa."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+    },
+
+    {
+  "id": "ohn-20261224-103034-166",
+  "titulo": "Asesor Técnico Comercial LA ENTRADA, COPÁN",
+  "empresa": "Comercial Maega",
+  "ciudad": "Copán",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "- Secundaria completa.\n- Conocimiento en facturación y POS.\n- Vocación de servicio al cliente.\n- Facilidad de expresión y negociación.\n- Manejo del método PEPS e inventarios.\n- Manejo básico de Office y buena imagen.",
+  "requisitos": [
+    "Secundaria completa.",
+    "Conocimiento en facturación y POS.",
+    "Vocación de servicio al cliente.",
+    "Facilidad de expresión y negociación.",
+    "Manejo del método PEPS e inventarios.",
+    "Manejo básico de Office y buena imagen."
+  ],
+  "beneficios": [
+    "Salario base competitivo.",
+    "Prestaciones de ley y estabilidad.",
+    "Capacitación técnica continua.",
+    "Oportunidad de crecimiento."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-16",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+    },
+
+    {
+  "id": "ohn-20261224-102612-165",
+  "titulo": "Asesor Técnico Comercial EL PROGRESO, YORO",
+  "empresa": "Comercial Maega",
+  "ciudad": "El Progreso",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "- Conocimiento en facturación y POS.\n- Vocación de servicio al cliente.\n- Facilidad de expresión y negociación.\n- Manejo del método PEPS e inventarios.\n- Manejo básico de Office y buena imagen.",
+  "requisitos": [
+    "Conocimiento en facturación y POS.",
+    "Vocación de servicio al cliente.",
+    "Facilidad de expresión y negociación.",
+    "Manejo del método PEPS e inventarios.",
+    "Manejo básico de Office y buena imagen."
+  ],
+  "beneficios": [
+    "Salario base competitivo.",
+    "Prestaciones de ley y estabilidad.",
+    "Capacitación técnica continua.",
+    "Oportunidad de crecimiento."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-09",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+    },
+
+    {
+  "id": "ohn-20261224-101805-164",
+  "titulo": "Ejecutivo de Ventas TEGUCIGALPA",
+  "empresa": "Comercial Maega",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ventas y Comercial",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "- Secundaria completa.\n- Experiencia en ventas de campo.\n- Conocimiento en venta de baterías, lubricantes, motobaterías y repuestos.\n- Prospección, apertura y seguimiento de cartera.\n- Habilidad de negociación y cierre de ventas.\n- Licencia vigente; conducir vehículo mecánico y motocicleta.\n- Facilidad de expresión y excelente atención al cliente.\n- Orientado al cumplimiento de metas y resultados.",
+  "requisitos": [
+    "Secundaria completa.",
+    "Experiencia en ventas de campo.",
+    "Conocimiento en venta de baterías, lubricantes, motobaterías y repuestos.",
+    "Prospección, apertura y seguimiento de cartera.",
+    "Habilidad de negociación y cierre de ventas.",
+    "Licencia vigente; conducir vehículo mecánico y motocicleta.",
+    "Facilidad de expresión y excelente atención al cliente.",
+    "Orientado al cumplimiento de metas y resultados."
+  ],
+  "beneficios": [
+    "Salario base competitivo.",
+    "Prestaciones de ley.",
+    "Capacitación constante sobre productos.",
+    "Estabilidad laboral y crecimiento profesional.",
+    "Excelente ambiente de trabajo."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-08",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": ""
+    },
+
+    {
+  "id": "ohn-20261224-101429-163",
+  "titulo": "Asesor Técnico Comercial TEGUCIGALPA",
+  "empresa": "Comercial Maega",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Atención al Cliente y Call Center / BPO",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "- Secundaria completa.\n- Conocimiento en facturación y POS.\n- Vocación de servicio al cliente.\n- Facilidad de expresión y negociación.\n- Manejo del método PEPS e inventarios.\n- Manejo básico de Office y buena imagen.",
+  "requisitos": [
+    "Secundaria completa.",
+    "Conocimiento en facturación y POS.",
+    "Vocación de servicio al cliente.",
+    "Facilidad de expresión y negociación.",
+    "Manejo del método PEPS e inventarios.",
+    "Manejo básico de Office y buena imagen."
+  ],
+  "beneficios": [
+    "Salario base competitivo.",
+    "Prestaciones de ley y estabilidad.",
+    "Capacitación técnica continua.",
+    "Oportunidad de crecimiento."
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nUsa el botón para aplicar en línea.",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_vencimiento": "2027-01-08",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50494394665",
+  "telefono": "",
+  "correo": "gladys.valenzuela@comercialmaega.com",
+  "whatsapps": [
+    "50494394665"
+  ],
+  "telefonos": [],
+  "correos": [
+    "gladys.valenzuela@comercialmaega.com"
+  ],
+  "url_aplicar": "¡Únete a Comercial Maega! Secundaria completa, facturación, servicio al cliente y método PEPS. CV al WhatsApp 9439-4665 o gladys.valenzuela@comercialmaega.com"
+    },
+    
     {
       "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
       "fecha_publicacion": "2026-12-24",
