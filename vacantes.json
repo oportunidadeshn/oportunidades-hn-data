@@ -25707,6 +25707,72 @@
       "telefonos": [],
       "correos": [],
       "url_aplicar": "https://forms.office.com/r/w3TzKgydJj"
+    },
+    {
+      "id": "ohn-20261224-020",
+      "titulo": "Asistente de Jefe de Tienda",
+      "empresa": "Grupo Farsiman (Farmacia Simán)",
+      "ciudad": "Roatán",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Grupo Farsiman busca Asistente de Jefe de Tienda para Farmacia Simán en Roatán.",
+      "requisitos": [
+        "Ser estudiante universitario de Administración de Empresas, Mercadeo, Contabilidad o carreras afines.",
+        "Disponibilidad de horario y movilización.",
+        "Residir en Roatán."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico o completar la postulación en línea.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rocio.garcia@farsiman.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rocio.garcia@farsiman.com"
+      ],
+      "url_aplicar": "https://grupofarsiman.evaluar.com/trabajo/asistente-de-jefe-de-tienda-roatan-3/"
+    },
+    {
+      "id": "ohn-20261224-021",
+      "titulo": "Asistente de Jefe de Tienda",
+      "empresa": "Grupo Farsiman (Farmacia Simán)",
+      "ciudad": "Arizona",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Grupo Farsiman busca Asistente de Jefe de Tienda para Farmacia Simán en Arizona, Atlántida.",
+      "requisitos": [
+        "Ser estudiante universitario de Administración de Empresas, Mercadeo, Contabilidad o carreras afines.",
+        "Disponibilidad de horario y movilización.",
+        "Residir en Arizona, Atlántida."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rocio.garcia@farsiman.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rocio.garcia@farsiman.com"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
