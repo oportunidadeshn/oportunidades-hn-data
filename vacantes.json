@@ -1,6 +1,236 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "vacantes": [
+    {
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "correo": "talentoedthn@icasa.com.gt",
+      "telefono": "",
+      "whatsapp": "50487423284",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "url_aplicar": "",
+      "titulo": "Vendedor Preventa Detalle",
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "ciudad": "Comayagua, Danlí, Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "Distribuidora EDT Honduras busca Vendedor Preventa Detalle para atender las ciudades de Comayagua, Danlí y Tegucigalpa.",
+      "requisitos": [
+        "Pasante universitario; secundaria completa como grado mínimo de estudios.",
+        "Experiencia en ventas de productos de consumo masivo y habilidad para negociar.",
+        "Acostumbrado a trabajar en campo y con base en metas.",
+        "Habilidad en el uso de tecnología, como HandHeld o celulares Android.",
+        "Disponibilidad para viajar y flexibilidad de horarios.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Poseer motocicleta en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida y seguro médico privado.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-001"
+    },
+    {
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "correo": "talentoedthn@icasa.com.gt",
+      "telefono": "",
+      "whatsapp": "50487423284",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "url_aplicar": "",
+      "titulo": "Vendedor Preventa Mayoreo",
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "ciudad": "Comayagua, Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "descripcion": "Distribuidora EDT Honduras busca Vendedores Preventa Mayoreo para las ciudades de Comayagua y Tegucigalpa.",
+      "requisitos": [
+        "Secundaria completa o ser pasante universitario de Mercadotecnia, Negocios o carreras afines.",
+        "Experiencia en puestos de atención a clientes de volumen en empresas de venta de productos de consumo masivo, como bebidas o alimentos.",
+        "Acostumbrado a trabajar en campo y con base en metas.",
+        "Conocimientos en cobros por medio de POS/LINK.",
+        "Habilidad en el uso de tecnología, como HandHeld o celulares Android.",
+        "Disponibilidad para viajar en el litoral Atlántico.",
+        "Poseer vehículo en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida y seguro médico privado.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-002"
+    },
+    {
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "correo": "talentoedthn@icasa.com.gt",
+      "telefono": "",
+      "whatsapp": "50487423284",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "url_aplicar": "",
+      "titulo": "Vista Bodega",
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "ciudad": "Danlí, Choluteca",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "descripcion": "Distribuidora EDT Honduras busca Vista Bodega para las ciudades de Danlí y Choluteca.",
+      "requisitos": [
+        "Ser pasante universitario de Ingeniería Industrial, Logística, Administración de Empresas o contar con secundaria completa como formación mínima.",
+        "Mínimo un año de experiencia en puestos similares.",
+        "Experiencia en manejo de almacén, carga y descarga de productos, inventarios, rotación, colocación, estibado de productos y armado de pedidos.",
+        "Acostumbrado a trabajar en equipo y en turnos rotativos.",
+        "Manejo de trocos y haister.",
+        "Certificado en manejo de montacargas, indispensable.",
+        "Habilidad con la computadora, especialmente agilidad con el teclado para digitar datos.",
+        "Habilidad para liderar equipos de auxiliares de bodega.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Seguro de vida y seguro médico privado.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-003"
+    },
+    {
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "correo": "talentoedthn@icasa.com.gt",
+      "telefono": "",
+      "whatsapp": "50487423284",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "url_aplicar": "",
+      "titulo": "Auxiliar de Bodega",
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "ciudad": "Tegucigalpa, Danlí, Villanueva",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "descripcion": "Distribuidora EDT Honduras busca Auxiliares de Bodega para Tegucigalpa, Danlí y Villanueva.",
+      "requisitos": [
+        "Secundaria completa como formación mínima.",
+        "Mínimo un año de experiencia en puestos similares.",
+        "Experiencia en manejo de almacén, carga y descarga de productos, inventarios, rotación, colocación, estibado de productos y armado de pedidos en empresas de consumo masivo.",
+        "Acostumbrado a trabajar en equipo y en turnos rotativos.",
+        "Manejo de trocos y montacargas.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia."
+      ],
+      "beneficios": [
+        "Salario de acuerdo con la ley.",
+        "Seguro de vida y seguro médico privado.",
+        "Estabilidad laboral.",
+        "Beneficios de ley."
+      ],
+      "id": "ohn-20261224-004"
+    },
+    {
+      "fecha_publicacion": "2026-12-24",
+      "fecha_vencimiento": "2027-01-03",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico o WhatsApp.",
+      "correo": "talentoedthn@icasa.com.gt",
+      "telefono": "",
+      "whatsapp": "50487423284",
+      "whatsapps": [
+        "50487423284",
+        "50487421395"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentoedthn@icasa.com.gt"
+      ],
+      "url_aplicar": "",
+      "titulo": "Coordinador de Distribución y Logística",
+      "empresa": "Distribuidora EDT Honduras, S.A. de C.V.",
+      "ciudad": "Tegucigalpa, Villanueva",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "descripcion": "Distribuidora EDT Honduras busca Coordinador de Distribución y Logística para las ciudades de Tegucigalpa y Villanueva.",
+      "requisitos": [
+        "Formación en Ingeniería Industrial, Ingeniería Mecánica, licenciatura o técnico en Logística, o carreras afines.",
+        "Mínimo tres años de experiencia en el área de logística de distribución.",
+        "Conocimiento en manejo de personal, sistemas de distribución, logística, planificación y coordinación de flota para distribución.",
+        "Habilidad numérica y ofimática, comunicación efectiva, resolución de problemas, liderazgo, influencia y desarrollo de otros, toma de decisiones, controles, mejora continua y efectividad en la ejecución.",
+        "Orientación a resultados y calidad.",
+        "Acostumbrado a trabajar bajo presión.",
+        "Disponibilidad para viajar y flexibilidad de horarios.",
+        "Actitud positiva, alto grado de responsabilidad e iniciativa propia.",
+        "Poseer vehículo en perfectas condiciones y licencia vigente."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de acuerdo con la ley hondureña.",
+        "Seguro médico y de vida.",
+        "Planes de bienestar.",
+        "Oportunidades de desarrollo y crecimiento profesional.",
+        "Estabilidad laboral."
+      ],
+      "id": "ohn-20261224-005"
+    },
     {
       "id": "ohn-20261223-195",
       "titulo": "Contador(a)",
