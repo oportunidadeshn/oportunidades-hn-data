@@ -17,7 +17,7 @@
       "id": "ohn-20261223-180",
       "titulo": "Subgerente Legal",
       "empresa": "Grupo Inversa",
-      "ciudad": "",
+      "ciudad": "San Pedro Sula",
       "categoria": "Legal",
       "descripcion": "Grupo Inversa busca un Subgerente Legal para brindar asesoría, dirección y soporte jurídico integral a las empresas del grupo, asegurar el cumplimiento normativo, gestionar riesgos legales y proteger los intereses corporativos.",
       "requisitos": [
@@ -30,7 +30,7 @@
       "beneficios": [],
       "como_aplicar": "Envía tu CV por correo electrónico.",
       "fecha_vencimiento": "2027-01-02",
-      "activa": false,
+      "activa": true,
       "correo": "auxiliar.rrhh.sps@inversa.hn",
       "correos": [
         "auxiliar.rrhh.sps@inversa.hn"
