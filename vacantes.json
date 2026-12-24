@@ -2,6 +2,118 @@
   "actualizado": "2026-12-23",
   "vacantes": [
     {
+      "fecha_publicacion": "2026-12-23",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50432219704",
+      "telefono": "",
+      "correo": "rrhh@inelechn.net",
+      "whatsapps": [
+        "50432219704"
+      ],
+      "telefonos": [],
+      "correos": [
+        "rrhh@inelechn.net"
+      ],
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "id": "ohn-20261223-183",
+      "titulo": "Asistente Administrativa",
+      "empresa": "Inelec",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Administración y Oficina",
+      "descripcion": "Inelec busca Asistente Administrativa para asistir a la Gerencia General y apoyar procesos de licitación, preparación de cotizaciones y manejo de reportes.",
+      "requisitos": [
+        "Pasante universitaria de Administración de Empresas o carreras afines.",
+        "Uno a dos años de experiencia.",
+        "Manejo de Microsoft Office y Odoo.",
+        "Experiencia en procesos de licitación.",
+        "Conocimiento de ISO 9001.",
+        "Familiaridad con el área de mantenimiento."
+      ],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+      "fecha_vencimiento": "2027-01-02"
+    },
+    {
+      "fecha_publicacion": "2026-12-23",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494201085",
+      "telefono": "",
+      "correo": "stephany.izaguirre@azunosa.com",
+      "whatsapps": [
+        "50494201085"
+      ],
+      "telefonos": [],
+      "correos": [
+        "stephany.izaguirre@azunosa.com"
+      ],
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "id": "ohn-20261223-184",
+      "titulo": "Auditor Sénior",
+      "empresa": "Azunosa",
+      "ciudad": "El Progreso",
+      "categoria": "Contabilidad y Finanzas",
+      "descripcion": "Azunosa busca Auditor Sénior para planificar y redactar informes de auditoría, y ejecutar auditorías operativas, de procesos, contables y financieras.",
+      "requisitos": [
+        "Licenciatura en Contaduría Pública.",
+        "Manejo de SAP.",
+        "Manejo de análisis de datos.",
+        "Conocimiento en COSO ERM.",
+        "Pensamiento analítico.",
+        "Experiencia mínima de un año."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_vencimiento": "2027-01-15"
+    },
+    {
+      "fecha_publicacion": "2026-12-23",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rerazo@broomsandmops.net",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rerazo@broomsandmops.net"
+      ],
+      "url_aplicar": "",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "id": "ohn-20261223-185",
+      "titulo": "Comprador de Materiales Textiles",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Choloma",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "descripcion": "Empresa confidencial busca Comprador de Materiales Textiles para realizar compras de campo y visitar proveedores de fibra textil.",
+      "requisitos": [
+        "Educación universitaria.",
+        "Mínimo dos años de experiencia en compras de campo, preferiblemente en el rubro textil.",
+        "Conocimiento de fibras textiles, clasificación y calidad de materiales.",
+        "Habilidad para negociar y desarrollar proveedores.",
+        "Disposición para realizar trabajo de campo y visitar proveedores de fibra textil.",
+        "Vehículo o motocicleta y licencia de conducir vigente."
+      ],
+      "como_aplicar": "Envía tu CV e incluye tus pretensiones salariales.",
+      "fecha_vencimiento": "2027-01-02"
+    },
+    {
       "id": "ohn-20261223-182",
       "titulo": "Ejecutivo de Mercadeo y Comercialización",
       "empresa": "Mall Premier",
