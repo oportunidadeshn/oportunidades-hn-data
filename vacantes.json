@@ -26212,6 +26212,87 @@
       "telefonos": [],
       "correos": [],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261226-005",
+      "titulo": "Supervisor de Tarjeta de Crédito",
+      "empresa": "Cooperativa Sagrada Familia",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Cooperativa Sagrada Familia busca Supervisor de Tarjeta de Crédito para Tegucigalpa. El puesto monitorea la contabilidad de la tarjeta y propone estrategias de crecimiento, mejora continua y actualización de políticas, reglamentos y procesos.",
+      "requisitos": [
+        "Licenciatura en Contaduría Pública, Administración de Empresas o carreras afines.",
+        "Dos años de experiencia laboral.",
+        "Conocimientos contables y elaboración de estados financieros.",
+        "Conocimientos en elaboración de nuevos productos, presupuestos y planes operativos.",
+        "Conocimientos en administración de cartera de préstamos y riesgos.",
+        "Conocimientos en leyes tributarias y laborales, análisis e interpretación de estados financieros y Normas Internacionales de Información Financiera.",
+        "Conocimientos de Excel financiero, administración de riesgos de crédito y administración de personal."
+      ],
+      "beneficios": [
+        "Seguro médico hospitalario.",
+        "Excelente clima laboral.",
+        "Beneficios estipulados por ley: décimo tercer y décimo cuarto mes de salario y Seguro Social."
+      ],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico. Indicar en el asunto el nombre de la plaza y la ciudad.",
+      "fecha_publicacion": "2026-12-26",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamiento_coopsafa@sagradafamilia.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento_coopsafa@sagradafamilia.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261226-006",
+      "titulo": "Analista de Crédito",
+      "empresa": "Cooperativa Sagrada Familia",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Cooperativa Sagrada Familia busca Analista de Crédito para Tegucigalpa. El puesto analiza solicitudes de crédito que se presentan a los comités resolutivos y verifica que los expedientes contengan la información necesaria para mitigar los riesgos.",
+      "requisitos": [
+        "Licenciatura en carreras administrativas o afines.",
+        "Dos años de experiencia laboral.",
+        "Conocimientos en análisis de riesgos y créditos.",
+        "Conocimiento de zonas de riesgo natural y social.",
+        "Conocimientos en calificación de proyectos habitacionales.",
+        "Experiencia o conocimientos en análisis de créditos corporativos, hipotecarios y PYME."
+      ],
+      "beneficios": [
+        "Seguro médico hospitalario.",
+        "Excelente clima laboral.",
+        "Beneficios estipulados por ley: décimo tercer y décimo cuarto mes de salario y Seguro Social."
+      ],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico. Indicar en el asunto el nombre de la plaza y la ciudad.",
+      "fecha_publicacion": "2026-12-26",
+      "fecha_vencimiento": "2026-12-31",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamiento_coopsafa@sagradafamilia.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento_coopsafa@sagradafamilia.hn"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
