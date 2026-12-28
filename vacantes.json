@@ -2,6 +2,142 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+  "id": "ohn-20261228-112509-170",
+  "titulo": "Jefe de Mantenimiento y Servicios Generales",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Servicios Generales y Oficios",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Planificar y velar por el mantenimiento preventivo y correctivo de las edificaciones, equipos de oficina y vehículos, así como de proporcionar oportuna y eficientemente el apoyo en servicios generales (transporte, ornato, vigilancia, mensajería).",
+  "requisitos": [
+    "Educación:",
+    "Preferiblemente Ingeniería Industrial, Administración de Empresas, Relaciones Industriales o afines",
+    "Formación:",
+    "Procesadores de texto: Microsoft Word, Google Docs, LibreOffice Writer.",
+    "Hojas de cálculo: Microsoft Excel, Google Sheets, LibreOffice Calc.",
+    "Software de correo electrónico: Microsoft Outlook, Gmail, alternativas online y software libre."
+  ],
+  "beneficios": [
+    "Beneficios de Ley, Seguro contra Accidentes y Seguro de Vida"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as) enviar hoja de vida con aspiración salarial al correo: oficial.reclutamiento.rh@gmail.com, colocar en el asunto: “JEFE DE MANTENIMIENTO”·",
+  "fecha_publicacion": "2026-12-28",
+  "fecha_vencimiento": "2027-01-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "oficial.reclutamiento.rh@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "oficial.reclutamiento.rh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+
+    {
+  "id": "ohn-20261228-113006-171",
+  "titulo": "Oficial de Almacén",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Logística, Compras y Cadena de Suministro",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Requerimos de OFICIAL DE ALMACÉN, para la ciudad de Tegucigalpa.\n\nObjetivo: Recepcionar y almacenar productos, medicamentos, insumos y suministros, de acuerdo con lo estipulado en el Manual para la Administración de Inventarios, protocolos establecidos por la SESAL, Colegio de Químico-Farmacéuticos de Honduras y/o especificaciones técnicas.",
+  "requisitos": [
+    "Requisitos:",
+    "Educación: Educación Secundaria Completa, de preferencia en áreas como Perito Mercantil y Contador Público, Bachiller Técnico en: Contaduría y Finanzas, Bachiller en Banca y Finanzas, Administración de Empresas, Cooperativismo. Administraciónde empresas",
+    "Formación / Conocimientos:",
+    "Ofimática a nivel básico (Procesadores de texto: Microsoft Word, Google Docs, LibreOffice Writer. Hojas de cálculo: Microsoft Excel, Google Sheets, LibreOffice Calc.;",
+    "Software de correo electrónico: Microsoft Outlook, Gmail, alternativas online y software libre.",
+    "Conocimiento básico de la Normativa Sanitaria Hondureña vigente (ARSA).",
+    "Experiencia: Mínimo 1 año de experiencia en control de inventarios en almacenes y/o bodegas, de preferencia productos farmacéuticos o similares.",
+    "Principales Habilidades deseadas:",
+    "Orientación a Resultados",
+    "Orientación al Cliente",
+    "Responsabilidad",
+    "Adaptabilidad",
+    "Dinamismo",
+    "Facilidad de Aprendizaje",
+    "Iniciativa"
+  ],
+  "beneficios": [
+    "Beneficios de Ley, Seguro contra Accidentes, Seguro de Vida"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as) enviar hoja de vida con aspiración salarial al correo: oficial.reclutamiento.rh@gmail.com, colocar en el asunto: “OFICIAL DE ALMACÉN”·",
+  "fecha_publicacion": "2026-12-28",
+  "fecha_vencimiento": "2027-01-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "oficial.reclutamiento.rh@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "oficial.reclutamiento.rh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+
+    {
+  "id": "ohn-20261228-113452-172",
+  "titulo": "Regente de Farmacia",
+  "empresa": "ONG",
+  "ciudad": "Tegucigalpa, La Ceiba",
+  "categoria": "Salud",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "Requerimos de REGENTE DE FARMACIA uno para la ciudad de Tegucigalpa y uno para la ciudad de La Ceiba\n\nObjetivo: Gestionar la compra de medicamentos, material gastable y otros, aplicando la legislación vigente y los procedimientos administrativos de la Institución.",
+  "requisitos": [
+    "Requisitos Educación y Experiencia:",
+    "Doctor(a) en Ciencias Químicas y Farmacia",
+    "Miembro activo del Colegio de Químicos Farmacéuticos de Honduras con solvencia al día.",
+    "1 año de experiencia en gestión de inventarios de psicotrópicos y estupefacientes.",
+    "Formación complementaria:",
+    "Manejo de Office, correo electrónico y plataformas de comunicación en línea",
+    "Conocimiento de las Normativas de la ARSA y buenas prácticas de almacenamiento y dispensación",
+    "Técnicas de Ventas",
+    "Habilidades Deseadas",
+    "Liderazgo",
+    "Capacidad Analítica",
+    "Orientación a Resultados",
+    "Orientación al Cliente",
+    "Capacidad de Organización",
+    "Comunicación",
+    "Resolución de Problemas"
+  ],
+  "beneficios": [
+    "Beneficios de Ley, Seguro contra Accidentes y Seguro de Vida"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as) enviar hoja de vida con aspiración salarial al correo: oficial.reclutamiento.rh@gmail.com, colocar en el asunto: “Regente”·",
+  "fecha_publicacion": "2026-12-28",
+  "fecha_vencimiento": "2027-01-20",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "oficial.reclutamiento.rh@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "oficial.reclutamiento.rh@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
       "id": "ohn-20261226-001",
       "titulo": "Guardaespaldas",
       "empresa": "Comercial Maega",
