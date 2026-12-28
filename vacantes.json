@@ -1,6 +1,52 @@
 {
   "actualizado": "2026-12-28",
   "vacantes": [
+    {
+      "id": "ohn-20261228-201",
+      "titulo": "Ayudante de Bodega",
+      "empresa": "Asociación Arca de Esperanzas",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar las labores del Programa de Reciclaje mediante la carga y descarga de materiales, el manejo de vehículo pesado y la atención a clientes.",
+      "requisitos": [
+        "Educación secundaria completa.",
+        "Género masculino.",
+        "Mayor de 25 años.",
+        "Habilidades y fortaleza muscular para realizar carga y descarga de materiales.",
+        "Experiencia en manejo de vehículo pesado y licencia pesada vigente (indispensable).",
+        "Conocimientos básicos de mecánica automotriz.",
+        "Residir en Tegucigalpa.",
+        "Conocimiento de rutas en la zona.",
+        "Buena atención al cliente.",
+        "Disponibilidad inmediata.",
+        "Presentar constancias laborales de trabajos anteriores.",
+        "Capacidad para comunicarse verbalmente de forma correcta.",
+        "Puntualidad, honestidad y proactividad."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Permanencia con todos los beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu hoja de vida por WhatsApp antes de la fecha límite indicada.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-04",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433727226",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [
+        "50433727226"
+      ],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": ""
+    },
    {
   "id": "ohn-20261228-153841-175",
   "titulo": "Tecnico de Mantenimiento General",
