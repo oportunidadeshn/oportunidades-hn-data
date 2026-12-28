@@ -2,94 +2,92 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
-  "id": "ohn-20261228-141815-173",
-  "titulo": "Auxiliar de Almacén",
-  "empresa": "Empresa confidencial",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Logística, Compras y Cadena de Suministro",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": true,
-  "pasantia": false,
-  "descripcion": "Objetivo: Apoyar en la recepción y despacho de productos del almacén; y el adecuado almacenamiento del inventario.",
-  "requisitos": [
-    "Requisitos:",
-    "Educación Secundaria completa (preferiblemente)",
-    "Mayor de 21 años",
-    "Experiencia en tareas de apoyo en almacenes y/o bodegas.",
-    "Licencia de Conducir (vehículo / motocicleta)",
-    "Competencias y Habilidades:",
-    "Orientación al Cliente",
-    "Responsabilidad",
-    "Adaptabilidad",
-    "Dinamismo",
-    "Facilidad de Aprendizaje",
-    "Iniciativa"
-  ],
-  "beneficios": [
-    "Beneficios de Ley, Seguros contra Accidentes y de Vida"
-  ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as)  enviar hoja de vida al correo: oficial.reclutamiento.rh@gmail.com, indicando aspiración salarial, colocar en el asunto: “Auxiliar de Almacén”.",
-  "fecha_publicacion": "2026-12-28",
-  "fecha_vencimiento": "2027-01-20",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "",
-  "telefono": "",
-  "correo": "oficial.reclutamiento.rh@gmail.com",
-  "whatsapps": [],
-  "telefonos": [],
-  "correos": [
-    "oficial.reclutamiento.rh@gmail.com"
-  ],
-  "url_aplicar": ""
-},
-
+      "id": "ohn-20261228-141815-173",
+      "titulo": "Auxiliar de Almacén",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Objetivo: Apoyar en la recepción y despacho de productos del almacén; y el adecuado almacenamiento del inventario.",
+      "requisitos": [
+        "Requisitos:",
+        "Educación Secundaria completa (preferiblemente)",
+        "Mayor de 21 años",
+        "Experiencia en tareas de apoyo en almacenes y/o bodegas.",
+        "Licencia de Conducir (vehículo / motocicleta)",
+        "Competencias y Habilidades:",
+        "Orientación al Cliente",
+        "Responsabilidad",
+        "Adaptabilidad",
+        "Dinamismo",
+        "Facilidad de Aprendizaje",
+        "Iniciativa"
+      ],
+      "beneficios": [
+        "Beneficios de Ley, Seguros contra Accidentes y de Vida"
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as)  enviar hoja de vida al correo: oficial.reclutamiento.rh@gmail.com, indicando aspiración salarial, colocar en el asunto: “Auxiliar de Almacén”.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-20",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "oficial.reclutamiento.rh@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "oficial.reclutamiento.rh@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
     {
-  "id": "ohn-20261228-142144-174",
-  "titulo": "Técnico en Mantenimiento",
-  "empresa": "Empresa confidencial",
-  "ciudad": "Copán",
-  "categoria": "Mantenimiento y Servicios Técnicos",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "Objetivo: Apoyar actividades administrativas: trámites, pagos, compras, cotizaciones, entrega de correspondencia, movilización de personal, equipo y materiales; así como apoyar con mantenimientos básicos.",
-  "requisitos": [
-    "Requisitos:",
-    "Bachiller Técnico Profesional en cualquier área.",
-    "1 año de experiencia en tareas de apoyo y servicios generales (movilización de personal y/o equipo, entrega de correspondencia, compras menores, otros.",
-    "Licencia de Conducir vehículo vigente",
-    "Competencias y Habilidades:",
-    "Orientación al Cliente",
-    "Responsabilidad",
-    "Adaptabilidad",
-    "Dinamismo",
-    "Facilidad de Aprendizaje",
-    "Iniciativa"
-  ],
-  "beneficios": [
-    "Beneficios de Ley, Seguros (Accidente y Vida)"
-  ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as)  enviar hoja de vida con aspiración salarial al correo: oficial.reclutamiento.rh@gmail.com, indicando en el asunto: “AUXILIAR DE MANTENIMIENTO”.",
-  "fecha_publicacion": "2026-12-28",
-  "fecha_vencimiento": "2027-01-20",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "",
-  "telefono": "",
-  "correo": "oficial.reclutamiento.rh@gmail.com",
-  "whatsapps": [],
-  "telefonos": [],
-  "correos": [
-    "oficial.reclutamiento.rh@gmail.com"
-  ],
-  "url_aplicar": ""
-},
-    
+      "id": "ohn-20261228-142144-174",
+      "titulo": "Técnico en Mantenimiento",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Copán",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Objetivo: Apoyar actividades administrativas: trámites, pagos, compras, cotizaciones, entrega de correspondencia, movilización de personal, equipo y materiales; así como apoyar con mantenimientos básicos.",
+      "requisitos": [
+        "Requisitos:",
+        "Bachiller Técnico Profesional en cualquier área.",
+        "1 año de experiencia en tareas de apoyo y servicios generales (movilización de personal y/o equipo, entrega de correspondencia, compras menores, otros.",
+        "Licencia de Conducir vehículo vigente",
+        "Competencias y Habilidades:",
+        "Orientación al Cliente",
+        "Responsabilidad",
+        "Adaptabilidad",
+        "Dinamismo",
+        "Facilidad de Aprendizaje",
+        "Iniciativa"
+      ],
+      "beneficios": [
+        "Beneficios de Ley, Seguros (Accidente y Vida)"
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nInteresados (as)  enviar hoja de vida con aspiración salarial al correo: oficial.reclutamiento.rh@gmail.com, indicando en el asunto: “AUXILIAR DE MANTENIMIENTO”.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-20",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "oficial.reclutamiento.rh@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "oficial.reclutamiento.rh@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261228-112509-170",
       "titulo": "Jefe de Mantenimiento y Servicios Generales",
@@ -27033,6 +27031,43 @@
       "telefonos": [],
       "correos": [
         "reclutamiento@palmerola-airport.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-184",
+      "titulo": "Técnico de Planta",
+      "empresa": "SOLER",
+      "ciudad": "San Marcos de Colón, Choluteca",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "SOLER busca Técnico de Planta con experiencia en mantenimiento de aerogeneradores o equipos industriales similares, incluidos sistemas eléctricos, mecánicos e hidráulicos de turbinas eólicas.",
+      "requisitos": [
+        "Técnico en Electricidad, Electromecánica, Energía Renovable o carreras afines.",
+        "Mínimo de dos a tres años de experiencia en mantenimiento de aerogeneradores o equipos industriales similares.",
+        "Conocimiento práctico de sistemas eléctricos, mecánicos e hidráulicos de turbinas eólicas.",
+        "Habilidad para trabajar en equipo y comunicarse efectivamente.",
+        "Orientación a resultados y solución de problemas.",
+        "Licencia de conducir preferible.",
+        "Preferiblemente residir en San Marcos de Colón o Choluteca."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu documentación por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talentohumano@soler-energy.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talentohumano@soler-energy.com"
       ],
       "url_aplicar": ""
     }
