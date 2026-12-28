@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-28",
   "vacantes": [
     {
       "id": "ohn-20261226-001",
@@ -26402,6 +26402,45 @@
       "telefonos": [],
       "correos": [
         "administracionpds@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-001",
+      "titulo": "Asistente Técnico Pedagógico",
+      "empresa": "Universidad Metropolitana de Honduras (UNIMETRO)",
+      "ciudad": "Tocoa",
+      "categoria": "Educación",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "La Universidad Metropolitana de Honduras (UNIMETRO) busca Asistente Técnico Pedagógico para Tocoa, Colón.",
+      "requisitos": [
+        "Licenciatura en Pedagogía y Ciencias de la Educación.",
+        "Asistencia en la coordinación de programas de capacitación docente.",
+        "Conocimientos para planificar, monitorear, ejecutar la supervisión y evaluación docente.",
+        "Conocimiento en fortalecimiento de estrategias y técnicas de enseñanza para docentes.",
+        "Manejo de informes y planes de trabajo.",
+        "Capacidad para trabajar bajo presión.",
+        "Disponibilidad de tiempo.",
+        "Habilidades comunicativas.",
+        "Residir en Tocoa, Colón."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Enviar la hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "vacantes@unimetro.edu.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "vacantes@unimetro.edu.hn"
       ],
       "url_aplicar": ""
     }
