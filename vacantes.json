@@ -27385,6 +27385,122 @@
         "ccruzt@bancatlan.hn"
       ],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-194",
+      "titulo": "Auxiliar de Farmacia",
+      "empresa": "FarmaFácil",
+      "ciudad": "Roatán",
+      "categoria": "Salud",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar la atención y el servicio en farmacia, así como las actividades de caja, según las necesidades del puesto.",
+      "requisitos": [
+        "Secundaria completa.",
+        "Mínimo 1 año de experiencia comprobable en servicio al cliente, caja o farmacia.",
+        "Disponibilidad de horarios."
+      ],
+      "beneficios": [
+        "Salarios competitivos.",
+        "Estabilidad laboral.",
+        "Seguro médico privado."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "recursos.humanos@farmafacilhn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "recursos.humanos@farmafacilhn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-195",
+      "titulo": "Mecánico de Equipo Pesado en Camiones y Cabezales",
+      "empresa": "CYME",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar mantenimiento y reparación de la flota de transporte pesado, incluidos camiones, cabezales y chasis. Se requiere especialización en motores, sistemas eléctricos y mecánicos.",
+      "requisitos": [
+        "Formación como técnico automotriz.",
+        "Documentos en regla.",
+        "Disponibilidad inmediata."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Prestaciones de ley."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "contrataciones@cyme.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "contrataciones@cyme.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-196",
+      "titulo": "Jefe de Crédito",
+      "empresa": "ADEPES",
+      "ciudad": "San Pedro Sula, Tegucigalpa",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Liderar actividades del área de crédito y apoyar la gestión de riesgos y el cumplimiento de objetivos.",
+      "requisitos": [
+        "Licenciatura en Administración, Finanzas, Economía o carreras afines.",
+        "Mínimo 1 año de experiencia en áreas de crédito o puestos similares.",
+        "Capacidad para conducir motocicleta.",
+        "Liderazgo y trabajo en equipo.",
+        "Análisis financiero y gestión de riesgos.",
+        "Comunicación efectiva.",
+        "Orientación a resultados.",
+        "Toma de decisiones.",
+        "Manejo de herramientas informáticas."
+      ],
+      "beneficios": [
+        "Seguro de vida y médico.",
+        "Vacaciones pagadas.",
+        "Beneficios legales.",
+        "Oportunidades de desarrollo profesional.",
+        "Excelente ambiente laboral."
+      ],
+      "como_aplicar": "Envía tu hoja de vida y carta de interés. El afiche no especifica el canal de postulación.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-05",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": false,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": ""
     }
   ]
 }
