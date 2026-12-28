@@ -27546,6 +27546,85 @@
       "telefonos": [],
       "correos": [],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-197",
+      "titulo": "Coordinador de Soluciones Digitales e Información",
+      "empresa": "Cruz Roja Hondureña",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Coordinar la gestión funcional de soluciones digitales y de la información institucional, promoviendo la gobernanza, calidad, integridad, consistencia, precisión y confidencialidad de los datos.",
+      "requisitos": [
+        "Título universitario en Ingeniería en Sistemas, Licenciatura en Informática Administrativa, Gestión de la Información, Ciencias de la Información o carrera afín.",
+        "De 2 a 3 años de experiencia comprobada.",
+        "Disponibilidad para viajar.",
+        "Manejo de vehículo 4x4 de transmisión mecánica y licencia de conducir vigente.",
+        "Experiencia en administración funcional de software corporativo, incluidos ERP, SAP Business One y bases de datos relacionales con consultas SQL.",
+        "Conocimientos en políticas, directrices y procedimientos de gestión y gobernanza de la información durante su ciclo de vida.",
+        "Conocimientos para asegurar calidad, integridad, consistencia, precisión y confidencialidad de la información, y establecer taxonomías, metadatos y diccionarios de datos.",
+        "Experiencia supervisando la operación, configuración y mantenimiento funcional de catálogos de aplicaciones.",
+        "Capacidad para identificar necesidades operativas y coordinar herramientas y formularios digitales, como KoboToolbox, ODK y Google Forms.",
+        "Experiencia administrando sitios internos en Google Sites, intranets o portales institucionales y formularios de recolección de datos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-04",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "vacantes@cruzroja.org.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "vacantes@cruzroja.org.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-198",
+      "titulo": "Operador de Cabezal",
+      "empresa": "Tres Valles",
+      "ciudad": "Cantarranas",
+      "categoria": "Transporte y Distribución",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Operar cabezal para Compañía Azucarera Tres Valles, en Aldea El Porvenir, Cantarranas, Francisco Morazán.",
+      "requisitos": [
+        "Educación primaria completa.",
+        "Licencia de conducir pesada articulada.",
+        "Antecedentes penales vigentes.",
+        "Disponibilidad de horarios.",
+        "Responsabilidad y honestidad.",
+        "Puntualidad y comunicación efectiva.",
+        "Compromiso con las normas de seguridad vial y los procedimientos establecidos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico o postúlate por WhatsApp.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495727422",
+      "telefono": "",
+      "correo": "sgonzales@3valles.hn",
+      "whatsapps": [
+        "50495727422"
+      ],
+      "telefonos": [],
+      "correos": [
+        "sgonzales@3valles.hn"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
