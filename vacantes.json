@@ -2,6 +2,133 @@
   "actualizado": "2026-12-29",
   "vacantes": [
     {
+      "empresa": "La Colonia",
+      "ciudad": "",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar el ingreso, actualización, validación y organización de información en los sistemas de La Colonia.",
+      "requisitos": [
+        "Sexo masculino.",
+        "Pasante universitario de carreras administrativas, Ingeniería Industrial o carreras afines.",
+        "Manejo de Microsoft Excel a nivel intermedio: fórmulas, filtros, tablas dinámicas y búsqueda de datos.",
+        "Residir en el casco urbano.",
+        "Conocimientos básicos en manejo de bases de datos.",
+        "Habilidad para el ingreso, actualización y validación de información en sistemas.",
+        "Capacidad para analizar, organizar y depurar datos.",
+        "Atención al detalle y precisión en el manejo de información.",
+        "Conocimientos básicos de inventarios y codificación de productos (deseable).",
+        "Facilidad para trabajar en equipo y seguir procedimientos establecidos.",
+        "Disponibilidad inmediata."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico, WhatsApp o mediante el portal de empleos.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": false,
+      "whatsapp": "50499880046",
+      "telefono": "",
+      "correo": "rchavez@lacolonia.com",
+      "whatsapps": [
+        "50499880046"
+      ],
+      "telefonos": [],
+      "correos": [
+        "rchavez@lacolonia.com"
+      ],
+      "url_aplicar": "https://empleos.lacolonia.com",
+      "id": "ohn-20261229-020",
+      "titulo": "Auxiliar de Data Maestra"
+    },
+    {
+      "empresa": "Alutech",
+      "ciudad": "Danlí, Santa Rosa de Copán",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Realizar ventas de campo de proyectos y atender la zona geográfica asignada para Alutech.",
+      "requisitos": [
+        "Educación secundaria completa.",
+        "Experiencia en ventas de campo (no indispensable).",
+        "Motocicleta propia (indispensable).",
+        "Conocer la zona geográfica asignada."
+      ],
+      "beneficios": [
+        "Desarrollo profesional.",
+        "Salario más comisión variable por ventas.",
+        "Depreciación y combustible.",
+        "Todos los beneficios de ley.",
+        "Seguro de vida y médico."
+      ],
+      "como_aplicar": "Entrega tu CV en la tienda más cercana o envíalo por correo electrónico.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433375538",
+      "telefono": "",
+      "correo": "reclutamientohn@alutech.hn",
+      "whatsapps": [
+        "50433375538"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamientohn@alutech.hn"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261229-021",
+      "titulo": "Asesor/a Comercial de Proyectos"
+    },
+    {
+      "empresa": "Alutech",
+      "ciudad": "Choloma, San Pedro Sula",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar mantenimiento mecánico preventivo y correctivo de máquinas industriales.",
+      "requisitos": [
+        "Bachiller técnico en Mecánica Industrial.",
+        "Experiencia en mantenimiento mecánico preventivo y correctivo de máquinas industriales.",
+        "Conocimiento de sistemas hidráulicos, de transmisión y reductores.",
+        "Disponibilidad de horarios y para viajar.",
+        "Residir en Choloma o alrededores."
+      ],
+      "beneficios": [
+        "Desarrollo profesional.",
+        "Salario base más horas extra.",
+        "Todos los beneficios de ley.",
+        "Seguro de vida privado."
+      ],
+      "como_aplicar": "Entrega tu CV en la tienda más cercana o envíalo por correo electrónico.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433375538",
+      "telefono": "",
+      "correo": "reclutamientohn@alutech.hn",
+      "whatsapps": [
+        "50433375538"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamientohn@alutech.hn"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261229-022",
+      "titulo": "Técnico/a Mecánico/a Industrial"
+    },
+    {
       "empresa": "Intermediación Laboral CCIO",
       "ciudad": "San Francisco de Becerra",
       "modalidad": "Presencial",
