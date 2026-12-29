@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "vacantes": [
     {
       "id": "ohn-20261229-016",
@@ -576,21 +576,23 @@
       "id": "ohn-20261229-001",
       "titulo": "Ingeniero/a Civil o Arquitecto/a (Supervisión de Campo)",
       "empresa": "Ingeniero Cerrato Ingeniería y Construcción",
-      "ciudad": "A nivel nacional",
+      "ciudad": "San Pedro Sula, Tegucigalpa, Comayagua, Siguatepeque, Copán, La Ceiba, Danlí",
       "categoria": "Ingeniería, Arquitectura y Construcción",
       "modalidad": "Presencial",
       "tipo_empleo": "Tiempo completo",
       "sin_experiencia": false,
       "pasantia": false,
-      "descripcion": "Dirección y supervisión técnica de proyectos de construcción a nivel nacional, con trabajo de campo y disponibilidad para movilizarse por el país.",
+      "descripcion": "Dirección y supervisión técnica de proyectos de construcción, con trabajo de campo y disponibilidad para movilizarse a todo el país.",
       "requisitos": [
-        "Título universitario en Ingeniería Civil o Arquitectura.",
+        "Graduado/a o pasante universitario/a de Ingeniería Civil o Arquitectura.",
         "Experiencia en supervisión técnica y administración de obra.",
         "Documentación en regla.",
         "Disponibilidad inmediata.",
         "Disponibilidad para movilizarse a nivel nacional."
       ],
-      "beneficios": [],
+      "beneficios": [
+        "Todos los beneficios de ley."
+      ],
       "como_aplicar": "Envía tu CV actualizado por correo electrónico e indica tu pretensión salarial.",
       "fecha_publicacion": "2026-12-29",
       "fecha_vencimiento": "2027-01-08",
