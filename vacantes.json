@@ -2,6 +2,115 @@
   "actualizado": "2026-12-29",
   "vacantes": [
     {
+      "id": "ohn-20261229-024",
+      "titulo": "Ejecutivo/a de Cuenta Agropecuaria - Banca Comercial",
+      "empresa": "Banco Atlántida",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Brindar atención y asesoría especializada a clientes de la Banca Comercial del segmento agropecuario; impulsar la colocación de productos y servicios financieros, identificar oportunidades de negocio, apoyar el cumplimiento de metas comerciales y evaluar clientes y acciones comerciales para mitigar riesgos y preservar la solidez del Grupo Financiero Atlántida.",
+      "requisitos": [
+        "Ingeniería en Agronomía, Administración de Agronegocios o formación equivalente según el nivel académico indicado en el anuncio.",
+        "De 2 a 4 años de experiencia en análisis del sector agrario empresarial, sectorial y macro; estudios de mercado e inteligencia comercial; y proyectos de inversión agropecuaria y agroindustrial."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "mnzuniga@bancatlan.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "mnzuniga@bancatlan.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261229-025",
+      "titulo": "Ingeniero/a Civil Residente de Obra",
+      "empresa": "Inversiones Toronto",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Ingeniería, Arquitectura y Construcción",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Supervisar diseño y acabados de obra, coordinar ajustes y soluciones en campo y verificar la calidad estética final.",
+      "requisitos": [
+        "Ingeniero/a Civil colegiado/a, con colegiación activa en el CICH.",
+        "De 3 a 4 años de experiencia como residente de obra o en un puesto similar en proyectos de edificación.",
+        "Experiencia en control y ejecución de obra: calidad, cronogramas, avance físico-financiero y coordinación de subcontratistas o cuadrillas.",
+        "Conocimiento del Código de Construcción de Honduras y normas técnicas.",
+        "Deseable experiencia con materiales importados y capacidad para reportar a Project Manager."
+      ],
+      "beneficios": [
+        "Crecimiento profesional.",
+        "Remuneración competitiva.",
+        "Estabilidad."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico o WhatsApp.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50492159924",
+      "telefono": "",
+      "correo": "aplicaciones@grupopentos.com",
+      "whatsapps": [
+        "50492159924"
+      ],
+      "telefonos": [],
+      "correos": [
+        "aplicaciones@grupopentos.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261229-026",
+      "titulo": "Ingeniero/a Residente",
+      "empresa": "Farmacias del Ahorro",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Ingeniería, Arquitectura y Construcción",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar el seguimiento y la ejecución de trabajos de construcción en las instalaciones y proyectos asignados.",
+      "requisitos": [
+        "Título de Ingeniería Civil (recién egresado/a).",
+        "Vehículo propio.",
+        "Mínimo 1 año como Ingeniero/a Residente (deseable).",
+        "Manejo de presupuestos.",
+        "Conocimiento del rendimiento de materiales de construcción.",
+        "Manejo de AutoCAD y Microsoft Office."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica en el asunto: INGENIERO RESIDENTE - SPS.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "vacanteshn@farmavalue.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "vacanteshn@farmavalue.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261229-023",
       "titulo": "Responsable de Fe y Desarrollo Cristiano",
       "empresa": "VisionFund Honduras OPDF",
