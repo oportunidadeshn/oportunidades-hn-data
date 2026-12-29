@@ -2,6 +2,41 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261229-001",
+      "titulo": "Ingeniero/a Civil o Arquitecto/a (Supervisión de Campo)",
+      "empresa": "Ingeniero Cerrato Ingeniería y Construcción",
+      "ciudad": "A nivel nacional",
+      "categoria": "Ingeniería, Arquitectura y Construcción",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Dirección y supervisión técnica de proyectos de construcción a nivel nacional, con trabajo de campo y disponibilidad para movilizarse por el país.",
+      "requisitos": [
+        "Título universitario en Ingeniería Civil o Arquitectura.",
+        "Experiencia en supervisión técnica y administración de obra.",
+        "Documentación en regla.",
+        "Disponibilidad inmediata.",
+        "Disponibilidad para movilizarse a nivel nacional."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV actualizado por correo electrónico e indica tu pretensión salarial.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "ince.construcciones@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "ince.construcciones@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261228-212",
       "titulo": "Auxiliar de Tienda",
       "empresa": "La Casa del Shampoo & Beauty Supply",
