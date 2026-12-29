@@ -2,6 +2,42 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261229-002",
+      "titulo": "Gerente de Negocios",
+      "empresa": "TECNASA",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Liderar la estrategia comercial de TECNASA en Honduras para impulsar el crecimiento de sus soluciones tecnológicas y fortalecer las relaciones con clientes y fabricantes.",
+      "requisitos": [
+        "Título universitario en Ingeniería, Negocios o carreras afines; MBA deseable.",
+        "Experiencia de 5 a 7 años en gestión comercial de soluciones tecnológicas o puestos afines.",
+        "Experiencia liderando equipos comerciales.",
+        "Conocimientos en infraestructura tecnológica, cloud, ciberseguridad y soluciones de TI.",
+        "Dominio de estrategias comerciales, presupuestos y rentabilidad.",
+        "Pensamiento estratégico, habilidades de negociación y orientación a resultados."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamientoteh@tecnasa.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamientoteh@tecnasa.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261229-001",
       "titulo": "Ingeniero/a Civil o Arquitecto/a (Supervisión de Campo)",
       "empresa": "Ingeniero Cerrato Ingeniería y Construcción",
