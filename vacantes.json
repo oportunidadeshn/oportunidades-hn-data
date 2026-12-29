@@ -2,6 +2,198 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261228-202",
+      "titulo": "Asesor de Negocios",
+      "empresa": "Fundación Microfinanciera Hermandad de Honduras, OPDF",
+      "ciudad": "Ocotepeque",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Atender clientes y apoyar las actividades comerciales y de asesoría de negocios de la agencia de Ocotepeque.",
+      "requisitos": [
+        "Bachillerato en Contaduría y Finanzas, Ingeniería Agronómica o Bachillerato en Tecnología.",
+        "Se acepta con o sin experiencia laboral.",
+        "Manejo del paquete Microsoft Office.",
+        "Habilidades de atención al cliente y ventas.",
+        "Competencias de aprendizaje.",
+        "Referencias personales.",
+        "Poseer motocicleta y licencia de conducir (indispensable).",
+        "Sexo indistinto."
+      ],
+      "beneficios": [
+        "Todos los beneficios de ley.",
+        "Bonificaciones.",
+        "Salarios competitivos.",
+        "Formación profesional.",
+        "Oportunidad de crecimiento.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu currículum por correo electrónico o preséntalo en la oficina de Ocotepeque.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433487874",
+      "telefono": "",
+      "correo": "cmaldonado@hermandadopdf.org",
+      "whatsapps": [
+        "50433487874"
+      ],
+      "telefonos": [],
+      "correos": [
+        "cmaldonado@hermandadopdf.org",
+        "reclutamiento@hermandadopdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-203",
+      "titulo": "Auditor Operativo",
+      "empresa": "Fundación Microfinanciera Hermandad de Honduras, OPDF",
+      "ciudad": "San Marcos de Ocotepeque",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar labores de auditoría operativa y control interno en procesos crediticios y financieros.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas o Contaduría y Finanzas.",
+        "Mínimo 1 año de experiencia en trabajos similares de auditoría y control interno.",
+        "Manejo de computadora y conocimiento completo de Microsoft Office 365.",
+        "Saber conducir vehículo y poseer licencia de conducir (indispensable).",
+        "Conocimientos en procesos crediticios y financieros.",
+        "Sexo indistinto.",
+        "Iniciativa y redacción.",
+        "Análisis y pensamiento crítico.",
+        "Fluidez verbal y comunicación.",
+        "Habilidades en ventas."
+      ],
+      "beneficios": [
+        "Todos los beneficios de ley.",
+        "Bonificaciones.",
+        "Salarios competitivos.",
+        "Formación profesional.",
+        "Oportunidad de crecimiento.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu currículum por correo electrónico o preséntalo en la oficina de San Marcos de Ocotepeque.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433162682",
+      "telefono": "",
+      "correo": "reclutamiento@hermandadopdf.org",
+      "whatsapps": [
+        "50433162682"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@hermandadopdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-204",
+      "titulo": "Supervisor Administrativo",
+      "empresa": "Fundación Microfinanciera Hermandad de Honduras, OPDF",
+      "ciudad": "Copán Ruinas",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "descripcion": "Supervisar las actividades administrativas de la ventanilla de Copán Ruinas.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas, Contaduría o Ingeniería de Negocios.",
+        "Conocimiento de la zona de influencia.",
+        "Mínimo 1 año de experiencia o se acepta sin experiencia laboral.",
+        "Manejo del paquete Microsoft Office.",
+        "Habilidades de atención al cliente y ventas.",
+        "Competencias de aprendizaje.",
+        "Referencias personales.",
+        "Sexo indistinto."
+      ],
+      "beneficios": [
+        "Todos los beneficios de ley.",
+        "Bonificaciones.",
+        "Salarios competitivos.",
+        "Formación profesional.",
+        "Oportunidad de crecimiento.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu currículum por correo electrónico o preséntalo en la oficina de Copán Ruinas.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50431916322",
+      "telefono": "",
+      "correo": "wchinchilla@hermandadopdf.org",
+      "whatsapps": [
+        "50431916322"
+      ],
+      "telefonos": [],
+      "correos": [
+        "wchinchilla@hermandadopdf.org",
+        "reclutamiento@hermandadopdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-205",
+      "titulo": "Asistente de Promoción y Campañas",
+      "empresa": "Fundación Microfinanciera Hermandad de Honduras, OPDF",
+      "ciudad": "San Marcos de Ocotepeque",
+      "categoria": "Marketing, Comunicación y Diseño",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar la planificación y ejecución de actividades de promoción y campañas de la oficina principal.",
+      "requisitos": [
+        "Licenciatura en Mercadotecnia, Comunicación y Publicidad, o Administración de Empresas.",
+        "De 2 a 3 años de experiencia.",
+        "Manejo del paquete Microsoft Office.",
+        "Habilidades de atención al cliente.",
+        "Competencias de aprendizaje.",
+        "Referencias personales.",
+        "Sexo indistinto.",
+        "Disponibilidad de movilización."
+      ],
+      "beneficios": [
+        "Todos los beneficios de ley.",
+        "Bonificaciones.",
+        "Salarios competitivos.",
+        "Formación profesional.",
+        "Oportunidad de crecimiento.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu currículum por correo electrónico o preséntalo en la oficina principal de San Marcos de Ocotepeque.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433162682",
+      "telefono": "",
+      "correo": "reclutamiento@hermandadopdf.org",
+      "whatsapps": [
+        "50433162682"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@hermandadopdf.org"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261228-201",
       "titulo": "Ayudante de Bodega",
       "empresa": "Asociación Arca de Esperanzas",
