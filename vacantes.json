@@ -2,6 +2,81 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261229-016",
+      "titulo": "Asistente de Mercadeo",
+      "empresa": "La Colonia",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Marketing, Comunicación y Diseño",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "",
+      "descripcion": "Apoyar las actividades de mercadeo de La Colonia en San Pedro Sula.",
+      "requisitos": [
+        "Sexo masculino.",
+        "Graduado o pasante universitario de Licenciatura en Mercadotecnia, Administración de Empresas, Publicidad o carreras afines.",
+        "Experiencia mínima de 1 año en puestos similares.",
+        "Conocimiento de estrategias de marketing.",
+        "Manejo de Microsoft Office.",
+        "Poseer transporte propio.",
+        "Residir en San Pedro Sula."
+      ],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico o WhatsApp.",
+      "whatsapp": "50493458937",
+      "correo": "mchinchilla@lacolonia.com",
+      "whatsapps": [
+        "50493458937"
+      ],
+      "correos": [
+        "mchinchilla@lacolonia.com"
+      ]
+    },
+    {
+      "id": "ohn-20261229-017",
+      "titulo": "Ejecutivo/a de Ventas",
+      "empresa": "UPS",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "telefono": "",
+      "telefonos": [],
+      "url_aplicar": "",
+      "descripcion": "Desarrollar ventas B2B, prospectar clientes, negociar y cerrar ventas para UPS en San Pedro Sula.",
+      "requisitos": [
+        "Título universitario en Administración, Mercadeo, Negocios Internacionales o carreras afines.",
+        "Experiencia mínima de 2 años en ventas B2B.",
+        "Experiencia en prospección, negociación y cierre de ventas.",
+        "Vehículo propio y licencia de conducir vigente.",
+        "Manejo de Microsoft Office.",
+        "Orientación al cumplimiento de metas y excelentes habilidades de negociación."
+      ],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico e indica el puesto al que aplicas.",
+      "whatsapp": "",
+      "correo": "kelyn.paz@caexlogistics.com",
+      "whatsapps": [],
+      "correos": [
+        "kelyn.paz@caexlogistics.com"
+      ]
+    },
+    {
       "id": "ohn-20261229-003",
       "titulo": "Residente del Proyecto",
       "empresa": "Constructora SERPIC",
