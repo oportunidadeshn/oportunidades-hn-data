@@ -2,6 +2,47 @@
   "actualizado": "2026-12-29",
   "vacantes": [
     {
+      "id": "ohn-20261229-027",
+      "titulo": "Jefe de Administración de Redes",
+      "empresa": "Loto",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Asegurar el funcionamiento de los productos y servicios de la red interna, la seguridad informática y la implementación de hardware y software. Coordinar, orientar y supervisar al Asistente de Administración de Redes, brindando soporte técnico a clientes internos para mantener en funcionamiento los sistemas y dispositivos corporativos.",
+      "requisitos": [
+        "Ingeniería en Telecomunicaciones, Sistemas o carreras afines.",
+        "Mínimo 3 años de experiencia en puestos similares.",
+        "Conocimientos en telecomunicaciones y redes LAN, WAN y VoIP, cableado estructurado y equipos.",
+        "Conocimientos de seguridad informática: firewalls, antivirus, licencias y protección de la información.",
+        "Experiencia en configuración e instalación de servidores.",
+        "Administración de sistemas operativos Windows, macOS y Linux.",
+        "Liderazgo, orientación a resultados, trabajo en equipo, innovación y adaptabilidad.",
+        "Disponibilidad para viajar a países de Centroamérica.",
+        "Inglés técnico avanzado.",
+        "Manejo avanzado de Microsoft Office.",
+        "Vehículo propio y licencia de conducir vigente."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV actualizado por correo electrónico.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "rrhh@loto.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "rrhh@loto.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261229-024",
       "titulo": "Ejecutivo/a de Cuenta Agropecuaria - Banca Comercial",
       "empresa": "Banco Atlántida",
