@@ -442,8 +442,7 @@
         "Manejo de paquetes de Office.",
         "Disponibilidad de horarios y turnos rotativos.",
         "Disponibilidad inmediata.",
-        "Documentación en regla.",
-        "Residir en San Pedro Sula."
+        "Documentación en regla."
       ],
       "beneficios": [],
       "como_aplicar": "Envía tu CV por correo electrónico.",
@@ -1058,51 +1057,50 @@
       "correos": [],
       "url_aplicar": ""
     },
-   {
-  "id": "ohn-20261228-153841-175",
-  "titulo": "Tecnico de Mantenimiento General",
-  "empresa": "Soluciones Inteligentes SA de CV",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Mantenimiento y Servicios Técnicos",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "Persona práctica, versátil y con conocimientos en diferentes oficios técnicos, capaz de realizar trabajos de mantenimiento, reparaciones y mejoras.",
-  "requisitos": [
-    "Educación media completa (secundaria).",
-    "Deseable formación técnica en electricidad, soldadura, electrónica o mantenimiento.",
-    "Experiencia en soldadura",
-    "Electricidad e instalaciones eléctricas.",
-    "Electrónica basica.",
-    "Pintura, acabados y mantenimiento de superficies.",
-    "Reparaciones generales y trabajos de infraestructura.",
-    "Manejo de herramientas manuales y eléctricas.",
-    "Identificación y solución de fallas técnicas.",
-    "Deseable experiencia en recuperación de producto"
-  ],
-  "beneficios": [
-    "Beneficios por ley, seguro de vida, accidentes"
-  ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nPreséntate en Tegucigalpa.\nColocar asunto: Tecnico en mantenimiento",
-  "fecha_publicacion": "2026-12-28",
-  "fecha_vencimiento": "2027-01-27",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "50489934485",
-  "telefono": "",
-  "correo": "reclutamiento@lumiarthn.com",
-  "whatsapps": [
-    "50489934485"
-  ],
-  "telefonos": [],
-  "correos": [
-    "reclutamiento@lumiarthn.com"
-  ],
-  "url_aplicar": ""
-   },
-    
+    {
+      "id": "ohn-20261228-153841-175",
+      "titulo": "Tecnico de Mantenimiento General",
+      "empresa": "Soluciones Inteligentes SA de CV",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Persona práctica, versátil y con conocimientos en diferentes oficios técnicos, capaz de realizar trabajos de mantenimiento, reparaciones y mejoras.",
+      "requisitos": [
+        "Educación media completa (secundaria).",
+        "Deseable formación técnica en electricidad, soldadura, electrónica o mantenimiento.",
+        "Experiencia en soldadura",
+        "Electricidad e instalaciones eléctricas.",
+        "Electrónica basica.",
+        "Pintura, acabados y mantenimiento de superficies.",
+        "Reparaciones generales y trabajos de infraestructura.",
+        "Manejo de herramientas manuales y eléctricas.",
+        "Identificación y solución de fallas técnicas.",
+        "Deseable experiencia en recuperación de producto"
+      ],
+      "beneficios": [
+        "Beneficios por ley, seguro de vida, accidentes"
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nPreséntate en Tegucigalpa.\nColocar asunto: Tecnico en mantenimiento",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-27",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50489934485",
+      "telefono": "",
+      "correo": "reclutamiento@lumiarthn.com",
+      "whatsapps": [
+        "50489934485"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@lumiarthn.com"
+      ],
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261228-141815-173",
       "titulo": "Auxiliar de Almacén",
