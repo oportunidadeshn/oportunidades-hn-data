@@ -2,6 +2,81 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261228-212",
+      "titulo": "Auxiliar de Tienda",
+      "empresa": "La Casa del Shampoo & Beauty Supply",
+      "ciudad": "Juticalpa",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "La Casa del Shampoo & Beauty Supply busca Auxiliar de Tienda para su sucursal en Juticalpa.",
+      "requisitos": [
+        "Conocimiento en productos de belleza.",
+        "Disponibilidad para cumplir horario de mall, incluidos fines de semana.",
+        "Experiencia en ventas.",
+        "Buena atención al cliente y capacidad para trabajar en equipo.",
+        "Cumplimiento de metas."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por WhatsApp.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495165555",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [
+        "50495165555"
+      ],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261228-213",
+      "titulo": "Cajera",
+      "empresa": "Mega Fardos",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Atención al Cliente y Call Center / BPO",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Mega Fardos busca una Cajera para su equipo de trabajo en Tegucigalpa.",
+      "requisitos": [
+        "Tener entre 20 y 30 años.",
+        "Bachillerato en Administración o carreras afines.",
+        "Documentación en regla.",
+        "Experiencia comprobable de 1 año en cajas registradoras, sistemas de cobro y atención al cliente.",
+        "Disponibilidad de horarios.",
+        "Género femenino.",
+        "Residir en Tegucigalpa.",
+        "Capacidad para trabajar en equipo y bajo presión."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494067353",
+      "telefono": "",
+      "correo": "rrhhzcentro@megafardos.net",
+      "whatsapps": [
+        "50494067353"
+      ],
+      "telefonos": [],
+      "correos": [
+        "rrhhzcentro@megafardos.net"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261228-208",
       "titulo": "Vendedor/a Digital",
       "empresa": "Cable Color",
