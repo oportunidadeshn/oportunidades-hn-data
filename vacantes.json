@@ -2,6 +2,83 @@
   "actualizado": "2026-12-29",
   "vacantes": [
     {
+      "empresa": "Intermediación Laboral CCIO",
+      "ciudad": "San Francisco de Becerra",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494677021",
+      "telefono": "",
+      "correo": "empleos@camaraolancho.org",
+      "whatsapps": [
+        "50494677021"
+      ],
+      "telefonos": [],
+      "correos": [
+        "empleos@camaraolancho.org"
+      ],
+      "url_aplicar": "https://empleamas.fedecamarahn.org",
+      "id": "ohn-20261229-018",
+      "titulo": "Gerente de Recursos Humanos",
+      "categoria": "Recursos Humanos",
+      "descripcion": "Dirigir y gestionar procesos integrales del área de Recursos Humanos en San Francisco de Becerra.",
+      "requisitos": [
+        "Licenciatura en Recursos Humanos o Psicología.",
+        "Experiencia laboral en el área de Recursos Humanos.",
+        "Mayor de 25 años.",
+        "Conocimiento en legislación laboral.",
+        "Gestión integral de procesos.",
+        "Habilidades de comunicación, liderazgo, negociación, trabajo en equipo y organización.",
+        "Género indistinto."
+      ],
+      "como_aplicar": "Envía tu postulación por correo electrónico o mediante el portal de empleo. También puedes llamar o escribir por WhatsApp."
+    },
+    {
+      "empresa": "Intermediación Laboral CCIO",
+      "ciudad": "San Francisco de Becerra",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "beneficios": [],
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494677021",
+      "telefono": "",
+      "correo": "empleos@camaraolancho.org",
+      "whatsapps": [
+        "50494677021"
+      ],
+      "telefonos": [],
+      "correos": [
+        "empleos@camaraolancho.org"
+      ],
+      "url_aplicar": "https://empleamas.fedecamarahn.org",
+      "id": "ohn-20261229-019",
+      "titulo": "Administrador/a",
+      "categoria": "Administración y Oficina",
+      "descripcion": "Coordinar procesos administrativos, inventarios, presupuestos y metas comerciales en San Francisco de Becerra.",
+      "requisitos": [
+        "Licenciatura en Administración de Empresas, Finanzas, Economía o carreras afines.",
+        "Experiencia laboral coordinando procesos, inventarios, presupuestos y metas comerciales.",
+        "Mayor de 25 años.",
+        "Conocimiento de Microsoft Office, especialmente Excel.",
+        "Habilidades de dirección de equipos, pensamiento analítico y crítico, comunicación y negociación.",
+        "Género indistinto."
+      ],
+      "como_aplicar": "Envía tu postulación por correo electrónico o mediante el portal de empleo. También puedes llamar o escribir por WhatsApp."
+    },
+    {
       "id": "ohn-20261229-016",
       "titulo": "Asistente de Mercadeo",
       "empresa": "La Colonia",
