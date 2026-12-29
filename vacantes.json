@@ -2,6 +2,46 @@
   "actualizado": "2026-12-28",
   "vacantes": [
     {
+      "id": "ohn-20261228-207",
+      "titulo": "Paquetero–Anfitrión",
+      "empresa": "El Palacio de los Niños",
+      "ciudad": "Danlí",
+      "categoria": "Atención al Cliente y Call Center / BPO",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Atender y recibir a clientes como anfitrión, y apoyar el empaquetado de compras en la tienda El Palacio de los Niños en Danlí.",
+      "requisitos": [
+        "Sexo masculino.",
+        "Ser mayor de edad.",
+        "Educación secundaria completa.",
+        "Ser entusiasta y proactivo.",
+        "Ser responsable."
+      ],
+      "beneficios": [
+        "Oportunidad de crecimiento.",
+        "Salario atractivo.",
+        "Beneficios conforme a la ley.",
+        "Oportunidad de permanencia."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica como asunto: “paquetes”.",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_vencimiento": "2027-01-07",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "elpalaciodanli@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "elpalaciodanli@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261228-206",
       "titulo": "Auxiliar de CRI",
       "empresa": "Universidad Metropolitana de Honduras (UNIMETRO)",
