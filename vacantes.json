@@ -2,6 +2,43 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-002",
+      "titulo": "Gestor/a de Contabilidad",
+      "empresa": "Farmacias del Ahorro",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Revisar de forma detallada y oportuna la documentación administrativa recibida de otras áreas, verificando mediante muestreo que los gastos de cada sucursal y período estén debidamente documentados y cumplan los requisitos fiscales.",
+      "requisitos": [
+        "Licenciatura en Contaduría Pública y Finanzas (graduado/a o egresado/a), o ser pasante universitario/a de carreras afines.",
+        "Mínimo 2 años de experiencia en puestos de contabilidad, auditoría interna o control interno.",
+        "Experiencia en revisión y conciliación de documentación soporte contable.",
+        "Conocimiento de revisión de documentación soporte y requisitos fiscales del SAR.",
+        "Experiencia en construcción y mantenimiento de bases de datos de control.",
+        "Seguimiento, persistencia y orientación a resultados.",
+        "Integridad, confidencialidad y ética profesional."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica en el asunto: GESTOR DE CONTABILIDAD - TGU.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "vacanteshn@farmavalue.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "vacanteshn@farmavalue.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-001",
       "titulo": "Ejecutivo/a de Cuenta Previsional",
       "empresa": "Grupo Financiero de Occidente",
