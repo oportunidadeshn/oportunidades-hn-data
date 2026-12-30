@@ -2,6 +2,50 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-021",
+      "titulo": "Implementador",
+      "empresa": "LTH / Maega",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Implementar, configurar y administrar Odoo, y apoyar la optimización de procesos de inventario, ventas y contabilidad.",
+      "requisitos": [
+        "Formación profesional en Informática, Ingeniería en Sistemas o carreras afines.",
+        "Experiencia en implementación, configuración y administración de Odoo.",
+        "Conocimientos en bases de datos y programación.",
+        "Conocimiento de procesos de inventario, ventas y contabilidad.",
+        "Habilidad para analizar, documentar y mapear procesos.",
+        "Enfoque en la mejora continua y optimización de procesos.",
+        "Capacidad de análisis, resolución de problemas y trabajo en equipo.",
+        "Habilidades de comunicación y capacitación de usuarios."
+      ],
+      "beneficios": [
+        "Salario competitivo.",
+        "Prestaciones de ley.",
+        "Estabilidad laboral.",
+        "Oportunidades de crecimiento profesional.",
+        "Capacitación y desarrollo continuo."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "angelica.castellanos@comercialmaega.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "angelica.castellanos@comercialmaega.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-017",
       "titulo": "Personal de Cocina",
       "empresa": "The Coffee Garden",
