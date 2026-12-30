@@ -2,6 +2,90 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-014",
+      "titulo": "Contador/a Junior",
+      "empresa": "Agencia Aduanera APLUS",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Registrar y clasificar operaciones contables, realizar conciliaciones bancarias, controlar cuentas por pagar y cobrar, elaborar reportes financieros, archivar documentación contable y apoyar procesos de facturación y control de gastos. Jornada de lunes a viernes en horario de oficina y sábados medio día.",
+      "requisitos": [
+        "Ser pasante universitario/a o graduado/a de Contaduría Pública y Finanzas.",
+        "Mínimo 1 año de experiencia en puestos contables o administrativos contables.",
+        "Manejo de Excel a nivel intermedio o avanzado.",
+        "Conocimiento de sistemas contables, preferiblemente QuickBooks.",
+        "Organización, responsabilidad y atención al detalle.",
+        "Capacidad de análisis y trabajo en equipo.",
+        "Compromiso, iniciativa y deseos de crecer profesionalmente."
+      ],
+      "beneficios": [
+        "Salario a convenir."
+      ],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico e indica en el asunto: Contador Junior.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495442627",
+      "telefono": "",
+      "correo": "rrhh@aduana.plus",
+      "whatsapps": [
+        "50495442627"
+      ],
+      "telefonos": [],
+      "correos": [
+        "rrhh@aduana.plus",
+        "gerencia@aduana.plus"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261230-013",
+      "titulo": "Oficial de Operaciones Internacionales",
+      "empresa": "Agencia Aduanera APLUS",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Coordinar operaciones de logística internacional y freight forwarding, gestionar documentación de embarques y apoyar el seguimiento de las operaciones. Jornada de lunes a viernes en horario de oficina y sábados medio día.",
+      "requisitos": [
+        "Ser pasante universitario/a o graduado/a.",
+        "Mínimo 1 año de experiencia en operaciones de logística internacional.",
+        "Inglés básico.",
+        "Experiencia en freight forwarding.",
+        "Manejo de documentos de embarque, como BL, AWB, facturas y packing list.",
+        "Manejo de Excel y herramientas de Microsoft Office.",
+        "Compromiso, iniciativa, capacidad de organización, atención al detalle y deseos de crecer profesionalmente."
+      ],
+      "beneficios": [
+        "Salario a convenir."
+      ],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico e indica en el asunto: Oficial de Operaciones Internacionales.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50495442627",
+      "telefono": "",
+      "correo": "rrhh@aduana.plus",
+      "whatsapps": [
+        "50495442627"
+      ],
+      "telefonos": [],
+      "correos": [
+        "rrhh@aduana.plus",
+        "gerencia@aduana.plus"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-012",
       "titulo": "Auxiliar Contable",
       "empresa": "American Group",
