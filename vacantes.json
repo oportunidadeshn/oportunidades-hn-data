@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "vacantes": [
+    {
+      "id": "ohn-20261230-001",
+      "titulo": "Ejecutivo/a de Cuenta Previsional",
+      "empresa": "Grupo Financiero de Occidente",
+      "ciudad": "Tegucigalpa, San Pedro Sula",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Atender y asesorar a clientes, gestionar la afiliación de empresas y personas naturales, ejecutar estrategias comerciales y brindar seguimiento oportuno.",
+      "requisitos": [
+        "Licenciatura en Mercadotecnia, Administración de Empresas, Banca y Finanzas o carreras afines.",
+        "Experiencia de 1 a 2 años en el sector bancario.",
+        "Experiencia en gestión de afiliación de empresas y personas naturales.",
+        "Capacidad para cumplir estrategias comerciales.",
+        "Habilidad para brindar asesoría personalizada y seguimiento oportuno.",
+        "Orientación al servicio al cliente.",
+        "Habilidades comerciales y de negociación.",
+        "Comunicación asertiva y proactividad.",
+        "Compromiso y enfoque en resultados."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida e indica en el asunto: Ejecutivo/a de Cuenta Previsional.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talentohumanoafpc@afpcoccidente.hn",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talentohumanoafpc@afpcoccidente.hn"
+      ],
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261229-027",
       "titulo": "Jefe de Administración de Redes",
