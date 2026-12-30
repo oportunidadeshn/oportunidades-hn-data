@@ -14,15 +14,29 @@
     "fecha_revision_fuente": "2026-12-29"
   },
   {
-    "id": "MQ-002",
-    "empresa": "Lear Automotive EEDS Honduras",
-    "industria": "Automotriz",
+    "id": "MQ-014",
+    "empresa": "Caracol Knits",
+    "industria": "Textil",
     "ciudades": [
-      "Quimistán"
+      "Potrerillos"
     ],
-    "departamento": "Santa Bárbara",
-    "url": "https://jobs.lear.com/go/Honduras_ES/4239801/",
-    "tipo_canal": "Portal Honduras",
+    "departamento": "Cortés",
+    "url": "https://hn.linkedin.com/company/caracolknits",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-015",
+    "empresa": "Coats Honduras",
+    "industria": "Textil",
+    "ciudades": [
+      "Choloma"
+    ],
+    "departamento": "Cortés",
+    "url": "https://careers.coats.com/",
+    "tipo_canal": "Portal global",
     "correo": "",
     "antecedentes_sin_experiencia": false,
     "fecha_revision_fuente": "2026-12-29"
@@ -38,6 +52,20 @@
     "url": "https://www.coficab.com/careers",
     "tipo_canal": "Portal corporativo",
     "correo": "application.cofhn@coficab.com",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-037",
+    "empresa": "DINAPLAST (Polygroup)",
+    "industria": "Manufactura",
+    "ciudades": [
+      "Villanueva"
+    ],
+    "departamento": "Cortés",
+    "url": "https://www.linkedin.com/company/dinaplast",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "",
     "antecedentes_sin_experiencia": false,
     "fecha_revision_fuente": "2026-12-29"
   },
@@ -59,15 +87,71 @@
     "fecha_revision_fuente": "2026-12-29"
   },
   {
-    "id": "MQ-015",
-    "empresa": "Coats Honduras",
+    "id": "MQ-009",
+    "empresa": "Grupo Elcatex",
     "industria": "Textil",
     "ciudades": [
       "Choloma"
     ],
     "departamento": "Cortés",
-    "url": "https://careers.coats.com/",
-    "tipo_canal": "Portal global",
+    "url": "https://hn.linkedin.com/company/grupoelcatex",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-019",
+    "empresa": "INTERMODA",
+    "industria": "Textil",
+    "ciudades": [
+      "San Pedro Sula"
+    ],
+    "departamento": "Cortés",
+    "url": "https://hn.linkedin.com/company/intermodasa",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-034",
+    "empresa": "INVEPLAST (Grupo INVEMA)",
+    "industria": "Manufactura",
+    "ciudades": [
+      "San Pedro Sula"
+    ],
+    "departamento": "Cortés",
+    "url": "https://hn.linkedin.com/company/invema-group-human-resources",
+    "tipo_canal": "Perfil de RRHH del grupo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-002",
+    "empresa": "Lear Automotive EEDS Honduras",
+    "industria": "Automotriz",
+    "ciudades": [
+      "Quimistán"
+    ],
+    "departamento": "Santa Bárbara",
+    "url": "https://jobs.lear.com/go/Honduras_ES/4239801/",
+    "tipo_canal": "Portal Honduras",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-032",
+    "empresa": "Los Pinos Apparel",
+    "industria": "Textil",
+    "ciudades": [
+      "Siguatepeque"
+    ],
+    "departamento": "Comayagua",
+    "url": "https://hn.linkedin.com/company/los-pinos-apparel",
+    "tipo_canal": "Perfil corporativo",
     "correo": "",
     "antecedentes_sin_experiencia": false,
     "fecha_revision_fuente": "2026-12-29"
@@ -87,15 +171,29 @@
     "fecha_revision_fuente": "2026-12-29"
   },
   {
-    "id": "MQ-027",
-    "empresa": "Superior Glove Works Honduras",
+    "id": "MQ-033",
+    "empresa": "Magno Cartones y Empaques",
     "industria": "Manufactura",
     "ciudades": [
       "Villanueva"
     ],
     "departamento": "Cortés",
-    "url": "https://www.superiorglove.com/es/careers/",
-    "tipo_canal": "Portal corporativo",
+    "url": "https://www.linkedin.com/company/magnocartonesyempaques",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-017",
+    "empresa": "Pinehurst Manufacturing",
+    "industria": "Textil",
+    "ciudades": [
+      "San Pedro Sula"
+    ],
+    "departamento": "Cortés",
+    "url": "https://hn.linkedin.com/company/pinehurst-manufacturing-inc",
+    "tipo_canal": "Perfil corporativo",
     "correo": "",
     "antecedentes_sin_experiencia": false,
     "fecha_revision_fuente": "2026-12-29"
@@ -110,6 +208,36 @@
     "departamento": "Cortés",
     "url": "https://www.wwof.com/careers",
     "tipo_canal": "Portal global",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-021",
+    "empresa": "Sierra / GK (grupo textil)",
+    "industria": "Textil",
+    "ciudades": [
+      "Cofradía",
+      "San Pedro Sula",
+      "Quimistán"
+    ],
+    "departamento": "Cortés, Santa Bárbara",
+    "url": "https://www.sierratextiles.com/careers",
+    "tipo_canal": "Formulario del grupo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-027",
+    "empresa": "Superior Glove Works Honduras",
+    "industria": "Manufactura",
+    "ciudades": [
+      "Villanueva"
+    ],
+    "departamento": "Cortés",
+    "url": "https://www.superiorglove.com/es/careers/",
+    "tipo_canal": "Portal corporativo",
     "correo": "",
     "antecedentes_sin_experiencia": false,
     "fecha_revision_fuente": "2026-12-29"
