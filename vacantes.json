@@ -2,6 +2,41 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-012",
+      "titulo": "Auxiliar Contable",
+      "empresa": "American Group",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Contabilidad y Finanzas",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Apoyar las actividades del área contable de la empresa.",
+      "requisitos": [
+        "Estudios en Contaduría Pública o carreras afines.",
+        "Manejo de Excel.",
+        "Experiencia básica en el área.",
+        "Responsabilidad y atención al detalle.",
+        "Residir en San Pedro Sula."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu solicitud por correo electrónico e indica en el asunto: Auxiliar Contable.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "asesor@americangroup.me",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "asesor@americangroup.me"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-011",
       "titulo": "Coordinador/a de Mantenimiento Electromecánico",
       "empresa": "COPEMSA / OFM",
