@@ -2,6 +2,83 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-010",
+      "titulo": "Mecánico",
+      "empresa": "Empresa confidencial",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar labores de mecánica automotriz en San Pedro Sula.",
+      "requisitos": [
+        "Técnico mecánico automotriz.",
+        "Edad de 28 a 35 años.",
+        "Sexo masculino.",
+        "Mínimo 1 año de experiencia en mecánica y conocimiento de precios de vehículos.",
+        "Residir en San Pedro Sula.",
+        "Buena presentación."
+      ],
+      "beneficios": [
+        "Beneficios de ley.",
+        "Sueldo competitivo.",
+        "Estabilidad laboral.",
+        "Excelente ambiente de trabajo."
+      ],
+      "como_aplicar": "Envía tu currículum por correo electrónico. El anuncio solicita no enviar currículums que no cumplan los requisitos.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutandotalento2@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutandotalento2@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261230-009",
+      "titulo": "Oficial de Soporte Técnico",
+      "empresa": "Farmacias del Ahorro",
+      "ciudad": "Tegucigalpa, San Pedro Sula",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestionar y dar seguimiento a incidentes bajo prácticas ITSM, actuar como primer punto de contacto para usuarios internos y brindar soporte resolutivo de primer nivel.",
+      "requisitos": [
+        "Técnico, bachiller o estudiante/egresado de Ingeniería en Sistemas, Informática, Computación, Redes o carrera afín.",
+        "Inglés a nivel técnico.",
+        "Saber conducir vehículo mecánico; indispensable para desplazamientos y apoyo operativo.",
+        "Mínimo 2 años de experiencia en Service Desk, soporte técnico y gestión de incidentes de nivel 1.",
+        "Experiencia en atención directa a usuarios finales y resolución oportuna de requerimientos.",
+        "Conocimientos de fundamentos y prácticas ITSM/ITIL, administración y soporte de Windows, conceptos y diagnóstico de redes, cableado estructurado, LAN, WAN, VPN, DNS y DHCP, y herramientas de Service Desk."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica en el asunto “OFICIAL DE SOPORTE - TGU” o “OFICIAL DE SOPORTE - SPS”, según la ciudad.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "vacanteshn@farmavalue.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "vacanteshn@farmavalue.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-008",
       "titulo": "Técnico en Electrónica",
       "empresa": "Laptops y Repuestos Store",
