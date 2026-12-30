@@ -2,6 +2,40 @@
   "actualizado": "2026-12-30",
   "vacantes": [
   {
+  "id": "ohn-20261229-092815-177",
+  "titulo": "Encargado de Almacén",
+  "empresa": "Hotel Honduras Maya",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Turismo, Hotelería y Gastronomía",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "control y reportaría de inventarios, trabajo en equipo, atencion al cliente interno, comunicación efectiva",
+  "requisitos": [
+    "Secundaria completa (Estudiante universitaria de carreras administrativas o contables) varón entre los 25 y 45 años, manejo de Microsoft office,"
+  ],
+  "beneficios": [],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\ncolocar nombre de la plaza y aspiración salarial",
+  "fecha_publicacion": "2026-12-29",
+  "fecha_vencimiento": "2027-01-28",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "50489640209",
+  "telefono": "",
+  "correo": "generalista@hondurasmaya.hn",
+  "whatsapps": [
+    "50489640209"
+  ],
+  "telefonos": [],
+  "correos": [
+    "generalista@hondurasmaya.hn"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261229-095022-178",
   "titulo": "Técnico en Informática",
   "empresa": "Empresa confidencial",
