@@ -1,7 +1,41 @@
 {
   "actualizado": "2026-12-30",
   "vacantes": [
-  {
+ {
+  "id": "ohn-20261229-083257-176",
+  "titulo": "Ingeniero Mecánico",
+  "empresa": "Empresa confidencial",
+  "ciudad": "Tegucigalpa",
+  "categoria": "Ingeniería, Arquitectura y Construcción",
+  "modalidad": "Presencial",
+  "tipo_empleo": "Tiempo completo",
+  "sin_experiencia": false,
+  "pasantia": false,
+  "descripcion": "",
+  "requisitos": [
+    "Experiencia mínima de 2 años,  titulo universitario en ingeniería mecánica, licencia vigente, conocimientos en sistemas mecánicos, hidraulicos, neumáticos y mantenimiento industrial"
+  ],
+  "beneficios": [
+    "Salario competitivo, beneficios de ley, estabilidad laboral"
+  ],
+  "como_aplicar": "Envía tu CV mediante el botón de correo.\nAsunto del correo: Vacante Ing. Mecánico",
+  "fecha_publicacion": "2026-12-29",
+  "fecha_vencimiento": "2027-01-15",
+  "destacada": false,
+  "destacada_hasta": "",
+  "activa": true,
+  "whatsapp": "",
+  "telefono": "",
+  "correo": "hnrecluta2026@gmail.com",
+  "whatsapps": [],
+  "telefonos": [],
+  "correos": [
+    "hnrecluta2026@gmail.com"
+  ],
+  "url_aplicar": ""
+},
+    
+    {
   "id": "ohn-20261229-092815-177",
   "titulo": "Encargado de Almacén",
   "empresa": "Hotel Honduras Maya",
