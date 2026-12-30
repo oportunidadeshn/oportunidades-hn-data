@@ -2,6 +2,78 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-004",
+      "titulo": "Técnico/a Electricista",
+      "empresa": "BOMOHSA",
+      "ciudad": "Roatán",
+      "categoria": "Mantenimiento y Servicios Técnicos",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar trabajos relacionados con instalaciones eléctricas y apoyar las actividades técnicas del equipo.",
+      "requisitos": [
+        "Secundaria completa, con formación técnica en Electricidad, Electromecánica o carrera vocacional afín.",
+        "Saber conducir vehículo con transmisión mecánica.",
+        "Mínimo 1 año de experiencia en instalaciones eléctricas (preferiblemente).",
+        "Responsabilidad y conocimientos técnicos en instalaciones eléctricas."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talento.humanozcs@sci-hn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talento.humanozcs@sci-hn.com",
+        "talento.humanozn@sci-hn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261230-003",
+      "titulo": "Oficial VIP Lounge",
+      "empresa": "Palmerola International Airport",
+      "ciudad": "Comayagua",
+      "categoria": "Turismo, Hotelería y Gastronomía",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Temporal",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Informar, orientar y acompañar a los clientes, asegurando una atención eficiente, cordial y de alta calidad. Gestionar de manera oportuna y precisa el cobro de los servicios VIP brindados en la Sala VIP del Aeropuerto Internacional Palmerola.",
+      "requisitos": [
+        "Secundaria completa.",
+        "Mínimo 1 año de experiencia en puestos de servicio al cliente o ventas.",
+        "Conocimiento y uso de Microsoft Office; manejo de POS y SAP (deseable).",
+        "Nivel de inglés intermedio (deseable).",
+        "Excelente comunicación y presentación, orientación al servicio, trabajo en equipo, organización, orientación a resultados y fluidez verbal.",
+        "Residir en Comayagua o lugares aledaños.",
+        "Disponibilidad para trabajar mediante turnos rotativos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica el nombre de la plaza: Oficial VIP Lounge.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "reclutamiento@palmerola-airport.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@palmerola-airport.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-002",
       "titulo": "Gestor/a de Contabilidad",
       "empresa": "Farmacias del Ahorro",
