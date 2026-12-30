@@ -2,6 +2,117 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-007",
+      "titulo": "Asesor Foráneo de Ventas",
+      "empresa": "BOMOHSA",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar actividades de ventas y atención al cliente en el área comercial de BOMOHSA.",
+      "requisitos": [
+        "Secundaria completa o formación técnica, o ser pasante universitario de Mercadeo, Ingeniería Industrial, Ingeniería Civil o carreras relacionadas.",
+        "1 año de experiencia en procesos de ventas o servicio al cliente.",
+        "Manejo básico de Microsoft Excel.",
+        "Bilingüe."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talento.humanozcs@sci-hn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talento.humanozcs@sci-hn.com",
+        "talento.humanozn@sci-hn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261230-006",
+      "titulo": "Comprador/a de Proyectos Inmobiliarios",
+      "empresa": "Inversiones Aliadas",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestionar las compras requeridas para proyectos inmobiliarios y la operación de la empresa, procurando condiciones competitivas de costo, calidad y oportunidad, conforme a los lineamientos corporativos.",
+      "requisitos": [
+        "Título universitario en Ingeniería Civil, Ingeniería Industrial, Administración de Empresas, Gerencia de Negocios o carreras afines.",
+        "Deseable formación complementaria en Gestión de Compras, Negociación Comercial o Supply Chain Management.",
+        "Manejo del idioma inglés de nivel intermedio a avanzado.",
+        "Mínimo 3 años de experiencia en compras, abastecimiento o adquisiciones, preferiblemente en empresas de desarrollo inmobiliario, construcción, centros comerciales, urbanizaciones o proyectos industriales.",
+        "Conocimiento de procesos de compra y categorías técnicas de proyectos inmobiliarios: obra civil, electromecánica, HVAC, sistemas eléctricos e hidrosanitarios, elevadores y acabados.",
+        "Experiencia en gestión y negociación con proveedores, cotizaciones, análisis comparativos y órdenes de compra.",
+        "Experiencia en procesos de licitación y contratación de servicios para proyectos inmobiliarios, incluido el seguimiento de contratos y garantías.",
+        "Manejo de ERP o plataformas de compras y Excel avanzado.",
+        "Residir en San Pedro Sula."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico o WhatsApp.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50433613128",
+      "telefono": "",
+      "correo": "reclutamiento@aliadas.net",
+      "whatsapps": [
+        "50433613128"
+      ],
+      "telefonos": [],
+      "correos": [
+        "reclutamiento@aliadas.net"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261230-005",
+      "titulo": "Ejecutivo de Agencia",
+      "empresa": "MAPLE",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Banca, Seguros y Servicios Financieros",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Brindar atención al cliente y apoyar la gestión de caja en la agencia.",
+      "requisitos": [
+        "Secundaria completa.",
+        "Mínimo 1 año de experiencia en servicio al cliente y manejo de caja.",
+        "Persona proactiva, responsable y con orientación al servicio.",
+        "Buena presentación personal.",
+        "Disponibilidad de horarios."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por WhatsApp.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494841788",
+      "telefono": "",
+      "correo": "",
+      "whatsapps": [
+        "50494841788"
+      ],
+      "telefonos": [],
+      "correos": [],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-004",
       "titulo": "Técnico/a Electricista",
       "empresa": "BOMOHSA",
