@@ -1,147 +1,181 @@
 {
   "actualizado": "2026-12-30",
   "vacantes": [
- {
-  "id": "ohn-20261229-083257-176",
-  "titulo": "Ingeniero Mecánico",
-  "empresa": "Empresa confidencial",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Ingeniería, Arquitectura y Construcción",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "",
-  "requisitos": [
-    "Experiencia mínima de 2 años,  titulo universitario en ingeniería mecánica, licencia vigente, conocimientos en sistemas mecánicos, hidraulicos, neumáticos y mantenimiento industrial"
-  ],
-  "beneficios": [
-    "Salario competitivo, beneficios de ley, estabilidad laboral"
-  ],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nAsunto del correo: Vacante Ing. Mecánico",
-  "fecha_publicacion": "2026-12-29",
-  "fecha_vencimiento": "2027-01-15",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "",
-  "telefono": "",
-  "correo": "hnrecluta2026@gmail.com",
-  "whatsapps": [],
-  "telefonos": [],
-  "correos": [
-    "hnrecluta2026@gmail.com"
-  ],
-  "url_aplicar": ""
-},
-    
     {
-  "id": "ohn-20261229-092815-177",
-  "titulo": "Encargado de Almacén",
-  "empresa": "Hotel Honduras Maya",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Turismo, Hotelería y Gastronomía",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "control y reportaría de inventarios, trabajo en equipo, atencion al cliente interno, comunicación efectiva",
-  "requisitos": [
-    "Secundaria completa (Estudiante universitaria de carreras administrativas o contables) varón entre los 25 y 45 años, manejo de Microsoft office,"
-  ],
-  "beneficios": [],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\ncolocar nombre de la plaza y aspiración salarial",
-  "fecha_publicacion": "2026-12-29",
-  "fecha_vencimiento": "2027-01-28",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "50489640209",
-  "telefono": "",
-  "correo": "generalista@hondurasmaya.hn",
-  "whatsapps": [
-    "50489640209"
-  ],
-  "telefonos": [],
-  "correos": [
-    "generalista@hondurasmaya.hn"
-  ],
-  "url_aplicar": ""
-},
-    
+      "id": "ohn-20261230-015",
+      "titulo": "Ayudante de Bodega",
+      "empresa": "Gerfor",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Logística, Compras y Cadena de Suministro",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Colaborar en la clasificación de materiales y en la selección y empaque de productos para pedidos de clientes y rutas a despachar.",
+      "requisitos": [
+        "Educación primaria como mínimo.",
+        "1 año de experiencia en cargos similares.",
+        "Uso correcto de estanterías y espacios.",
+        "Conocimientos de clasificación y ubicación de productos.",
+        "Conocimientos de conteo físico de productos.",
+        "Disponibilidad para laborar en horarios rotativos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico o WhatsApp.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50250187624",
+      "telefono": "",
+      "correo": "buzondeempleos.gt@gerfor.com",
+      "whatsapps": [
+        "50250187624"
+      ],
+      "telefonos": [],
+      "correos": [
+        "buzondeempleos.gt@gerfor.com"
+      ],
+      "url_aplicar": ""
+    },
     {
-  "id": "ohn-20261229-095022-178",
-  "titulo": "Técnico en Informática",
-  "empresa": "Empresa confidencial",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Tecnología, TI y Telecomunicaciones",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "Manejo de redes, instalación de puntos IP, soporte de técnico, etc.",
-  "requisitos": [
-    "Estudiante universitario de ing. en sistemas / informática administrativa, residir el Tegucigalpa, disponibilidad de trabajar en horarios rotativos"
-  ],
-  "beneficios": [],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
-  "fecha_publicacion": "2026-12-29",
-  "fecha_vencimiento": "2027-01-28",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "50489640209",
-  "telefono": "",
-  "correo": "talentocatracho2025@gmail.com",
-  "whatsapps": [
-    "50489640209"
-  ],
-  "telefonos": [],
-  "correos": [
-    "talentocatracho2025@gmail.com"
-  ],
-  "url_aplicar": ""
-},
-    
+      "id": "ohn-20261229-083257-176",
+      "titulo": "Ingeniero Mecánico",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ingeniería, Arquitectura y Construcción",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "",
+      "requisitos": [
+        "Experiencia mínima de 2 años,  titulo universitario en ingeniería mecánica, licencia vigente, conocimientos en sistemas mecánicos, hidraulicos, neumáticos y mantenimiento industrial"
+      ],
+      "beneficios": [
+        "Salario competitivo, beneficios de ley, estabilidad laboral"
+      ],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nAsunto del correo: Vacante Ing. Mecánico",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "hnrecluta2026@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "hnrecluta2026@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
     {
-  "id": "ohn-20261229-174719-180",
-  "titulo": "Lavador Automotriz",
-  "empresa": "Inchcape Honduras",
-  "ciudad": "San Pedro Sula",
-  "categoria": "Transporte y Distribución",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "El propósito de este rol es realizar los movimientos, limpieza exterior e interior de los vehículos de las sucursales, sala de ventas y taller, asegurando que estén en óptimas condiciones. Este rol es crucial para la percepción de calidad del servicio y la imagen de la empresa.\n\nLo que harás\n- Movimiento de vehículos de sala de ventas y taller cuando sea necesario.\n - Uso de agua, jabón y productos especializados para eliminar manchas, suciedad y contaminantes.\n- Aplicar productos de pulido y cera para proteger pintura y dar acabado brillante a vehículos entrega.\n- Aspirar alfombras e interiores de vehículos.\n- Limpiar superficie de motor, utilizando productos suministrados por la empresa.\n- Proporcionar un servicio de calidad para la satisfacción de cliente.\n- Cumplir con normar de salud y seguridad laboral, así como el uso de equipos de protección y uniforme.\n- Mantener orden y limpieza de áreas de trabajo.\n- Realizar cualquier otra actividad asignada por superior.",
-  "requisitos": [
-    "Para ser exitoso en este rol tendrás:",
-    "Educación mínima requerido primaria completa.",
-    "Secundaria Completa (deseable)",
-    "Mínimo 1 año de experiencia en posiciones similares.",
-    "Licencia tipo B al día.",
-    "Conocimiento en limpieza, pulido y/o detallado de vehículos."
-  ],
-  "beneficios": [],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nUsa el botón para aplicar en línea.\nPuedes aplicar enviando tu CV con el nombre de la vacante que te interesa al número +506 6378 0800 o al correo Jobs.carcam@inchcape.com incluye tu nombre completo y datos de contacto. Candidatos para esta vacante deben contar con licencia de conducir tipo B al día.",
-  "fecha_publicacion": "2026-12-29",
-  "fecha_vencimiento": "2027-01-08",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "50663780800",
-  "telefono": "",
-  "correo": "Jobs.carcam@inchcape.com",
-  "whatsapps": [
-    "50663780800"
-  ],
-  "telefonos": [],
-  "correos": [
-    "Jobs.carcam@inchcape.com"
-  ],
-  "url_aplicar": "https://www.inchcape.com/es-co/carreras/%C3%BAnete-a-nuestro-equipo/lavador-automotriz/19829"
-},
-    
+      "id": "ohn-20261229-092815-177",
+      "titulo": "Encargado de Almacén",
+      "empresa": "Hotel Honduras Maya",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Turismo, Hotelería y Gastronomía",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "control y reportaría de inventarios, trabajo en equipo, atencion al cliente interno, comunicación efectiva",
+      "requisitos": [
+        "Secundaria completa (Estudiante universitaria de carreras administrativas o contables) varón entre los 25 y 45 años, manejo de Microsoft office,"
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\ncolocar nombre de la plaza y aspiración salarial",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-28",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50489640209",
+      "telefono": "",
+      "correo": "generalista@hondurasmaya.hn",
+      "whatsapps": [
+        "50489640209"
+      ],
+      "telefonos": [],
+      "correos": [
+        "generalista@hondurasmaya.hn"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261229-095022-178",
+      "titulo": "Técnico en Informática",
+      "empresa": "Empresa confidencial",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Tecnología, TI y Telecomunicaciones",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Manejo de redes, instalación de puntos IP, soporte de técnico, etc.",
+      "requisitos": [
+        "Estudiante universitario de ing. en sistemas / informática administrativa, residir el Tegucigalpa, disponibilidad de trabajar en horarios rotativos"
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-28",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50489640209",
+      "telefono": "",
+      "correo": "talentocatracho2025@gmail.com",
+      "whatsapps": [
+        "50489640209"
+      ],
+      "telefonos": [],
+      "correos": [
+        "talentocatracho2025@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261229-174719-180",
+      "titulo": "Lavador Automotriz",
+      "empresa": "Inchcape Honduras",
+      "ciudad": "San Pedro Sula",
+      "categoria": "Transporte y Distribución",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "El propósito de este rol es realizar los movimientos, limpieza exterior e interior de los vehículos de las sucursales, sala de ventas y taller, asegurando que estén en óptimas condiciones. Este rol es crucial para la percepción de calidad del servicio y la imagen de la empresa.\n\nLo que harás\n- Movimiento de vehículos de sala de ventas y taller cuando sea necesario.\n - Uso de agua, jabón y productos especializados para eliminar manchas, suciedad y contaminantes.\n- Aplicar productos de pulido y cera para proteger pintura y dar acabado brillante a vehículos entrega.\n- Aspirar alfombras e interiores de vehículos.\n- Limpiar superficie de motor, utilizando productos suministrados por la empresa.\n- Proporcionar un servicio de calidad para la satisfacción de cliente.\n- Cumplir con normar de salud y seguridad laboral, así como el uso de equipos de protección y uniforme.\n- Mantener orden y limpieza de áreas de trabajo.\n- Realizar cualquier otra actividad asignada por superior.",
+      "requisitos": [
+        "Para ser exitoso en este rol tendrás:",
+        "Educación mínima requerido primaria completa.",
+        "Secundaria Completa (deseable)",
+        "Mínimo 1 año de experiencia en posiciones similares.",
+        "Licencia tipo B al día.",
+        "Conocimiento en limpieza, pulido y/o detallado de vehículos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.\nComunícate mediante el botón de WhatsApp.\nUsa el botón para aplicar en línea.\nPuedes aplicar enviando tu CV con el nombre de la vacante que te interesa al número +506 6378 0800 o al correo Jobs.carcam@inchcape.com incluye tu nombre completo y datos de contacto. Candidatos para esta vacante deben contar con licencia de conducir tipo B al día.",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50663780800",
+      "telefono": "",
+      "correo": "Jobs.carcam@inchcape.com",
+      "whatsapps": [
+        "50663780800"
+      ],
+      "telefonos": [],
+      "correos": [
+        "Jobs.carcam@inchcape.com"
+      ],
+      "url_aplicar": "https://www.inchcape.com/es-co/carreras/%C3%BAnete-a-nuestro-equipo/lavador-automotriz/19829"
+    },
     {
       "id": "ohn-20261230-014",
       "titulo": "Contador/a Junior",
