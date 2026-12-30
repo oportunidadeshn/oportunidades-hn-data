@@ -2,6 +2,43 @@
   "actualizado": "2026-12-30",
   "vacantes": [
     {
+      "id": "ohn-20261230-022",
+      "titulo": "Jefe de Ventas",
+      "empresa": "Maega",
+      "ciudad": "San Pedro Sula, Choloma, Villanueva, La Lima, Puerto Cortés, El Progreso, Tela, Santa Rosa de Copán, Gracias, Nueva Ocotepeque, La Esperanza, Santa Bárbara, La Paz",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Impulsar las marcas de Maega, incluidas LTH, lubricantes y accesorios, en los canales de talleres, lubricentros, flotas y distribuidores. Desarrollar mercados y cuentas clave, liderar equipos y gestionar indicadores, estrategia comercial, rentabilidad y venta cruzada.",
+      "requisitos": [
+        "Liderazgo de equipos y gestión por indicadores.",
+        "Desarrollo de mercados y cuentas clave.",
+        "Experiencia o conocimiento de los canales de talleres, lubricentros, flotas y distribuidores.",
+        "Capacidad para desarrollar estrategias comerciales, rentabilidad y venta cruzada de baterías, lubricantes y accesorios."
+      ],
+      "beneficios": [
+        "Estabilidad laboral.",
+        "Todos los beneficios de ley."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico e indica en el asunto: Jefe de Ventas. Incluye tu aspiración salarial base.",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_vencimiento": "2027-01-09",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "angelica.castellanos@comercialmaega.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "angelica.castellanos@comercialmaega.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
       "id": "ohn-20261230-021",
       "titulo": "Implementador",
       "empresa": "LTH / Maega",
