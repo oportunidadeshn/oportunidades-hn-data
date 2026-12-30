@@ -1,0 +1,117 @@
+[
+  {
+    "id": "MQ-001",
+    "empresa": "Aptiv Services Honduras",
+    "industria": "Automotriz",
+    "ciudades": [
+      "Quimistán"
+    ],
+    "departamento": "Santa Bárbara",
+    "url": "https://www.aptiv.com/es/empleos/buscar-trabajo",
+    "tipo_canal": "Portal corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-002",
+    "empresa": "Lear Automotive EEDS Honduras",
+    "industria": "Automotriz",
+    "ciudades": [
+      "Quimistán"
+    ],
+    "departamento": "Santa Bárbara",
+    "url": "https://jobs.lear.com/go/Honduras_ES/4239801/",
+    "tipo_canal": "Portal Honduras",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-007",
+    "empresa": "COFICAB San Pedro Sula",
+    "industria": "Automotriz",
+    "ciudades": [
+      "Quimistán"
+    ],
+    "departamento": "Santa Bárbara",
+    "url": "https://www.coficab.com/careers",
+    "tipo_canal": "Portal corporativo",
+    "correo": "application.cofhn@coficab.com",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-008",
+    "empresa": "Gildan",
+    "industria": "Textil",
+    "ciudades": [
+      "Choloma",
+      "Villanueva",
+      "San Pedro Sula",
+      "Quimistán"
+    ],
+    "departamento": "Cortés, Santa Bárbara",
+    "url": "https://gildancorp.com/es/empleos/posiciones-abiertas/?location_country=4&search=",
+    "tipo_canal": "Portal Honduras",
+    "correo": "",
+    "antecedentes_sin_experiencia": true,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-015",
+    "empresa": "Coats Honduras",
+    "industria": "Textil",
+    "ciudades": [
+      "Choloma"
+    ],
+    "departamento": "Cortés",
+    "url": "https://careers.coats.com/",
+    "tipo_canal": "Portal global",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-016",
+    "empresa": "Lovable de Honduras",
+    "industria": "Textil",
+    "ciudades": [
+      "San Pedro Sula"
+    ],
+    "departamento": "Cortés",
+    "url": "https://hn.linkedin.com/company/lovable-de-honduras",
+    "tipo_canal": "Perfil corporativo",
+    "correo": "recursoshumanos@lovablehn.com",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-027",
+    "empresa": "Superior Glove Works Honduras",
+    "industria": "Manufactura",
+    "ciudades": [
+      "Villanueva"
+    ],
+    "departamento": "Cortés",
+    "url": "https://www.superiorglove.com/es/careers/",
+    "tipo_canal": "Portal corporativo",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  },
+  {
+    "id": "MQ-028",
+    "empresa": "RKI Honduras (Workwear Outfitters)",
+    "industria": "Textil",
+    "ciudades": [
+      "Villanueva"
+    ],
+    "departamento": "Cortés",
+    "url": "https://www.wwof.com/careers",
+    "tipo_canal": "Portal global",
+    "correo": "",
+    "antecedentes_sin_experiencia": false,
+    "fecha_revision_fuente": "2026-12-29"
+  }
+]
