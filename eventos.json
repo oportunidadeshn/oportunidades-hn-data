@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-31",
   "eventos": [
     {
       "titulo": "Cursos Académicos en Artes Plásticas CAAP Nocturnos 2027",
@@ -212,6 +212,24 @@
       "descripcion": "Feria de empleo de Banco Atlántida para conocer oportunidades disponibles en sus agencias de Cucuyagua y Corquín. Plazas anunciadas: gerente de agencia, ejecutivo comercial banca de personas, asesor comercial, asesor de servicio al cliente, gestor de servicio al cliente, supervisor operativo de agencia, cajero, cajero principal y oficial de experiencia en agencia.",
       "informacion_participacion": "Acércate a Cafeína, Plaza Guevara, Cucuyagua, el viernes 8 de enero de 2027, entre 8:00 a. m. y 5:00 p. m., para conocer las oportunidades laborales. Requisitos, documentos e inscripción previa: No especificados.",
       "imagen": "https://media.licdn.com/dms/image/v2/D4E22AQEKbRKi2VKJ6Q/feedshare-shrink_480/B4EaK5iAqFGwAc-/0/1798409030555?e=1799884800&v=beta&t=K7LKXWVuGWRMwzRUJJ16BMRFhrDzzbcMMF2oxpuGd38",
+      "enlace": "",
+      "whatsapp": "",
+      "destacado": false,
+      "activo": true
+    },
+    {
+      "titulo": "Feria de empleo Equinox Country Club en San Pedro Sula",
+      "organizador": "Equinox Country Club",
+      "categoria": "Ferias de Empleo y Reclutamiento",
+      "ciudad": "San Pedro Sula",
+      "modalidad": "Presencial",
+      "fecha_inicio": "2027-01-07",
+      "fecha_fin": "2027-01-08",
+      "hora": "8:00 a. m. a 5:00 p. m.",
+      "lugar": "Equinox Country Club, San Pedro Sula.",
+      "descripcion": "Feria de empleo de Equinox Country Club. La convocatoria anuncia la plaza de Entrenador de Gimnasio. Requisitos publicados: estudios en Educación Física o certificaciones afines; mínimo un año de experiencia como entrenador de gimnasio; actitud de servicio y capacidad para trabajar en equipo; pasión por el fitness y el bienestar de las personas.",
+      "informacion_participacion": "La feria se realizará el 7 y 8 de enero de 2027, de 8:00 a. m. a 5:00 p. m., en Equinox Country Club, San Pedro Sula. El anuncio no especifica contacto ni procedimiento de postulación.",
+      "imagen": "",
       "enlace": "",
       "whatsapp": "",
       "destacado": false,
