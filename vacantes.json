@@ -1,38 +1,37 @@
 {
   "actualizado": "2026-12-31",
   "vacantes": [
-  {
-  "id": "ohn-20261231-105736-187",
-  "titulo": "Jefe de Cartera",
-  "empresa": "CODECOL",
-  "ciudad": "Tegucigalpa",
-  "categoria": "Administración y Oficina",
-  "modalidad": "Presencial",
-  "tipo_empleo": "Tiempo completo",
-  "sin_experiencia": false,
-  "pasantia": false,
-  "descripcion": "Gestor de Cobros",
-  "requisitos": [
-    "Educacion media completa"
-  ],
-  "beneficios": [],
-  "como_aplicar": "Envía tu CV mediante el botón de correo.",
-  "fecha_publicacion": "2026-12-31",
-  "fecha_vencimiento": "2027-01-30",
-  "destacada": false,
-  "destacada_hasta": "",
-  "activa": true,
-  "whatsapp": "",
-  "telefono": "",
-  "correo": "codecolreclutamiento@gmail.com",
-  "whatsapps": [],
-  "telefonos": [],
-  "correos": [
-    "codecolreclutamiento@gmail.com"
-  ],
-  "url_aplicar": ""
-  },
-    
+    {
+      "id": "ohn-20261231-105736-187",
+      "titulo": "Jefe de Cartera",
+      "empresa": "CODECOL",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Administración y Oficina",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Gestor de Cobros",
+      "requisitos": [
+        "Educacion media completa"
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV mediante el botón de correo.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-30",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "codecolreclutamiento@gmail.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "codecolreclutamiento@gmail.com"
+      ],
+      "url_aplicar": ""
+    },
     {
       "id": "ohn-20261230-113410-182",
       "titulo": "Cajero Varón",
@@ -30688,6 +30687,155 @@
         "talento.humanozcs@sci-hn.com"
       ],
       "url_aplicar": ""
+    },
+    {
+      "empresa": "Holy Spirit Bilingual School",
+      "ciudad": "Santa Cruz de Yojoa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499960054",
+      "telefono": "",
+      "correo": "holyspiritbilingualschool@gmail.com",
+      "whatsapps": [
+        "50499960054"
+      ],
+      "telefonos": [],
+      "correos": [
+        "holyspiritbilingualschool@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261231-188",
+      "titulo": "Docente de Matemáticas",
+      "categoria": "Educación",
+      "descripcion": "Plaza docente para el área de Matemáticas.",
+      "requisitos": [
+        "Ser docente egresado/a de la Universidad Pedagógica Nacional Francisco Morazán (UPNFM).",
+        "Disponibilidad para trabajar a jornada completa.",
+        "Experiencia profesional deseable.",
+        "Responsabilidad, compromiso y ética profesional.",
+        "Capacidad para trabajar en equipo."
+      ]
+    },
+    {
+      "empresa": "Holy Spirit Bilingual School",
+      "ciudad": "Santa Cruz de Yojoa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499960054",
+      "telefono": "",
+      "correo": "holyspiritbilingualschool@gmail.com",
+      "whatsapps": [
+        "50499960054"
+      ],
+      "telefonos": [],
+      "correos": [
+        "holyspiritbilingualschool@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261231-189",
+      "titulo": "Docente de Informática",
+      "categoria": "Educación",
+      "descripcion": "Plaza docente para el área de Informática.",
+      "requisitos": [
+        "Ser docente egresado/a de la Universidad Pedagógica Nacional Francisco Morazán (UPNFM).",
+        "Disponibilidad para trabajar a jornada completa.",
+        "Experiencia profesional deseable.",
+        "Responsabilidad, compromiso y ética profesional.",
+        "Capacidad para trabajar en equipo."
+      ]
+    },
+    {
+      "empresa": "Holy Spirit Bilingual School",
+      "ciudad": "Santa Cruz de Yojoa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499960054",
+      "telefono": "",
+      "correo": "holyspiritbilingualschool@gmail.com",
+      "whatsapps": [
+        "50499960054"
+      ],
+      "telefonos": [],
+      "correos": [
+        "holyspiritbilingualschool@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261231-190",
+      "titulo": "Docente de Inglés",
+      "categoria": "Educación",
+      "descripcion": "Plaza docente para el área de Inglés.",
+      "requisitos": [
+        "Ser docente egresado/a de la Universidad Pedagógica Nacional Francisco Morazán (UPNFM).",
+        "Disponibilidad para trabajar a jornada completa.",
+        "Experiencia profesional deseable.",
+        "Responsabilidad, compromiso y ética profesional.",
+        "Capacidad para trabajar en equipo.",
+        "Dominio del idioma inglés."
+      ]
+    },
+    {
+      "empresa": "Holy Spirit Bilingual School",
+      "ciudad": "Santa Cruz de Yojoa",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": true,
+      "pasantia": false,
+      "beneficios": [],
+      "como_aplicar": "Envía tu currículum vitae por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50499960054",
+      "telefono": "",
+      "correo": "holyspiritbilingualschool@gmail.com",
+      "whatsapps": [
+        "50499960054"
+      ],
+      "telefonos": [],
+      "correos": [
+        "holyspiritbilingualschool@gmail.com"
+      ],
+      "url_aplicar": "",
+      "id": "ohn-20261231-191",
+      "titulo": "Enfermera escolar",
+      "categoria": "Salud",
+      "descripcion": "Plaza de enfermería escolar.",
+      "requisitos": [
+        "Contar con formación profesional en Enfermería.",
+        "Disponibilidad para trabajar a jornada completa.",
+        "Experiencia profesional deseable.",
+        "Responsabilidad, compromiso y ética profesional.",
+        "Capacidad para trabajar en equipo."
+      ]
     }
   ]
 }
