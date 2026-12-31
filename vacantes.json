@@ -30586,6 +30586,76 @@
         "reclutamiento@caceenp.coop"
       ],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261231-002",
+      "titulo": "Asesor Foráneo de Ventas - Línea Comercial",
+      "empresa": "BOMOHSA",
+      "ciudad": "Comayagua",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar ventas de campo para la línea comercial de BOMOHSA en Comayagua.",
+      "requisitos": [
+        "Secundaria completa, formación técnica o ser pasante universitario/a de Ingeniería Industrial, Ingeniería Civil, Ingeniería Agronómica o carreras afines.",
+        "1 año de experiencia en venta de campo, preferiblemente de equipos industriales o en el rubro de construcción.",
+        "Manejo básico de Microsoft Office.",
+        "Disponibilidad para viajar y de horarios.",
+        "Poseer vehículo propio.",
+        "Disponibilidad inmediata."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-15",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talento.humanozcs@sci-hn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talento.humanozcs@sci-hn.com"
+      ],
+      "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20261231-003",
+      "titulo": "Asesor Foráneo de Ventas - Línea Comercial",
+      "empresa": "BOMOHSA",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Realizar ventas de campo para la línea comercial de BOMOHSA en Tegucigalpa.",
+      "requisitos": [
+        "Secundaria completa, formación técnica o ser pasante universitario/a de Ingeniería Industrial, Ingeniería Civil, Ingeniería Agronómica o carreras afines.",
+        "1 año de experiencia en venta de campo, preferiblemente de equipos industriales o en el rubro de construcción.",
+        "Disponibilidad para viajar y de horarios.",
+        "Poseer vehículo propio."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu CV por correo electrónico.",
+      "fecha_publicacion": "2026-12-31",
+      "fecha_vencimiento": "2027-01-10",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "",
+      "correo": "talento.humanozcs@sci-hn.com",
+      "whatsapps": [],
+      "telefonos": [],
+      "correos": [
+        "talento.humanozcs@sci-hn.com"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
