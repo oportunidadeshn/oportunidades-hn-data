@@ -30879,6 +30879,53 @@
         "rrhh@suyapamedios.hn"
       ],
       "url_aplicar": ""
+    },
+    {
+      "id": "ohn-20270102-002",
+      "titulo": "Oficial de Ventas",
+      "empresa": "INSA",
+      "ciudad": "Yuscarán",
+      "categoria": "Ventas y Comercial",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Asesorar a familias de Yuscarán para ayudarlas a encontrar terrenos donde puedan construir su futuro. El puesto ofrece comisiones por cada venta cerrada.",
+      "requisitos": [
+        "Experiencia comprobable en ventas y atención al cliente.",
+        "Habilidad para prospectar, asesorar y dar seguimiento a clientes.",
+        "Orientación al cumplimiento de metas y cierre de ventas.",
+        "Excelente comunicación, negociación y facilidad de palabra.",
+        "Proactividad, responsabilidad y puntualidad.",
+        "Buena organización y manejo de información de clientes.",
+        "Poseer teléfono móvil y conexión a internet.",
+        "Capacidad para trabajar bajo presión y por objetivos.",
+        "Buena presentación y actitud de servicio.",
+        "Género indistinto.",
+        "Residir en Yuscarán o zonas aledañas."
+      ],
+      "beneficios": [
+        "Comisiones por cada venta.",
+        "Oportunidad de crecimiento.",
+        "Estabilidad laboral."
+      ],
+      "como_aplicar": "Envía tu CV por correo electrónico o comunícate por WhatsApp.",
+      "fecha_publicacion": "2027-01-02",
+      "fecha_vencimiento": "2027-01-12",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "50494586742",
+      "telefono": "",
+      "correo": "info@insahn.com",
+      "whatsapps": [
+        "50494586742"
+      ],
+      "telefonos": [],
+      "correos": [
+        "info@insahn.com"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
