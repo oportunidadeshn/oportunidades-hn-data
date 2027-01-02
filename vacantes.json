@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "vacantes": [
     {
       "id": "ohn-20261231-105736-187",
@@ -30836,6 +30836,49 @@
         "Responsabilidad, compromiso y ética profesional.",
         "Capacidad para trabajar en equipo."
       ]
+    },
+    {
+      "id": "ohn-20270102-001",
+      "titulo": "Técnico Pedagógico y de Monitoreo",
+      "empresa": "Fundación para la Educación y la Comunicación Social (STVE Telebásica)",
+      "ciudad": "Tegucigalpa",
+      "categoria": "Educación",
+      "modalidad": "Presencial",
+      "tipo_empleo": "Tiempo completo",
+      "sin_experiencia": false,
+      "pasantia": false,
+      "descripcion": "Brindar acompañamiento pedagógico, apoyar la innovación educativa y dar seguimiento a centros educativos para contribuir al fortalecimiento de la educación en Honduras.",
+      "requisitos": [
+        "Licenciatura en Pedagogía, Administración Educativa o carreras afines.",
+        "Conocimiento del Diseño Curricular Nacional.",
+        "Experiencia en acompañamiento pedagógico y monitoreo educativo.",
+        "Manejo de herramientas digitales y plataformas educativas; preferiblemente Moodle.",
+        "Disponibilidad para jornada completa e inmediata.",
+        "Disponibilidad para realizar giras y visitas a centros educativos en el interior del país.",
+        "Planificación y organización.",
+        "Comunicación efectiva y trabajo en equipo.",
+        "Capacidad para elaborar informes y analizar información.",
+        "Capacidad de orientación y asistencia técnica a centros educativos."
+      ],
+      "beneficios": [],
+      "como_aplicar": "Envía tu hoja de vida por correo electrónico.",
+      "fecha_publicacion": "2027-01-02",
+      "fecha_vencimiento": "2027-01-08",
+      "destacada": false,
+      "destacada_hasta": "",
+      "activa": true,
+      "whatsapp": "",
+      "telefono": "50422574848",
+      "correo": "rrhh@suyapamedios.hn",
+      "whatsapps": [],
+      "telefonos": [
+        "50422574848",
+        "50422570218"
+      ],
+      "correos": [
+        "rrhh@suyapamedios.hn"
+      ],
+      "url_aplicar": ""
     }
   ]
 }
